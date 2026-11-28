@@ -1,6 +1,6 @@
 [package]
 name = "gta6-tr-yama"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 description = "GTA VI (VIctory) icin .exe degistirmeden calisan acik kaynak offline Turkce yama yukleyici (winmm.dll proxy)"
 license = "MIT"

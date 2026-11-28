@@ -6,7 +6,7 @@
 //! `CTextEntry::vtable[1](entry, variant, &out_buf) -> out_buf[+0x18]`.
 
 use std::collections::{HashMap, HashSet};
-use std::ffi::{CStr, CString, c_void};
+use std::ffi::{CStr, c_void};
 use std::fs::{self, OpenOptions};
 use std::io::{BufWriter, Write};
 use std::path::PathBuf;
@@ -77,11 +77,10 @@ struct ProxyTextEntry {
     vtable: *const ProxyVtable,
     orig: AtomicPtr<c_void>,
     tr_ptr: *const u8,
-    _owned: CString,
 }
 
-// SAFETY: `vtable` points to a static Sync table, `orig` is atomic, and `_owned` is immutable
-// for the entire lifetime of `PatchState` (stored inside a process-wide `OnceLock`).
+// SAFETY: `vtable` points to a static Sync table, `orig` is atomic, and `tr_ptr` points into
+// `PatchState::_arena` which is immutable for the entire process lifetime inside `OnceLock`.
 unsafe impl Send for ProxyTextEntry {}
 unsafe impl Sync for ProxyTextEntry {}
 
@@ -228,8 +227,12 @@ struct DumpState {
 struct PatchState {
     dir: PathBuf,
     cfg: Config,
-    /// Immutable map of `u32 hash -> Box<ProxyTextEntry>` (pinned heap addresses).
-    entries: HashMap<u32, Box<ProxyTextEntry>>,
+    /// Single contiguous null-terminated UTF-8 arena backing every `ProxyTextEntry::tr_ptr`.
+    _arena: Box<[u8]>,
+    /// Single contiguous pinned slice of proxy entries (stable addresses for process lifetime).
+    entries: Box<[ProxyTextEntry]>,
+    /// `u32 hash -> index into entries`.
+    index: HashMap<u32, u32>,
     hits: AtomicU64,
     dump: Option<Mutex<DumpState>>,
 }
@@ -238,23 +241,29 @@ impl PatchState {
     fn load() -> Self {
         let dir = tr_yama_dir();
         let cfg = Config::load_or_default(&dir);
-        let (raw_map, file_count) = if cfg.enabled {
-            patch::load_all_tsv(&dir, cfg.safe_font)
+        let (arena_vec, offsets, file_count) = if cfg.enabled {
+            patch::load_all_tsv_arena(&dir, cfg.safe_font)
         } else {
-            (HashMap::new(), 0)
+            (Vec::new(), HashMap::new(), 0)
         };
 
-        let mut entries = HashMap::with_capacity(raw_map.len());
-        for (hash, cstr) in raw_map {
-            let tr_ptr = cstr.as_ptr() as *const u8;
-            let boxed = Box::new(ProxyTextEntry {
+        // Pin arena before deriving raw `tr_ptr` pointers into it.
+        let arena: Box<[u8]> = arena_vec.into_boxed_slice();
+        let arena_base = arena.as_ptr();
+        let mut entries_vec = Vec::with_capacity(offsets.len());
+        let mut index = HashMap::with_capacity(offsets.len());
+        for (hash, off) in offsets {
+            let slot = entries_vec.len() as u32;
+            // SAFETY: `off` was produced as a valid byte offset inside `arena` pointing to a NUL-terminated UTF-8 string.
+            let tr_ptr = unsafe { arena_base.add(off as usize) };
+            entries_vec.push(ProxyTextEntry {
                 vtable: &PROXY_VTABLE,
                 orig: AtomicPtr::new(std::ptr::null_mut()),
                 tr_ptr,
-                _owned: cstr,
             });
-            entries.insert(hash, boxed);
+            index.insert(hash, slot);
         }
+        let entries = entries_vec.into_boxed_slice();
 
         let dump = if cfg.dump_en || cfg.dump_banks {
             let _ = fs::create_dir_all(&dir);
@@ -294,7 +303,9 @@ impl PatchState {
         Self {
             dir,
             cfg,
+            _arena: arena,
             entries,
+            index,
             hits: AtomicU64::new(0),
             dump,
         }
@@ -590,7 +601,8 @@ unsafe extern "system" fn hook_find_in_bank(bank_slot: u32, hash: u32) -> *const
         return orig;
     }
 
-    if let Some(proxy) = state.entries.get(&hash) {
+    if let Some(&slot) = state.index.get(&hash) {
+        let proxy = &state.entries[slot as usize];
         proxy.orig.store(orig as *mut c_void, Ordering::Release);
         let hits = state.hits.fetch_add(1, Ordering::Relaxed) + 1;
         if hits == 1 {
@@ -600,7 +612,7 @@ unsafe extern "system" fn hook_find_in_bank(bank_slot: u32, hash: u32) -> *const
                 &format!("[gta6-tr-yama] first Turkish translation served (hash={hash:08x})"),
             );
         }
-        return (&**proxy as *const ProxyTextEntry).cast::<c_void>();
+        return (proxy as *const ProxyTextEntry).cast::<c_void>();
     }
 
     orig

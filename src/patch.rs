@@ -181,8 +181,82 @@ pub fn load_tsv_str(text: &str, safe_font: bool, out: &mut HashMap<u32, CString>
     count
 }
 
+/// Loads every `.tsv` file inside `dir` (sorted deterministically by filename) into a single
+/// contiguous null-terminated UTF-8 byte arena (`bytes`) plus a `hash -> byte_offset` map.
+/// Avoids per-entry heap allocations when scaling to 500k+ game strings.
+pub fn load_all_tsv_arena(dir: &Path, safe_font: bool) -> (Vec<u8>, HashMap<u32, u32>, usize) {
+    let mut bytes: Vec<u8> = Vec::new();
+    let mut offsets: HashMap<u32, u32> = HashMap::new();
+    let mut files: Vec<PathBuf> = match fs::read_dir(dir) {
+        Ok(rd) => rd
+            .filter_map(|e| e.ok().map(|e| e.path()))
+            .filter(|p| {
+                p.is_file()
+                    && p.extension().is_some_and(|e| e.eq_ignore_ascii_case("tsv"))
+                    && !p
+                        .file_name()
+                        .and_then(|n| n.to_str())
+                        .is_some_and(|n| n.eq_ignore_ascii_case("dump_en.tsv"))
+            })
+            .collect(),
+        Err(_) => return (bytes, offsets, 0),
+    };
+    files.sort();
+    let total_size: u64 = files.iter().filter_map(|p| fs::metadata(p).ok().map(|m| m.len())).sum();
+    bytes.reserve((total_size as usize).min(64 * 1024 * 1024));
+    offsets.reserve((total_size as usize / 48).min(700_000));
+
+    let mut loaded_files = 0usize;
+    for path in files {
+        let Ok(text) = fs::read_to_string(&path) else {
+            continue;
+        };
+        let mut added = 0usize;
+        for raw in text.lines() {
+            let line = raw.trim_start_matches('\u{FEFF}');
+            if line.is_empty() || line.starts_with('#') {
+                continue;
+            }
+            let mut cols = line.split('\t');
+            let Some(k) = cols.next() else { continue };
+            let Some(c2) = cols.next() else { continue };
+            let tr_col = match cols.next() {
+                Some(c3) => c3,
+                None => c2,
+            };
+            let tr_trimmed = tr_col.trim_end_matches('\r');
+            if tr_trimmed.is_empty() {
+                continue;
+            }
+            let Some(hash) = parse_hash_or_label(k) else {
+                continue;
+            };
+            let mut tr = unescape_tsv(tr_trimmed);
+            if safe_font {
+                tr = to_efigs_safe(&tr);
+            }
+            if tr.contains('\0') {
+                tr = tr.replace('\0', "");
+            }
+            let Ok(off) = u32::try_from(bytes.len()) else {
+                break;
+            };
+            bytes.extend_from_slice(tr.as_bytes());
+            bytes.push(0);
+            offsets.insert(hash, off);
+            added += 1;
+        }
+        if added > 0 {
+            loaded_files += 1;
+        }
+    }
+    bytes.shrink_to_fit();
+    (bytes, offsets, loaded_files)
+}
+
 /// Loads every `.tsv` file inside `dir` (sorted deterministically by filename),
 /// skipping `dump_en.tsv` so raw English dumps are never applied as translations.
+#[allow(dead_code)]
 pub fn load_all_tsv(dir: &Path, safe_font: bool) -> (HashMap<u32, CString>, usize) {
     let mut map = HashMap::new();
     let mut files: Vec<PathBuf> = match fs::read_dir(dir) {
@@ -279,5 +353,49 @@ mod tests {
         // Known standard RAGE joaat test vector: joaat("adder") == 0xB779A091.
         assert_eq!(joaat("adder"), 0xB779_A091);
         assert_eq!(joaat("ADDER"), 0xB779_A091);
+    }
+
+    #[test]
+    fn arena_loader_packs_nul_terminated_strings() {
+        let dir = std::env::temp_dir().join("gta6_tr_yama_arena_test");
+        let _ = fs::remove_dir_all(&dir);
+        fs::create_dir_all(&dir).unwrap();
+        fs::write(
+            dir.join("01_test.tsv"),
+            "\u{FEFF}01020304\tŞehirde yağmur\n05060708\tHello\tMerhaba dünya\n",
+        )
+        .unwrap();
+        let (bytes, offsets, files) = load_all_tsv_arena(&dir, true);
+        let _ = fs::remove_dir_all(&dir);
+        assert_eq!(files, 1);
+        assert_eq!(offsets.len(), 2);
+        let read_cstr = |h: u32| -> String {
+            let off = offsets[&h] as usize;
+            let end = bytes[off..].iter().position(|&b| b == 0).unwrap();
+            String::from_utf8(bytes[off..off + end].to_vec()).unwrap()
+        };
+        assert_eq!(read_cstr(0x0102_0304), "Sehirde yagmur");
+        assert_eq!(read_cstr(0x0506_0708), "Merhaba dünya");
+    }
+
+    #[test]
+    fn loads_repo_tr_yama_folder_cleanly() {
+        let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("tr_yama");
+        if !dir.exists() {
+            return;
+        }
+        let t0 = std::time::Instant::now();
+        let (bytes, offsets, files) = load_all_tsv_arena(&dir, true);
+        let elapsed_ms = t0.elapsed().as_millis();
+        assert!(files >= 7, "expected >=7 tsv files, got {files}");
+        assert!(offsets.len() > 360_000, "expected >360k hashes, got {}", offsets.len());
+        assert!(!bytes.is_empty());
+        eprintln!(
+            "Loaded {} files, {} entries ({:.2} MB arena) in {} ms",
+            files,
+            offsets.len(),
+            bytes.len() as f64 / (1024.0 * 1024.0),
+            elapsed_ms
+        );
     }
 }

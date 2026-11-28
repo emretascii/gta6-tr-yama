@@ -5,7 +5,7 @@
 **`.exe` değiştirmeden çalışan, tamamen çevrimdışı (offline) açık kaynak GTA VI Türkçe yaması.**
 
 [![Son Sürüm](https://img.shields.io/github/v/release/emretascii/gta6-tr-yama?label=S%C3%BCr%C3%BCm&color=16a34a&style=for-the-badge)](https://github.com/emretascii/gta6-tr-yama/releases/latest)
-[![Kapsam](https://img.shields.io/badge/Metin-36.032%20Sat%C4%B1r-2563eb?style=for-the-badge)](#kapsam)
+[![Kapsam](https://img.shields.io/badge/Metin-368.385%20Sat%C4%B1r-2563eb?style=for-the-badge)](#kapsam)
 [![EXE Değişikliği](https://img.shields.io/badge/EXE%20De%C4%9Fi%C5%9Fikli%C4%9Fi-Yok-0f766e?style=for-the-badge)](#kurulum)
 [![Lisans](https://img.shields.io/github/license/emretascii/gta6-tr-yama?label=Lisans&style=for-the-badge)](LICENSE)
 
@@ -38,7 +38,11 @@ GTA6/
     ├── tr_yama.ini
     ├── 01_ui_prompts.tsv
     ├── 02_gameplay_messages.tsv
-    └── 03_world_articles.tsv
+    ├── 03_world_articles.tsv
+    ├── 04_missions_gameplay.tsv
+    ├── 05_world_items_social.tsv
+    ├── 06_story_subtitles.tsv
+    └── 07_ped_dialogue.tsv
 ```
 
 3. Oyunu her zamanki gibi `victory.exe` üzerinden açın.
@@ -50,12 +54,17 @@ Oyun klasöründen **`winmm.dll`** dosyasını ve **`tr_yama`** klasörünü sil
 
 ## Kapsam
 
+Toplam **368.385** çevrilmiş metin satırı (hash):
+
 | Dosya | Satır (Hash) | İçerik | Durum |
 | :--- | :---: | :--- | :---: |
-| `01_ui_prompts.tsv` | **23.955** | Ana menü, duraklatma menüsü, ayarlar, HUD, tuş ipuçları, harita ve eşya etiketleri | Hazır |
-| `02_gameplay_messages.tsv` | **10.709** | Oynanış yönlendirmeleri, görev özetleri, telefon mesajları, silah/araç/eşya açıklamaları | Hazır |
-| `03_world_articles.tsv` | **1.368** | Oyun içi haberler, internet siteleri, broşürler ve uzun metinler | Hazır |
-| `04_subtitles.tsv` | *Yakında* | Ara sahne ve görev içi karakter konuşma altyazıları | Planlanıyor |
+| `01_ui_prompts.tsv` | **23.955** | Ana menü, duraklatma menüsü, ayarlar, HUD, tuş ipuçları, harita ve arayüz | %100 |
+| `02_gameplay_messages.tsv` | **10.709** | Oynanış yönlendirmeleri, bildirimler, telefon mesajları, silah/araç açıklamaları | %100 |
+| `03_world_articles.tsv` | **1.368** | Oyun içi haberler, internet siteleri, broşürler ve uzun makaleler | %100 |
+| `04_missions_gameplay.tsv` | **8.245** | 242 görev hedefi, başarısızlık mesajları, görev içi HUD ve mini oyun altyazıları | %100 |
+| `05_world_items_social.tsv` | **34.562** | Kıyafet, saç, eşya, dükkân, araç, diyalog seçimleri ve sosyal medya metinleri | %100 |
+| `06_story_subtitles.tsv` | **249.731** | Ana hikâye ara sahne ve görev içi konuşma altyazıları (`story000.rpf` tamamı) | %99,9 |
+| `07_ped_dialogue.tsv` | **39.815** | Sokak / NPC çevre konuşmaları (ortak replikler; kalan arka plan NPC replikleri `v0.3.0`) | Kısmi |
 
 > **Hedef Sürüm:** `game_scarlett_master.exe` **v1.0.2.1** (Xbox Series / VIctory). Farklı bir derlemede dosya imzası eşleşmezse yükleyici kendini sessizce devre dışı bırakır ve oyunun çökmesini önler.
 
