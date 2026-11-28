@@ -388,7 +388,7 @@ mod tests {
         let (bytes, offsets, files) = load_all_tsv_arena(&dir, true);
         let elapsed_ms = t0.elapsed().as_millis();
         assert!(files >= 7, "expected >=7 tsv files, got {files}");
-        assert!(offsets.len() > 360_000, "expected >360k hashes, got {}", offsets.len());
+        assert!(offsets.len() > 570_000, "expected >570k hashes, got {}", offsets.len());
         assert!(!bytes.is_empty());
         eprintln!(
             "Loaded {} files, {} entries ({:.2} MB arena) in {} ms",
