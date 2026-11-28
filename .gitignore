@@ -1,0 +1,8 @@
+/target/
+/dist/
+/ham_metinler/
+tr_yama/dump_en.tsv
+tr_yama/tr_yama.log
+*.pdb
+*.lib
+*.exp
