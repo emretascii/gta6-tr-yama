@@ -642,8 +642,8 @@ c8a7e594	BATAKLIKTA bi ALEM yap
 21742371	Haber verdiğin için sağ ol.
 6ec7a41e	The Banana Hole Ana Barı
 975fb81f	Banka uğrayacak.
-316f98fa	Bu aracın aranırlığı yok
-52615551	Sıcak Bölgelerde Geçen Süre
+316f98fa	Bu araç şüpheli değil
+52615551	Şüphe Bölgelerinde Geçen Süre
 8c4855c6	Dinlenip toparlanma zamanı
 7e41e347	Top Fun Drones - Balsero
 7aaa894c	Tüm Makinelerde Zirve
@@ -1829,7 +1829,7 @@ ca9202c8	Big City Coconuts - Waning Sands
 4dc9ee56	Çıkmaya hazır olduğunda ara.
 9a318471	Aktif etkinlik sırasında kayıt yapılamaz
 a12369cf	Capri Country Club Şampanya Barı
-e8e515b8	Eşkal aranmasını kaldırmak için üstünü değiştir
+e8e515b8	Eşkal şüphesini kaldırmak için üstünü değiştir
 9893e25b	Hileler şu anda kullanılamıyor.
 107e1607	15 mezunları buluşması gelecek cuma
 8c9379f4	Venturas BLVD Elegy aracını al
@@ -4806,7 +4806,7 @@ f820c7c9	Şu anda mevcut bir şey yok. Daha sonra tekrar kontrol et.
 e05f4b01	Crosstown'da bir laboratuvar vardı. Az önce işini bitirdim.
 8cd7a8e6	Çeşitli araçlar için yarış modifiyelerinde uzmanlaşmışlar.
 5152cb64	Yemek servis kamyonlarından birini aldım. Şimdi teslim etmeye gidiyorum.
-13f81529	Ekibinin aranma seviyesini düşürmesini veya bölgeden ayrılmasını bekle
+13f81529	Ekibinin şüpheyi üzerinden atmasını veya bölgeden ayrılmasını bekle
 cbf6f7a9	Waning Sands seri katilinin mahallenin meraklı dedikoducusu olduğu ortaya çıktı
 b5cc99e2	Şimdiden yeni bir boklar üzerinde çalışıyoruz. Efsane olacak!
 3436169a	Ne oldu? Hâlâ Randy'nin yerine gidiyor musun? Ben az önce çıktım.
@@ -5567,7 +5567,7 @@ d77e95e3	~b~Çalıntı~b~ araçları elden çıkarmana yardımcı olan ruhsatsı
 d207637f	~b~Çalıntı~b~ araçları elden çıkarmana yardımcı olan ruhsatsız garaj.
 cd3ab841	Thrillbilly Mud Club'da Patriot Beer tanıtımı yapan Vapid Marshall.
 e05487f3	Başka biri araç sürerken araç teslimatı kullanılamaz.
-7b2c9765	Araç sıcak bölgedeyken araç çekme kullanılamaz.
+7b2c9765	Araç şüphe bölgesindeyken araç çekme kullanılamaz.
 de558541	Otobüsün gelmesini bekle. Biletin 24 saat geçerlidir.
 04654613	Neredesin? Örneğim hareket halinde, takip etmemiz lazım!
 757edf73	Nereye gittin? Raul küplere bindi. Geri dön yoksa şimdi işi batıracağız
@@ -5746,7 +5746,7 @@ fdbaff06	Bu balık Cal'in 9,6 kg'lık kobyasını geçemedi. Başka bir tane tut
 30a36c9b	Bu Jason'ın kara gün parası. Şu an buradan para çekemezsin.
 214664f4	Bu araç çalıntı ve kişisel araç olarak kaydedilemez.
 24799124	Atıştırmalık, kahve ve meşrubat sunan lüks sahil şarküterisi.
-439dce84	Araç sıcak bölgedeyken araç teslimatı yapılamaz.
+439dce84	Araç şüphe bölgesindeyken araç teslimatı yapılamaz.
 f17d2454	Buraya park edilen araçlar, sen tekrar çıkarana kadar güvende kalır.
 f05c2c80	Raul ve ekibinin operasyon üssü olarak kullandığı depo.
 ec7a475c	Düzenli spor yapmak fiziğini ve istatistiklerini geliştirmene yardımcı olur.
@@ -6049,14 +6049,14 @@ cc0fb661	Bu içki dükkanı, yasa dışı puro ithalatı işinin paravanı.
 338653f7	Hap seçmek için ~INPUTGROUP_HUD_QUICK_SELECT_RSTICK_ANALOG_ALL~ kullan
 c6805846	Vinny'nin Giorgio'nun mallarını geri almak için bir sonraki adıma dair planı var.
 bd688832	Destiny Spreads Your Wings tekrarlarını her gün sadece MEGAMUNDO'da izle.
-ec632eb7	Brian için polis yediemin otoparkından bir arabayı geri almak üzere Cal ile birlikte çalış.
+ec632eb7	Brian için polis çekici otoparkından bir arabayı geri almak üzere Cal ile birlikte çalış.
 cb00b069	Yasmani buradaki bir kasada saklanan ametist kolyenin peşinde.
 33bc03e0	Öyle mi? Hâlâ enine boyuna düşünüp doğru kararlar mı veriyor?
 78973167	Selam Lu, dışarıdaki hayat nasıl gidiyor? Deste deste paraları vurmaya başladın mı?
 75d5fbab	Hey Tea, Grayson'daki o deli kadının senin TEYZEN olduğunu duydum???
 ee92d3ff	Hey, şurada buluşalım. Adres bu. Birazdan oraya geçiyorum.
 caa25ad3	Artık Dunk'a ~1b~ karavanında uyuşturucu ve mücevher satabilirsin.
-565e078f	Aranan bir araçtayken sıcak bölgedeki bir modifiye dükkanına giremezsin.
+565e078f	Tanınan bir araçtayken şüphe bölgesindeki bir modifiye dükkanına giremezsin.
 92992032	Aranıyorken Y Hotel'e giremezsin. Ortalık sakinleşince geri gel.
 add24450	Bu halk merkezinde çalıntı ATM'lerle ilgili bir şeyler duydun.
 cd596a9d	Jason için tüm kuaförlerde kullanılabilen yeni bir sakal stilinin kilidini açtın.
@@ -6606,7 +6606,7 @@ aec32ba5	The Hog House'da bira, kokteyl ve diğer içkileri sunan açık hava ba
 62f6c840	Básica Living'de bira, kokteyl ve diğer içkileri sunan havuz başı barı.
 e1dcddcb	Başkan Russo harika hayatı ve suikast komplo teorileriyle anılıyor
 52648f37	Lummox County'deki maden çalışmalarının tehlikeli kalıntıları etrafında yarış.
-ef08603c	Polis takibi varken araç çağırmak kalan günlük kredini harcar.
+ef08603c	Şüpheli bir aracı çağırmak kalan günlük kredini harcar.
 09ce2b5f	SPELLBINDER~n~PRIMO~n~~n~POUNDERS~n~~n~DRAVY MEASE~n~LOS SANTOS POUNDERS
 653b1826	STAKS LEGACY~n~KOLEKSİYON SÜRÜMÜ~n~VICE CITY FLAMINGOS~n~~n~JULIAN CRUZ
 888a0da6	Kusura bakma her kimsen, ben yokum. Umarım dünyayı kurtarmayı başarırsınız.
@@ -8427,7 +8427,7 @@ e6f9d949	~b~San4San~b~, Stockyard'daki köhne bir kayıt stüdyosundan medya imp
 6113f8a7	Posta kutunda $ var. Yine götümü kurtardın kardeşim! Kaçabildin değil mi? Kaçtım de bana. Haber ver!
 f9444096	Arazi modifiyeli '67 model Declasse Yosemite. Watson Bay'deki bir evin önünde bulundu.
 144c0ac6	Göz alıcı pembe bir donk araca dönüştürülmüş '72 model Declasse Tulip, La Perle'deki bir San4San garajında bulundu.
-c84c1afa	Bir ot satıcısına ait olan, Jason ve Cal tarafından polis yediemin otoparkından çalınmış '77 model Imponte Phoenix.
+c84c1afa	Bir ot satıcısına ait olan, Jason ve Cal tarafından polis çekici otoparkından çalınmış '77 model Imponte Phoenix.
 ad456d0d	Bir suç örgütü, çalıntı lüks araçları sevk etmek için Chatfield Storage & Logistics iskelesini kullanıyor.
 0788cba4	Vice City Manatees Amerikan futbolu oyuncusu Georgie Macklerath'ın yer aldığı altın efsane kart.
 ebde9eee	Liberty City Penetrators basketbolcusu Lev Volkov'un yer aldığı altın efsane kart.
@@ -8814,7 +8814,7 @@ e6fea835	Artık kesinleşti millet, bu süper arabalı WW'ler buranın SAHİBİ 
 437851ea	10 dakikanın altında bir sürede Vice City ve Vice Beach'teki 41 helikopter pistinin tamamının üzerinden 100 fit veya daha alçaktan uç.
 8cf0c93d	Canlı pembe rengiyle baştan yaratılmış Pfister Growler. Rialto Islands'daki zengin bir konutun garajına park edilmiş.
 2d28d4e9	Clarissa otelinde körfez manzaralı; bira, kokteyl ve diğer içkileri servis eden havuz başı barı.
-ecb04523	Harita genelinde peşindeki polis baskısını artırır.~n~~n~~b~Kilidi açmak için:~b~ 25 kez 3 yıldızlı aranma seviyesinden kurtul.
+ecb04523	Harita genelinde şüphe seviyeni artırır.~n~~n~~b~Kilidi açmak için:~b~ 25 kez 3 yıldızlı aranma seviyesinden kurtul.
 9e8bfb17	Artırılmış son dişli hızıyla daha kısa vites geçiş gecikmesi. Tam motor yükseltmelerinden büyük ölçüde etkilenir.
 33855d5d	Ağır paslanmış hafif makineli tüfek. Bobcat Key açıklarında sürüklenen bir yatın altında, okyanus tabanında bulundu.
 626164bc	Wetman Bay yakınlarındaki bazı parti düşkünleri Snapmatic'te paylaşım yapmış. Görünüşe göre Donnie'nin paketlerinden birini bulmuşlar.
@@ -8832,7 +8832,7 @@ ee1a970d	Akrobasi atlayışlarını tamamlayıp markalarının reklamını yapt�
 6d5f1856	Selam, o iş için PG'de şurada buluşalım. Kolay para, sadece işi çok sıçıp batırmayacak fazladan bir sürücü lazım.
 354919f7	Yeni bir aracın ve para kazanacak bir yolun var. Motele dönüp Jason'a bir bak ve biraz dinlen.
 89b63300	Şanslısın ki feci akşamdan kalmayım amına koyayım, yoksa tüm eşyalarımı geri alırdım. Tadını çıkar sik kafalı. İşimiz bitti.
-89900c27	Leonida'daki aranman temizlendi. Hazır olduğunda kuleden çıkıp Abe'in ~1b~ yanına gidebilirsin.
+89900c27	Leonida'da üzerindeki şüphe kalktı. Hazır olduğunda kuleden çıkıp Abe'in ~1b~ yanına gidebilirsin.
 6c50dd98	~b~İpucu:~b~ Soygun sırasında gözün güvenlik görevlilerinde olsun. Hizada tutmak için onları tehdit edebilirsin.
 dae0c81b	Sıra dışı altın şasili ve ekstra kalın lastikli Übermacht FCR 1000. VCIA'daki bir kilitli depoda bulundu.
 bdbad30f	- 9MM~n~- 4 LB DÜZ TETİK~n~- 4" NAMLU~n~- İĞNELİ ATEŞLEME~n~- 17 MERMİ KAPASİTESİ~n~~n~GÜVENLİK NİŞANGAHINDA
@@ -9855,7 +9855,7 @@ e326e20f	ICHIRO YAMADA~n~LIBERTY CITY SWINGERS~n~AVG | .338~n~HR | 307~n~RBI | 1
 a23f000c	Diğer tüm paketlerle aynı işte; tuğla, can yeleği, sinyal verici. Başkası bizden önce davranmadıysa oralarda bir yerde olmalı.
 7d165375	Senin tedarikçiyle işler boka sardı. Şu yeni aracıyla konuşsan iyi olur. Yine de zulalardan biri hâlâ evde duruyor.
 68234ee8	Avcılık için yetiştirilen atletik Amerikan tilki tazısı, bitmek bilmeyen enerjisi ve sadık yapısıyla tanınır. Kaslı ve cana yakındır.
-54618fcf	~b~Fena Buck'lanmadın~b~. Bir sonraki hedefe ulaşmak ve daha yüksek faiz getirisi kazanmak için Aile Birikimi hesabına para eklemeye devam et.
+54618fcf	~b~İdare Eder~b~ seviyesindesin. Bir sonraki hedefe ulaşmak ve daha yüksek faiz getirisi kazanmak için Aile Birikimi hesabına para eklemeye devam et.
 30c34953	Bu özelliklere erişim hakkınız yok. Gizlilik Politikamızı görmek için ~HUD_COLOUR_SOCIAL_CLUB~rockstargames.com/privacy~s~ adresini ziyaret edin.
 bb310017	Benim için yaptığın işlerle VC'nin yarısını vurdun be... Şu an ortalık ölü ama bilirsin işte, her an ortalık karışabilir.
 fc87576b	SERA'nın gerçek niyetlerinden şüphelenen bir komplo teorisyenine ait '98 model Declasse Burrito. Millport'taki bir evin yanında park halinde.
@@ -10001,7 +10001,7 @@ de4f4898	Aptalca bir iş çevirdiğinizi anlamalıydım. Aldığınız şeyi ver
 c7ccf86e	Jason'ın eski asker arkadaşı ve Mount Kalaga yakınlarındaki Killtelligence Provisions'ın sahibi. Gıda ürünlerinde kullanmak için belirli hayvan leşlerini satın alır.
 43cc6236	Abi, bu boka inanamazsın. Boobie Crosstown'daki tayfadan birkaçına araya girip laf anlatmış ve arabamı geri almış. Gerçi parasını ödemek zorunda kaldım orası ayrı.
 7f218afc	Nagasaki Marine Gücüyle~n~YEPYENİ AIRBOAT 09 ile ISLAN VE ÇILDIR~n~~n~Lüks Koltuklar~n~Ergonomik Kontroller~n~6.2L / 36 Saat~n~AIRGATOR
-0af24e94	KOKARCA, DELİ FİŞEK, KÖFTE, KARA BÜYÜ, ÖCÜ~n~ŞAKASIZ, namıdiğer BİR DERİ BİR KEMİK S. B, KEÇİ...~n~~n~HİÇBİR ADAM SADECE BİR ASKER DEĞİLDİR
+0af24e94	KOKARCA, DELİ FİŞEK, KÖFTE, KARA BÜYÜ, ÖCÜ~n~ŞAKASIZ, NAMIDİĞER BİR DERİ BİR KEMİK S. B, KEÇİ...~n~~n~HİÇBİR ADAM SADECE BİR ASKER DEĞİLDİR
 20682d24	Kaplan orfozu adını pullarını süsleyen beyaz çizgilerden alır ve Leonida'nın güney ile batı sularının tamamında bulunabilir.
 6459d998	Büyücü Karanlık Alt Bölgeye bir geçit açtı ve Thog'un sana ihtiyacı var~n~BÜYÜCÜNÜN HARABESİ~n~GECENİN GÜRÜLTÜLÜ ŞAKLAMASI~n~Yazan: H. C. Griggs
 d5f99df5	Dünyayı parıltılı vurgularla mor ve sarıya çevirir.~n~~n~~b~Kilidi açmak için:~b~ Vice City Flamingos takımının 24 koleksiyon kartının tamamını bul.
@@ -10059,7 +10059,7 @@ fd738956	Salton'daki bir parçalama atölyesinden, Slator Towing Inc.'den bir Sc
 16fee73b	Jason! Brian tekrar ortaya çıktığını söyledi. Bizi merakta bıraktın dostum! Senin için birkaç nokta buldum. Şu enkazlar güzel şeyler çıkarmak için iyi yerler olmalı, ha?
 df026a29	Benim siktiğimin kahramanı!! Bu arada polis telsizlerini takip edebilmen için telefonuna bir güncelleme gönderdim. Araba '77 model Imponte Phoenix. Fotosu burada
 412c0853	Benim siktiğimin kahramanı!! Bu arada polis telsizlerini takip edebilmen için telefonuna bir güncelleme gönderdim. Araba '77 model Imponte Phoenix. Fotosu burada
-2fa19fa1	Kiralık aracını yedieminde bulduk. Bir ara tekrar kiralamak istersin diye düşünüp otele geri getirdik.
+2fa19fa1	Kiralık aracını çekici otoparkında bulduk. Bir ara tekrar kiralamak istersin diye düşünüp otele geri getirdik.
 a7e5cdc6	TAYSON BRIGGS~n~LIBERTY CITY WRATH~n~TCK | 229~n~TFL | 75~n~FF | 20~n~SCK | 195~n~POZİSYON: DE~n~NUMARA: 49~n~~n~AFF RESMİ ORTAKLARI | PRIMO
 becdb696	Doğu gri sincabı Leonida genelinde yaygındır; meşe palamudu, fındık ve tohum ararken görülebilir. Düşük güçlü bir tüfekle avlaması kolaydır.
 c75d4cd2	İşimiz bitti. Bu güven oyunu falan değil, burada harbiden birini gebertirim, anlıyor musun beni? Söyleyeceğimi söyledim. Hepinizin amına koyayım. Nerede kaldığınızı biliyorum.

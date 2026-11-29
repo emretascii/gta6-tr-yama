@@ -57,7 +57,7 @@ d49cd61c	Kaslar eridi ~BLIP_EMOJI_SAD~
 2514e7c6	Kaslar eridi ~BLIP_EMOJI_SAD~
 5be5aeee	Kaslar eridi ~BLIP_EMOJI_SAD~
 f13cafa7	Mamba GT ~BLIP_EMOJI_MONEY~
-dd437f67	Oha, ateş ediyor ~BLIP_EMOJI_FIRE~
+dd437f67	Oha, yakıyor ~BLIP_EMOJI_FIRE~
 1ee75bb7	~BLIP_EMOJI_JOY~ sakin ol kanka.
 88f9067d	~BLIP_STYLE_GARAGE~ Garajlar
 70424b19	~BLIP_STYLE_OBJECTIVE~ Ara
@@ -150,7 +150,7 @@ cf7821ad	~BLIP_EMOJI_SMILE~ Evde görüşürüz
 6f2529d2	~BLIP_STYLE_CASH_TYPE_STASH~ Zula
 79057edb	~BLIP_STYLE_CASH_TYPE_STASH~ Zula
 964efab7	~BLIP_STYLE_CASH_TYPE_STASH~ Zula
-fa3009f0	~BLIP_STYLE_WANTED_STAR_HEAT~ Aranma
+fa3009f0	~BLIP_STYLE_WANTED_STAR_HEAT~ Şüphe
 aa3783ad	Selammm yine ben ~BLIP_EMOJI_BLUSHING~
 db4789e7	Jason ~BLIP_EMOJI_SLEEP~ (beklemede)
 cf6b90a6	SVY ~1~/~2~ ~BLIP_STYLE_PSI_HEALTH~
@@ -176,7 +176,7 @@ a3b75f5c	Göt Çalkala Jay VUUU ~BLIP_EMOJI_JOY~
 33bd5d14	Sağlam araba ~BLIP_EMOJI_THUMBS_UP~
 77eb084b	Donk ~BLIP_STYLE_STORE_MOD_CAR_DONK~
 af179eb6	Kuyumcu ~BLIP_AMBIENT_STORE_JEWELRY~
-1e8c780d	SEV ~1~/~2~ ~BLIP_STYLE_PSI_STAMINA~
+1e8c780d	SVY ~1~/~2~ ~BLIP_STYLE_PSI_STAMINA~
 8e9f8053	Hadi buluşalım ~BLIP_EMOJI_THUMBS_UP~
 0a120c5f	Kilitli ~BLIP_STYLE_VEH_STAT_KEY_OFF~
 ad00fb85	Zıplamak veya tırmanmak için ~INPUT_JUMP~ tuşuna bas.
@@ -242,7 +242,7 @@ ffce56e8	Modifiyeli ~BLIP_STYLE_STORE_MOD_CAR_STREET~
 2eb02069	Eee sıçtık desenize ~BLIP_EMOJI_SILLY~
 f9f6476d	Haydaaa ayrı düştük ~BLIP_EMOJI_JOY~
 8ffa64da	~BLIP_EMOJI_FACE_HEARTS~ gel anacığınaaa
-c10333d1	~BLIP_STYLE_HEAT_APPEARANCE~ Dış Görünüş
+c10333d1	~BLIP_STYLE_HEAT_APPEARANCE~ Eşkal
 ce37e399	~BLIP_STYLE_HEAT_VEHICLE~ Araç Biliniyor
 d409387b	~BLIP_STYLE_HEAT_WEAPON~ Görünür Silah
 f80199c7	~BLIP_STYLE_HEAT_WEAPON~ Görünür Silah
@@ -325,7 +325,7 @@ da03d3f4	~BLIP_OBJECTIVE|COLOR_GANG_COMPOUND~ Çeteler
 af063b9d	~BLIP_STYLE_STORE_CLOTHES~ Giyim Mağazaları
 238f4973	~BLIP_STYLE_VEH_STAT_ENG_HI~ Motor Hasarı
 e7cfacb1	Burada da 2 tane. İyi eğlenceler ~BLIP_EMOJI_FACE_KISS~
-1c64fe32	Arazi Motorları ~BLIP_STYLE_STORE_MOD_BKE_OFFRD~
+1c64fe32	Kros Motorlar ~BLIP_STYLE_STORE_MOD_BKE_OFFRD~
 23ca223a	Kankaaaa buluşalımmmm ~BLIP_EMOJI_CHEERS~
 b5326567	Sana fena bir pollo diablo kaptım ~BLIP_EMOJI_FIRE~
 844b672d	~o~Tezgahtarla~s~ konuşmak için ~INPUT_AIM~ tuşuna basılı tut
@@ -350,7 +350,7 @@ dd873276	~BLIP_AMBIENT_ELECTRIC_SCOOTER~ Kirala (~1$~)
 279e210c	~BLIP_EMOJI_GRINNING~ Gözüm üstünde olacak.
 282c0da6	~BLIP_PSI_SPECIAL_ABILITY_ADRENALINE~ Sigara
 8f286ecb	~BLIP_STYLE_ACTIVITY_MEDITATION~ Meditasyon
-2baf7d34	~BLIP_STYLE_PSI_STAMINA~ Kondisyon Yenileniyor
+2baf7d34	~BLIP_STYLE_PSI_STAMINA~ Dayanıklılık Yenileniyor
 ded59f13	~BLIP_STYLE_STORE_PAYNSPRAY~ Pay 'n' Spray'ler
 15eb5081	~BLIP_STYLE_VEH_STAT_KEYLESS_OFF~ Anahtar Kopyala
 a5884d47	~BLIP_STYLE_VEH_STAT_KEYLESS_ON~ Anahtar Kopyalayıcı
@@ -421,13 +421,13 @@ a61ef1b5	Nakit paranı bir ATM'ye yatır ~BLIP_AMBIENT_ATM~
 bff84fcb	Nişan almak için ~INPUT_AIM|PromptId=CTX_PROLO_AIM~ tuşuna basılı tut
 7528db0d	Ölümcül ~BLIP_EMOJI_TEMPERAMENT_SMALL_NEGATIVE~
 7555135b	Ölümcül ~BLIP_EMOJI_TEMPERAMENT_SMALL_NEGATIVE~
-f42663ea	Maksimum kondisyon arttı ~BLIP_STYLE_PSI_STAMINA~
+f42663ea	Maksimum dayanıklılık arttı ~BLIP_STYLE_PSI_STAMINA~
 11ae5a90	Ortak şüphesi temizlendi ~BLIP_STYLE_HEAT_PARTNER~
 0bb95912	Dizini açmak için ~INPUT_MAP_MENU_RIGHT~ tuşuna bas
 1b24faf8	Silahı kuşanmak için ~INPUT_OPEN_WHEEL_MENU~ tuşuna bas
 034c7489	Profesyonel ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
 b5c4a9cf	Profesyonel ~BLIP_EMOJI_TEMPERAMENT_POSITIVE~
-1242f3b8	Kondisyon güçlendi ~BLIP_STYLE_PSI_STAMINA_BUFFED~
+1242f3b8	Dayanıklılık güçlendi ~BLIP_STYLE_PSI_STAMINA_BUFFED~
 cd854c43	Akrobasi Atlayışı tamamlandı ~BLIP_AMBIENT_STUNT_JUMPS~
 044c4438	Araç şüphesi temizlendi ~BLIP_STYLE_HEAT_VEHICLE~
 e4b2450c	Saldırgan ~BLIP_EMOJI_TEMPERAMENT_VERY_NEGATIVE~
@@ -560,7 +560,7 @@ c2dd032c	~BLIP_STYLE_LOCKED_RELATIONSHP_BROKEN_02~ Çöküş
 c03bf001	~BLIP_STYLE_STORE_OFFER~ Ultimate Edition'a özel
 c5c77458	~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~ Gelişmiş Takip Cihazları
 5c400611	~BLIP_STYLE_VEHICLE_STAT_TRK_INT~ Standart Takip Cihazları
-809ea935	Eşkal aranması temizlendi ~BLIP_STYLE_HEAT_APPEARANCE~
+809ea935	Eşkal şüphesi temizlendi ~BLIP_STYLE_HEAT_APPEARANCE~
 ad0f4101	Bir kuyumcudayım. Bakınıyorum... ~BLIP_EMOJI_EXCITED~
 07134d8a	Base Jump tamamlandı ~BLIP_AMBIENT_ACTIVITY_BASE_JUMP~
 0bb9c001	Kritik motor hasarı ~BLIP_STYLE_VEH_STAT_ENG_LOW~
@@ -596,7 +596,7 @@ b164aa7d	Havalanıp tırmanmak için ~INPUT_VEH_FLY_THROTTLE_UP~ basılı tut
 18953b45	Dürbününü kuşanmak için ~INPUT_OPEN_WHEEL_MENU~ bas
 82040d60	hâlâ tadı ağzımda gibi hissediyorum ~BLIP_EMOJI_SWEARING~
 c3794377	~BLIP_AMBIENT_ACTIVITY_SHOOTING_RANGE~ Atış Poligonları
-c80338c7	~BLIP_APP_AI_ASSISTANT~ OSB~case_lower~i~case_end~R ÇEK
+c80338c7	~BLIP_APP_AI_ASSISTANT~ WA~case_lower~i~case_end~NK'LE
 a84b7bff	~BLIP_EMOJI_RELATIONSHIP_02_ANIMATED~ Pek Parlak Değil (2/4)
 02365623	~BLIP_OBJECTIVE|COLOR_MISSION_STORY~ Ametist Kolye
 cb24b2f6	~BLIP_STYLE_PERSONAL_VEHICLE~ Bagaj teçhizatında ~1~/~2~
@@ -613,7 +613,7 @@ df8e6931	lütfen ya, orası benim seviyemin çok altında. ~BLIP_EMOJI_TONGUE~
 1081defc	~BLIP_AMBIENT_TOTE|COLOR_MISSION_STORY~ Lucia'nın Kıyafetleri
 fab52f77	~BLIP_EMOJI_RELATIONSHIP_FLAMING_ANIMATED~ Alev Alev
 c48a3893	~BLIP_STYLE_PERSONAL_VEHICLE_BROKEN~ Hurdaya Çıkan Araçlar
-055e3e79	~BLIP_STYLE_WANTED_HEAT_UNKNOWN~ Aranma ve Şüpheli Bilinmiyor
+055e3e79	~BLIP_STYLE_WANTED_HEAT_UNKNOWN~ Şüphe Var, Şüpheli Bilinmiyor
 8d98863f	Tekneyi bulmak için ~b~Odaklan ~INPUT_SPECIAL_ABILITY~~b~.
 64222636	Pil kritik seviyede ~BLIP_STYLE_VEHICLE_STAT_BAT_LOW~
 8048c137	Bret parçalanmış leşleri almaz ~BLIP_HUNTING_QUALITY_1~
@@ -633,7 +633,7 @@ e27797c8	Durum bonusu + ~1$~ ~BLIP_STYLE_CASH_TYPE_PAYMENT_APP~
 c7dbfb02	İyi geceler! Eve yeni geldim, bittim resmen. ~BLIP_EMOJI_HEART~
 a001538a	BaŞArdDDımmmm!!!?! ~BLIP_EMOJI_DROOL~~BLIP_EMOJI_THUMBS_UP~
 f06712a7	Yani. O ne manyak bir şeydi öyle be???? ~BLIP_EMOJI_ROCK_HAND~
-4c548771	Islah Olmaz ~BLIP_EMOJI_TEMPERAMENT_IRREDEEMABLE_TICKER~
+4c548771	İflah Olmaz ~BLIP_EMOJI_TEMPERAMENT_IRREDEEMABLE_TICKER~
 d0c10fa2	Kenton göktaşı satın alıyor ~BLIP_STYLE_COLLECTIBLE_METEORITE~
 8a0e8600	Oltayı kavramak için ~INPUT_AIM|PromptId=CTX_AIM,Gutter~ tuşuna bas
 12d687b0	~BLIP_EMOJI_RELATIONSHIP_03_ANIMATED~ Deli Gibi Aşık (3/4)
@@ -780,7 +780,7 @@ ff3abeb8	Daha fazla bilgisi olan yerlileri bulmak için Odaklan ~INPUT_SPECIAL_A
 8b0c88c2	Ne güzel tatlım. Bunun için biraz yaşlı değil misin?? ~BLIP_EMOJI_WINK~
 8611a2eb	Silahlarına ve ekipmanına geri dönmek için ~INPUT_SELECT_NEXT_WHEEL~ tuşuna bas
 665ff5b7	Bazı bankalarda henüz erişilemeyen kasalar ~BLIP_AMBIENT_VAULT~ bulunur.
-383eb895	Üzerinde aranma varken ~BLIP_STYLE_HEAT_VEHICLE~ bu araç saklanamaz
+383eb895	Üzerinde şüphe varken ~BLIP_STYLE_HEAT_VEHICLE~ bu araç saklanamaz
 9484a565	~BLIP_EMOJI_RELATIONSHIP_INC_POSITIVE_STATIC~ İlişkini Güçlendirme
 95564c55	Balıkların nerede olabileceğini bulmak için ~b~Odaklan ~INPUT_SPECIAL_ABILITY~~b~.
 a5260aae	Sıkıntı yok ~BLIP_EMOJI_THUMBS_UP~ bir süre taş yengeci yemeyelim yeter
@@ -1074,7 +1074,7 @@ e48f19f7	Daha fazla nakit taşıyamazsın. Bir ATM ~BLIP_AMBIENT_ATM~ üzerinden
 e5d8ffd8	Herhangi bir dövmecide ~BLIP_STYLE_STORE_TATTOO~ yaptırabileceğin yeni bir balıkçılık dövmesi tasarımının kilidini açtın.
 4153b80e	Whisler Motorsport ~BLIP_STYLE_STORE_MOD_CAR_RACE~ garajında seçili araçlar için yeni jantların kilidini açtın.
 59db7e80	scooter'ı çaldın mı tatlım? ~BLIP_EMOJI_FACE_KISS~ çalarsan ona çok yardımı dokunur. Öptüm
-65f8fb34	~b~Aranma~b~ zamanla söner. Hâlâ arandığın bölgeleri görmek için haritayı ~INPUT_MAP~ kullan.
+65f8fb34	~b~Şüphe~b~ zamanla söner. Hâlâ şüphe altında olduğun bölgeleri görmek için haritayı ~INPUT_MAP~ kullan.
 3c7d18be	~b~İpucu:~b~ Kaçırdığın diyalog, yardım metni veya görev metinleri için Özet'e ~INPUT_MAP~ göz at.
 0a2b3b7f	~b~İpucu:~b~ Polis bir çiftin peşindeyse izini kaybettirmek için ayrılın ~BLIP_STYLE_HEAT_PARTNER~
 14478406	ACİL DURUM KANKA!!!!! Niiye korumalık yapmıyosun bana?? Heriflerde ~BLIP_EMOJI_GUN~~BLIP_EMOJI_GUN~~BLIP_EMOJI_GUN~ var
@@ -1351,7 +1351,7 @@ b0784947	İyiyim ya. Markette Linda'yı gördüm, suratının halini görmen laz
 859b8f35	Daha hızlı yüzmek için ~INPUT_SPRINT~ tuşuna bas, iyice hızlanmak için tekrar bas. Suda yana kaymak veya geriye yüzmek için ~INPUT_AIM~ tuşunu basılı tut.
 d6601a77	Son zamanlardaki tavırların partnerinle olan ilişkini etkiledi ~BLIP_EMOJI_RELATIONSHIP_FROSTY~ Ona biraz zaman tanı ve tekrar dene.
 a3b1c0b4	helal beyler. ikinci raunt için La Perle'deki mekana akıyoruz. gelemezseniz bir sonrakinde görüşürüz ~BLIP_EMOJI_FLEX~~BLIP_EMOJI_FLEX~
-e3ec0613	~b~Sıcaklık~b~ bir süre sonra düşer. Hâlâ sıcak olduğun bölgeleri görmek için Duraklatma menüsündeki haritayı ~INPUT_FRONTEND_PAUSE~ kullan.
+e3ec0613	~b~Şüphe~b~ bir süre sonra azalır. Hâlâ şüphe altında olduğun bölgeleri görmek için Duraklatma menüsündeki haritayı ~INPUT_FRONTEND_PAUSE~ kullan.
 5455aee9	~b~İpucu:~b~ Soyguna başlamadan önce bir güvenlik görevlisine bakıp ~INPUT_INTERACT_LOCKON~ tuşunu basılı tutarak onu işaretle ve konumunu takip et.
 e8f0f4ec	~b~İpucu:~b~ Sahip olduğun silahları geri almak ve ekipmanını yönetmek için bir Ammu-Nation'daki silah dolabını ~BLIP_STYLE_PERSON_WEAPON_LOCKER~ kullan.
 a8010eb9	Görünür şekilde silah taşırken polisler seni daha çabuk teşhis eder ~BLIP_STYLE_HEAT_WEAPON~ Şüpheyi azaltmak için silahları at veya gizle.
@@ -1392,7 +1392,7 @@ bededf50	Modifiye dükkanları standart takip cihazı ~BLIP_STYLE_VEHICLE_STAT_T
 1e8ca5cd	Uyumlu bir araçtayken, özel kozmetik ve kaporta modifiyelerine erişebilmen için uzman garajlar ~BLIP_STYLE_MOD_SPECIALIST~ işaretlenir.
 c0bf53c9	aferin canım! ~BLIP_EMOJI_FACE_HEARTS~~BLIP_EMOJI_FACE_KISS~ peggy gittiğine sevinecek.. elinden çıkardığından emin ol ~BLIP_EMOJI_WINK~ XOXO
 7f09a289	~b~Kasa şifresi~b~ bazen mekanda tutulur veya çalışanlar tarafından bilinir. Hangi çalışanların bilebileceğini görmek için odaklan ~INPUT_SPECIAL_ABILITY~.
-68dd37e3	~b~İpucu:~b~ Araçtayken Sinematik Kamerayı kullanırken Otonom Sürüşü açıp hedefine gitmek için ~INPUT_VEH_AUTODRIVE_TOGGLE~ tuşunu basılı tut.
+68dd37e3	~b~İpucu:~b~ Araçtayken Sinematik Kamerayı kullanırken Otomatik Sürüşü açıp hedefine gitmek için ~INPUT_VEH_AUTODRIVE_TOGGLE~ tuşunu basılı tut.
 195e83a7	Bravado Banshee. Sunrise Premium Autos. Southside'da El Joven Boulevard. Bu çoktan benim olmalıydı lan ~BLIP_EMOJI_SWEARING~
 117ea120	Gelişmiş takip cihazı ~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~ tetiklenmek üzereyken yanıp söner. Aranma seviyesi almamak için hızını artır.
 fca3d039	Seçimlerin ve eylemlerin partnerinle olan ilişkini iyi ~BLIP_EMOJI_HEART~ veya kötü ~BLIP_EMOJI_HEART_BROKEN_STATIC~ yönde etkileyebilir.
@@ -2089,7 +2089,7 @@ aaac5f43	Motor
 418e68b6	Motor
 1980d1eb	Kuş
 5f4ad3db	Kuş
-26d96f23	Simge
+26d96f23	İşaret
 9f13fbe8	Mavi
 16558e52	Mavi
 8cfb57ff	Yaban Domuzu
@@ -2299,8 +2299,8 @@ fabd1b68	ANA SAYFA
 b41c10ce	Şahin
 3f55d94a	Pus
 c45bad86	İyileş
-9c0960ed	Sıcaklık
-d9e321d5	Sıcaklık
+9c0960ed	Şüphe
+d9e321d5	Şüphe
 b21072c4	Yardım
 0d50921b	Yardım
 e109ef5c	Yardım
@@ -2407,10 +2407,10 @@ fc1cafb4	Yem
 33d00524	MENÜ
 042e0378	MENÜ
 43e09655	MK14
-04291b3c	SAHTE
-525a600d	SAHTE
-6a52df25	SAHTE
-3ece881d	SAHTE
+04291b3c	ALAY ET
+525a600d	ALAY ET
+6a52df25	ALAY ET
+3ece881d	ALAY ET
 2e4c14ff	MR.I
 0f43d842	FARE X
 bc9232e0	FARE Y
@@ -2430,8 +2430,8 @@ fe75a9ef	İlaçlar
 92833bee	Mike
 ff8c52c8	Süt
 274d14f6	Diğer
-5f9b903a	Sahte
-c00552b1	Sahte
+5f9b903a	Alay Et
+c00552b1	Alay Et
 37e8df96	Mod
 6b985f54	Modlar
 cacfe444	Ay
@@ -2649,7 +2649,7 @@ ed69ce68	Theo
 a44ad8cb	Onlar
 916bb57d	Onlar
 8f12a404	Per
-4f8c903f	Kadar
+4f8c903f	Yazar Kasa
 890fbc1d	Ton
 e4b5ab2d	Minik
 4f459de6	Kurbağa
@@ -2802,7 +2802,7 @@ c029c6fd	Bıçak
 cae8a607	Blair
 b9e6cc85	Blair
 194c4397	Patlama
-96dfdf13	İkonlar
+96dfdf13	İşaretler
 8e77351a	Huzur
 266e317b	Parlama
 4b80aa4e	Tekneler
@@ -3637,7 +3637,7 @@ d6e4cb50	iFred
 9cf5eff4	mil
 f266ed73	optik
 c6ae3921	kaydır
-cd465c0f	stok
+cd465c0f	dipçik
 cb191050	öpüldün.
 96d83706	yarda
 be861b04	~1~kg
@@ -3888,9 +3888,9 @@ afd0bc7b	Dayami
 6ade4548	Ölümler
 dea966a7	Debbie
 4deba2cd	Decker
-52ea21a3	İmha Et
-bc6589ef	İmha Et
-b5cf441c	İmha Et
+52ea21a3	Etkisiz Hale Getir
+bc6589ef	Etkisiz Hale Getir
+b5cf441c	Etkisiz Hale Getir
 cbd0ece1	Sil
 6341db5f	Sil
 f34c4a65	Sil
@@ -4119,9 +4119,9 @@ e0af0210	Lenora
 6ff3d687	Kilitli
 a06409cb	Kilitli
 c48f6d1c	Dolap
-a979d46e	Nezarethane
-55caca67	Nezarethane
-156cee16	Nezarethane
+a979d46e	Depo
+55caca67	Depo
+156cee16	Depo
 37fae33a	Giriş Yap
 c84685c7	Giriş Yap
 46cedb77	Hahaha
@@ -5271,7 +5271,7 @@ d6393062	Phyllis
 77e5b4c5	Al
 5f85fac5	Al
 3854c57d	Al
-d6e57f1d	Teslimat
+d6e57f1d	Teslim Alma
 9d519723	Toplanacaklar
 dcf6af16	Pine St
 a83142cf	İğne Deliği
@@ -6274,8 +6274,8 @@ ebd8c55d	Ortaklar
 4733a4fd	Yoldan Geçen
 ca81dc6a	Hastalar
 068f5498	Hastalar
-b4eaa658	Gözetleme Deliği
-82ae8d7c	Gözetleme Deliği
+b4eaa658	Peekhole
+82ae8d7c	Peekhole
 e9805550	Penumbra
 1458b7e2	Kişisel
 91317ee5	Kişisel
@@ -6403,9 +6403,9 @@ d5aca8e9	Alışveriş
 1e5dfabe	Shore Ct
 76c94be8	Shore Dr
 869da2d7	Omuz
-d8b058f2	Paramparça
-2fa406a0	Paramparça
-0e0772d2	Paramparça
+d8b058f2	Kuru Kaslı
+2fa406a0	Kuru Kaslı
+0e0772d2	Kuru Kaslı
 a3ee8833	Kayak tatili
 379531e0	Gökyüzü Turu
 895b974a	Maymuncuk
@@ -7600,8 +7600,8 @@ c3554992	Silahlı Soygunlar
 1e1b9ed1	Stock 305
 4367989e	Stock 305
 ef75042e	Stok Araç
-e972d885	Stok Sahası
-817ef811	Stok Sahası
+e972d885	Stockyard
+817ef811	Stockyard
 5628143d	Depo Odası
 25945b32	Yabancılar
 c80ea02c	Yabancılar
@@ -8183,7 +8183,7 @@ c6195bdf	Siyah Tambur Balığı
 8944d625	Şıkır Şıkır
 42c4487f	Mavi Bokeh
 457b028b	Mavi Rota
-72b5a532	Tekne Kaçakçısı
+72b5a532	Çalıntı Tekne Alıcısı
 0094cf91	Kayıkhane
 31a2429d	Tekne çıkartması
 97253c59	Hasır Şapka
@@ -8212,7 +8212,7 @@ fc97a913	Kırıp Aç
 ef2899ea	Dimdik Olmuş
 869ba01f	Parlaklık
 bcb58811	Avlanan Geyikler
-6a4e7ad8	Tamamen Söğüşlenmiş
+6a4e7ad8	Tam Takır
 53dac922	Balıkçı Şapkası
 0ff2297d	Buckeye Rd
 16fa3508	Buckingham
@@ -8461,7 +8461,7 @@ bcc9a791	Kulaklık
 330e1b94	Kulaklık
 72f7ff74	Kulaklık
 d4c53753	Duydum seni.
-60dbf062	Isı Simgeleri
+60dbf062	Şüphe Simgeleri
 a509d3ac	Heath Bank
 da362962	Şiddetli yağmur
 47fbbb38	Helikopter
@@ -8765,7 +8765,7 @@ c3782ca9	Bilardo Lobisi
 a9adc79a	Usta Balıkçı
 fa5a9cc8	Pronto Art
 4ac59676	Arabaya Koy
-1814e04d	Kolay Para
+1814e04d	Quick Buck
 e8cf16d4	Hızlı Değişim
 94603b73	Quickscope
 55be5204	Quickscope
@@ -9569,8 +9569,8 @@ b4fbca80	Vücut Geliştirici
 2a0f1b4d	Vücut Geliştirici
 2b37843a	Kurmalı
 aeb5aa3a	Bombora S23
-5e5ddec7	Meme Vakti
-ce6ef82c	Meme Vakti
+5e5ddec7	Boobie Vakti
+ce6ef82c	Boobie Vakti
 28781e70	Boundary Rd
 ec019885	Bowsprit St
 8c836cb9	Kutu dolu
@@ -10433,8 +10433,8 @@ a5f42056	Çıkışları Gözetle
 92ad8bb2	El sallama
 4abc51d3	Sorun yok.
 49644ad6	Silahı İndir
-0448800a	Silah Isısı
-73336d9c	Silah Isısı
+0448800a	Silah Şüphesi
+73336d9c	Silah Şüphesi
 22a77d5d	Sol Silah
 af02956e	Silah Modları
 5a900898	Hava Durumu Uygulaması
@@ -10495,7 +10495,7 @@ b04708da	iFruit Glow
 f677fdee	tabanca kabzası
 9cff7692	k.b, geliyom.
 f9e3c187	~1~ (Boş)
-6d3ff98f	~1~ Yediemin
+6d3ff98f	~1~ Çekici Otoparkı
 ecb860e2	~1~ Üye
 e1c0ed6a	~1~ Dakika
 92e6a524	~1~ İsteği
@@ -10985,7 +10985,7 @@ ba43f989	Sürtük Ben Benim
 e4410abe	Siyah ve Gri
 be90a213	Siyah Düzeyleri
 ff46c8e9	Harman Kahve
-1276b04a	Simgeler Açık/Kapalı
+1276b04a	İşaretler Açık/Kapalı
 d3a32d71	Mavi Istakoz
 1f3d44b5	Tekne Römorku
 d34582bb	Bobcat Bight
@@ -11108,7 +11108,7 @@ f8b45269	Cuban Hermes
 74a6e5c7	Cuban Hermes
 67fa61d9	Mevcut ad
 42257bde	Lanetli Bıçak
-f161024b	İmleci Sağa Al
+f161024b	İmleç Sağ
 1ed31c24	Custom Autos
 62a3e0a6	Özel Tüfek
 77fc4157	Özel Tüfek
@@ -11152,7 +11152,7 @@ e5b3aca1	Dominator GT
 3b2a9fcc	Dominion Ink
 196e2294	Donnie'nin Çantası
 15390a96	Rüya Dokuyan
-95ff784e	İçecek (~2$~)
+95ff784e	İç (~2$~)
 bd5d1486	Sürüş İpuçları
 56798970	Drone Yarışı
 8fee4330	Drone Yarışı
@@ -11267,7 +11267,7 @@ fbe42759	Eve geçiyorum
 de0b7c22	Çıkıyorum.
 f8fa2e8e	Can - Maks
 4ba83663	Can Takviyeleri
-7d55fd56	Aranma kalktı
+7d55fd56	Şüphe kalktı
 1e5c2030	Ağır ve Güçlü
 739c617c	Ağır ve Güçlü
 bef4e15f	Ağır ve Güçlü
@@ -11404,9 +11404,9 @@ d08fc69e	Mariposa Bar
 ded221ca	İşaretli Banknotlar
 f802c559	İşaretli Banknotlar
 1c876f9a	İşaretli Banknotlar
-df428bda	Piyasa Aralığı
-0d329231	Piyasa Aralığı
-811b3792	Piyasa Aralığı
+df428bda	Pazar Poligonu
+0d329231	Pazar Poligonu
+811b3792	Pazar Poligonu
 3aa89429	Bataklık Tavşanı
 48eb4457	Bataklık Tavşanı
 4978c11a	Mason & Keen
@@ -11460,7 +11460,7 @@ b34231f3	Yeni etkinlik
 7c3c45f6	Yeni etkinlik
 b5b72d24	Yeni mesajlar
 56cea8d4	Nicole öldü.
-80313ab5	Gece Çağrısı...
+80313ab5	İyi geceler Cal...
 b5319619	Nil Varanı
 8f654394	Nil Varanı
 28628aad	Hatırlatıcı yok
@@ -11500,8 +11500,8 @@ baa58211	PTT Youngin$
 45f38a6e	Otopark Dolu
 821b981f	Parlor No.13
 28c76d5a	Parlor No.13
-93613f69	Partner Aranması
-d4c3a0ac	Partner Aranması
+93613f69	Ortak Şüphesi
+d4c3a0ac	Ortak Şüphesi
 2f45fe3c	Maaş Kredisi
 fa97c444	Maaş Kredisi
 83d8cb0f	Penny Bun St
@@ -11590,7 +11590,7 @@ fd34b43f	Kamerayı Sıfırla
 5cce51b2	Kamerayı Sıfırla
 d577786b	Ödül: ~1$~
 499fc85d	Videoyu Geri Sar
-bb799d69	Rich as Buck
+bb799d69	Buck Gibi Zengin
 fe456c51	Ride & Glide
 c3848a59	Rider Butler
 dde473c0	Sağ Tampon Tuşu
@@ -11801,8 +11801,8 @@ bb005665	Snap Gun'ı Kullan
 5cee97c5	VCIA Yaya Yolu
 9651cc96	Valentine Dr
 7fce9f46	Vapid Speedo
-9b2d2fc1	Araç Aranması
-f31d9a7f	Araç Aranması
+9b2d2fc1	Araç Şüphesi
+f31d9a7f	Araç Şüphesi
 f1b32b9f	Araç Modifiyeleri
 b8fcd7a9	Vela Rota Dr
 e39dbcf2	Velo Fino Dr
@@ -12428,8 +12428,8 @@ bad14505	Bozuk Motor
 b8c255f7	Morarmış Kemikler
 2b1a1c6f	Bryson Powers
 e90d04dc	Bubble Lounge
-626a5e71	Kendini Sik
-4c4b5c91	Kendini Sik
+626a5e71	Buck Yourself
+4c4b5c91	Buck Yourself
 b011a8df	Kazanılan BuckMe
 084a7955	Kazanılan BuckMe
 f85b96dc	Tam Takır Meteliksiz
@@ -12798,7 +12798,7 @@ efcfe730	Plaka
 d98d7d51	Şipşak
 2cc8339a	İçki Dükkanları
 8349e40e	İçki Dükkanları
-511b4aac	Öfkeli Çemberler
+511b4aac	Mor Daireler
 83059355	Bildirimi Kilitle
 0caa582b	Loggerhead Rd
 ba79815a	Haha sikeyim onları
@@ -13216,7 +13216,7 @@ f8198862	Torreri Bread
 a3ceff22	Toplam Tutuklama
 4fe0ba29	Karavan parkı.
 a77296cd	Train 360 Gym
-c9c62cee	İniş Eğitimi
+c9c62cee	Trene İniş
 3740aeb2	Tren İstasyonu
 c55bd936	Tren İstasyonu
 50872c1a	Tren İstasyonu
@@ -13279,8 +13279,8 @@ a915df65	Leonida'yı Ziyaret Et
 ee6b37b0	Visitor Motel
 ec91ed5e	Ses Seviyesi (Yüksek)
 63be4d49	Waning Sands?
-c236d972	Aranma ve Takip
-d3bf1a7f	Aranma ve Takip
+c236d972	Aranma ve Şüphe
+d3bf1a7f	Aranma ve Şüphe
 9f9f28f4	Aranma Seviyeleri
 7fec00b0	Daha Sıcak Bir Gezegen
 c447d152	Kıyıya Vurmuş
@@ -14189,10 +14189,10 @@ dbe3cb06	Infinity Tower
 d9bfce0a	Böyleymiş işte.
 963020f2	Pastayla Çıkar
 c43111e3	Bu çok fazla.
-c963b8d3	Kupa Valesi
-f3cca870	Kupa Valesi
-931e497e	Kupa Valesi
-ad8668d7	Kupa Valesi
+c963b8d3	Jack of Hearts
+f3cca870	Jack of Hearts
+931e497e	Jack of Hearts
+ad8668d7	Jack of Hearts
 6c4a1445	Jackson Belton
 3cb8e490	Jacob's Tavern
 cab111e5	Jacob's Tavern
@@ -14469,11 +14469,11 @@ f3cd691f	Port Vice City
 b500dc72	Pudra Şekeri
 de8caf89	Pudra Şekeri
 b09c5be8	Powderhouse Rd
-5249cc12	Daha Önce Vurulan
-d4237fea	Daha Önce Vurulan
-dd3e3d50	Daha Önce Vurulan
-050ed3c8	Daha Önce Vurulan
-494f4163	Daha Önce Vurulan
+5249cc12	Daha Önce Soyulan
+d4237fea	Daha Önce Soyulan
+dd3e3d50	Daha Önce Soyulan
+050ed3c8	Daha Önce Soyulan
+494f4163	Daha Önce Soyulan
 cf5598e7	Birincil Saldırı
 5b9eef4b	Birincil Saldırı
 627ea347	Gizlilik Politikası
@@ -14752,7 +14752,7 @@ e9172e87	Vice City Tabelası
 b5aaa360	Vice Seven Bar
 5f20d086	Video Kayıt Cihazı
 21b85eee	Görev Bilgisini Gör
-a1f6b3e4	Villa - Ana Oda
+a1f6b3e4	Villa - Usta
 3bfc3502	Vinewood Beach
 6e0c16bb	Vinyl Modifiye Atölyesi
 220e836b	Vinyl Modifiye Atölyesi
@@ -15191,8 +15191,8 @@ db278a9c	Hayvanlı Kraker
 870ec65f	Anthony Herndon
 eb04dd30	Anthony Poke II
 57d2fd51	Antonio Manav
-5cf5f375	Görünüm Şüphesi
-c62ecc79	Görünüm Şüphesi
+5cf5f375	Eşkal Şüphesi
+c62ecc79	Eşkal Şüphesi
 f72ff560	Atari Makineleri
 0342d92e	Geliyor musun?
 4bb76bd3	Asher Rodriguez
@@ -15241,7 +15241,7 @@ e58c29f3	Blanco Anıtı
 823ee454	Blazin' Phoenix
 3fc5dfdf	Blazing Mallard
 e22f81ac	Blazing Mallard
-6f6746aa	Takılar ateş ediyordu.
+6f6746aa	Takılar yakıyordu.
 3317f7b9	Bluegrass Kuzey
 0fecb163	Bluegrass Güney
 a6c23ac3	Boardwalk Oteli
@@ -15279,7 +15279,7 @@ c6069ca3	Burg Tesisi 3
 b506faa8	Burg Tesisi 4
 9acdc636	Burg Tesisi 5
 47fa117d	Spor Şık
-12c355d3	Yakalandı & Harcandı
+12c355d3	Tutuklanma & Ölüm
 969b54b0	Kelebek Gözlük
 8063dc3c	Kapıyı Aç
 d6cb79e7	Kara Aracıyla
@@ -15336,7 +15336,7 @@ c9f82eda	Class Act Comet
 ea2888c0	Temiz Soygunlar
 57568507	Temiz Soygunlar
 82cd457e	Hedefi Temizle
-d2db53c0	Aranmanı temizle
+d2db53c0	Şüpheyi üzerinden at
 0148cada	Climaco İstasyonu
 d24fc72f	Clip & Fade Bar
 d19aac7f	Şempanze Clive
@@ -15374,7 +15374,7 @@ c2b8fbd1	Deadringer 1922
 919aa199	Raina'nın icabına bak
 d1e3e73e	Krupiyenin Seçimi
 ad3cfad4	Ölümler ve Kayıplar
-5c0bde53	Sağlam Savruldu
+5c0bde53	İdare Eder
 5ce6a972	Del Perro Erode
 ead767fd	Delamore Köprüsü
 3d819159	Teslimat Yöntemi
@@ -15471,7 +15471,7 @@ b9176163	Aracını Al
 389faced	ATV'den in
 6c2d3c54	Biraz kestir.
 67234635	Kaçış Aracı
-4e4be138	Kızıl Uzun Saç
+4e4be138	Kızıl Uzun Tüylü
 9ea76b1b	Giorgio'nun Furia'sı
 cd2ae66c	Giorgio'nun Thrax'ı
 84023086	Kızım hemen ara beni
@@ -15921,7 +15921,7 @@ a1de427f	Kasa şifresi: 2532
 69db2a22	Kasa şifresi: 5853
 b9c84160	Kasa şifresi: 6815
 1732c9bd	Kasa şifresi: 7256
-2693a597	Salon - Ana
+2693a597	Salon - Usta
 3ce21a73	Salton Üst Geçidi
 18512398	Saltrock Köprüsü
 aa41b184	Scattered Pines
@@ -15976,7 +15976,7 @@ be66dc9a	Kontrol Noktasını Atla
 a5be854e	Vurkaçlar
 8e4cc5b2	Kapan Kaplumbağa
 e41ea0bc	Kapan Kaplumbağa
-990a6b29	Keskin Nişancı Uzaklaştır
+990a6b29	Dürbün Uzaklaştır
 65cd7204	O zaman aramaya başla.
 3ad20578	Yükselen Anka
 ec5a6f96	Yükselen Anka
@@ -15991,7 +15991,7 @@ c2546602	İspanyolca (İspanya)
 2bf32443	Makyaja Harcanan
 03c5b3ef	Atıştırmalıklara Harcanan
 b094ecbf	Zombix'e Harcanan
-9baafb55	Klasik Sporlar
+9baafb55	Klasik Spor Arabalar
 7b5707b3	Spor Modifiye Dükkanı
 0555971d	Kimyasal Püskürt
 1c9b6a91	Standart Kaniş
@@ -16565,7 +16565,7 @@ a79e2bf3	Göz At ~1~ / ~2~
 831ae74e	Bruiser Super400
 5201468f	Brute Kiralık Otobüs
 bfd836e0	Buck'ın Rehincisi
-5677e165	Şahlanma Tamamlandı
+5677e165	Ödeme Tamamlandı
 c2624b30	Buckingham Swift
 845ee1bf	Bugners Kaçamakları
 41db0030	Bugstars Burrito
@@ -16789,7 +16789,7 @@ b7addb80	Freddie'nin Dubsta'sı
 8427fe79	Freddie'nin Dubsta'sı
 d801ff69	Freddie's Outlet
 51fe02cc	Taze çamaşır ;)
-b5e05c32	Ön - Suçlu
+b5e05c32	Paravan - Suç
 e09c9492	İlaçlama Evi
 e2cc7027	GRAND THEFT AUTO
 0be5da1c	GTA+ Aboneliğini İptal Et
@@ -16922,7 +16922,7 @@ f801e6b4	Kingfishers W-22
 d6e9dad5	Kit Car konumu
 90b2184a	Kraken Heykeli
 defe2590	DALMAYI ÖĞRENDİN Mİ?
-08ca27bf	OYUNCU POLİSİ ATLATTI
+08ca27bf	OYUNCU ŞÜPHESİ KALKTI
 c4722a91	LSPD bir bok değil!
 82c00a27	LTD Gas - Hamlet
 ed785e2a	La Cascara Moteli
@@ -17100,8 +17100,8 @@ daa2f025	Mor Saztavuğu
 049aae4d	RON Şarküteri Tezgahı
 1126d213	RON Benzinlik - Salton
 7fec961b	Yarış Mücadelesi
-ad62b54c	Aranma Seviyesini Artır
-ccb52391	Aranma Seviyesini Artır
+ad62b54c	Şüphe Seviyesini Artır
+ccb52391	Şüphe Seviyesini Artır
 0920804c	Şaha Kalkan Aygır
 c5ccc8e7	Şaha Kalkan Aygır
 98453489	Rancher isteyen var mı?
@@ -17205,7 +17205,7 @@ e219f821	Speedy Boomazoom
 cf6c7a0b	Alkole Harcanan
 7dc8f1e8	Garajlara Harcanan
 97c37c1d	Dövmelere Harcanan
-2c6a6c1a	Spor Araç Kaçakçısı
+2c6a6c1a	Çalıntı Spor Araba Alıcısı
 6b4f2713	Deste Üstüne Deste
 fa8708ff	Tamamlanan Aşamalar
 db50238e	Lekeli Dublon
@@ -17834,7 +17834,7 @@ a022c9a6	Gel bana bir el at!
 2d393731	Gel beni al!
 28ba4c83	Gel beni al!
 f074342d	Kamu Hizmeti
-2336f2d2	Yerleşke - Ana
+2336f2d2	Yerleşke - Usta
 fc17a7af	Koni 163 - Salton
 ba699c70	İnşaat Alanı
 a7ab69eb	Üst Kolu Kontrol Et
@@ -17911,7 +17911,7 @@ ed9cb45c	Elven Queen Youga
 ef04cb6e	Otomatik Sürüşü Aç
 122368c7	Enforcer Coquette
 e3d51a3d	Enforcer Coquette
-617211f8	Sıcak bölgeye girildi
+617211f8	Şüphe bölgesine girildi
 5be4e105	Ekipman ve Paketler
 45541ed7	Polislerden Kaçıldı
 ef3b1255	Evatt Peyzaj
@@ -18003,7 +18003,7 @@ f2b1a1fa	Sola doğrultulmuş silah
 a6a92a21	Benden pas, dostum.
 57a3f74e	Harper Psikiyatri
 0a48ba17	Hazelwood Fidanlığı
-a1339088	Sağlık Üstün Gelir
+a1339088	Can Üstün Gelir
 3ac95dfd	Hellraiser Avarus
 ec117d76	Hellraiser Avarus
 db3c49f4	Henderson Tıp Merkezi
@@ -18074,7 +18074,7 @@ a879b546	Kolt & Ortakları
 f2fc2853	Kolt & Ortakları
 e6aea634	Kolt & Ortakları
 fc486849	Kowaachobee Oteli
-14c3ce72	ARAÇ ARANMASI KAYBOLDU
+14c3ce72	ARAÇ ŞÜPHESİ KALKTI
 44f59bb4	Lacewing Maverick
 3ab7480c	Lacewing Maverick
 c0f4f56c	Lado Del Rio Apt.
@@ -18113,8 +18113,8 @@ ea8d06bf	Marian Giyim
 291dea44	Mariner's Hwy - A
 ba8b8d21	Mariner's Hwy - B
 8acced29	Denizcilik Anlaşmazlıkları
-a5f9d992	Piyasa - İleri Seviye
-0c32b0e4	Piyasa - Başlangıç
+a5f9d992	Pazar - İleri Seviye
+0c32b0e4	Pazar - Başlangıç
 d4a6fb2d	Usta - ~1~, ~2~
 7469c7dc	Jason olarak meditasyon yap
 5db58977	Lucia olarak meditasyon yap
@@ -18280,7 +18280,7 @@ b1817b42	Müstakil Ev
 ca6e324e	Riata Kasası Bulundu
 95cc8f6d	Ride Free H&L .38
 6d79056b	Sağ Analog Sağa
-0b45a7f5	Kaslı ve Parçalı
+0b45a7f5	Kaslı ve Kuru
 7efbd3ae	Daireyi soy
 4d2718e9	Rehinciyi soy
 b8ae6c42	Depoyu soy
@@ -18727,7 +18727,7 @@ ce05db1e	Arka Bahçe Güreşi
 29cd39cd	VC'nin en belalı kızı
 27fd8ac4	Badger Veri Merkezi
 4f0762a1	Bake & Bite Fırını
-737ab92c	Her Kuruşuna Değer
+737ab92c	Bang For Your Buck
 ca9f8abe	Banner Otel & Spa
 2370a5c7	Bareback Bronc Barbekü
 b2f2922d	Bareback Bronc Barbekü
@@ -18998,7 +18998,7 @@ a933f1d5	Çok mutlu görünüyor!
 b38b2d3c	Can - Seviye ~1~
 8a0003e6	Can Güçlendirildi
 41c5d920	Can Güçlendirildi
-dcce83c7	Sıcak Bölgeler Temizlendi
+dcce83c7	Şüphe Bölgeleri Temizlendi
 9ed209db	Heathcliff Heights
 b34c361d	Heathcliff Heights
 60c7c649	Heathcliff Heights
@@ -19383,7 +19383,7 @@ ae3bb950	Jason'la İlgilen
 7c6a2d6f	Kaptan Kamarası
 9199b369	Eğitimli Kadın
 de3612ff	Gerçeklik Payı
-e8780cb6	Kupa Valesi
+e8780cb6	Jack of Hearts
 df50f621	Snowbird Oteli
 d2f12a0c	Bu iş ÇOK BÜYÜK olabilir
 03dd03c7	Bu mal mimli
@@ -19450,7 +19450,7 @@ a938937f	Bir mesaj bekle
 1c9ff33e	~o~~1~~s~ için bekle
 bf8fd70c	Randy'nin orada bekliyorum
 b1de2c04	Beni görmeye gelmek ister misin?
-0b2d1bee	Aranma Yıldızı (Takip)
+0b2d1bee	Aranma Yıldızı (Şüphe)
 b729814a	Uyarı, karnım aç
 8a797b91	Wasteland Off-Road
 01d9ab3d	Wasteland Off-Road
@@ -19644,7 +19644,7 @@ c97f29e0	Anarşist Dominator
 a3f72f23	Kıyamet Stallion
 1d6fb0b6	Arcadia Towers Doğu
 35b00a82	Güvenlik Sistemini Kur
-3517534d	Teslimat Ayarla ~1~
+3517534d	Teslim Alma Ayarla ~1~
 8649cd48	Sanat Dükkanı Asit Paravanı
 869673e5	Assassin Nipper .38
 462e72d1	Avustralya Çoban Köpeği
@@ -19822,7 +19822,7 @@ e06f7be3	Walton Meyve Outlet
 5e1a2656	Hassikkkkkktir, huzur içinde yat Yago.
 7236bf5b	Fuzzard Tahliye Kanalı
 57a7c0d8	Fuzzard Tahliye Kanalı
-7d9ab0b9	ARAÇ ARANMA RİSKİ ARTTI
+7d9ab0b9	ARAÇ ŞÜPHESİ ARTTI
 58190d21	Aranma seviyesi kazan
 c75b30c5	Benzinlik ve Market
 cc482670	Gator Plaza Otoparkı
@@ -19877,7 +19877,7 @@ c4bfd670	Kingpin Bowling'e Uğra
 3c8722f0	Hoffman Gözlemevi
 8bf40014	Dur bekle, geliyorum
 ce81873b	Harbiden şaşırdım.
-6686e23c	Olta İğnesi - Orta Seviye
+6686e23c	Kanca - Orta Seviye
 8c18352d	Hoopla İnşaat
 9ea50bf5	Hoopla İnşaat
 80363751	Umarım buna değer.
@@ -19941,7 +19941,7 @@ e8d7ea3e	La Perle Torbacı Evi
 8679d84b	LaDonna's Soul Food
 73ef2bc6	Lake Bonner Konutları
 41c6ee2c	İniş Takımı Kırık
-7d221982	Şerit Takip: Basit
+7d221982	Şerit Asistanı: Basit
 b75d0a52	Yakalanan En Büyük Balık
 e9a7eee7	En Büyük Balık Ağırlığı
 d8c60e31	Lawson'ın Hurdalığı
@@ -20723,7 +20723,7 @@ c0bca4fe	Kingfishers Yerleşkesi
 a1c26dc6	Bulunan Kit Car Şasileri
 0927a5de	La Perle Otoparkı
 a8d31f50	Land of Plenty Çiftlikleri
-b305fd09	Şerit Takip: Dinamik
+b305fd09	Şerit Asistanı: Dinamik
 2d5716fc	Büyük Hayvan Avcılığı
 21136ca7	~o~Bölgeyi~s~ terk et
 467ee032	~o~Bankayı~s~ terk et
@@ -20739,7 +20739,7 @@ c05ff6bc	Leonida Kredi Birliği
 4a14af3c	Teğmen Odası Kasası
 a39646d3	Teğmen Odası Kasası
 13583183	Little Hardin Adası
-43e45b70	Öldürücü Olmayan Mühimmat Yükle
+43e45b70	Öldürücü Olmayan Mermi Doldur
 af0be053	Kilitli Araştırma Alanı
 5365e432	Kilitli Araştırma Alanı
 02ded3ad	Depo şifresi 7700.
@@ -20775,7 +20775,7 @@ cb41c0f1	Mer-Can Polis Patlaması
 a644f59e	Milk King - Downtown
 8a77e4ed	Miller & Sons Terzisi
 78b3dd65	Görev Simgesi: Andrea
-f0aecd45	Görev Simgesi: Andrés
+f0aecd45	Görev İşareti: Andrés
 32cc2034	Görev Simgesi: Bailey
 50a05d20	Görev Simgesi: Boobie
 4e77b697	Görev Simgesi: DWNPLY
@@ -21274,8 +21274,8 @@ ad26e74d	Çatı kiremitlerini onar
 b3370e2a	Freddie'nin '92 Patriot'ı
 e9391ce1	Freddie, Jason, Lucia
 0aca4514	Fridge 319 - Downtown
-36b3cd8c	Berber Önü Ot
-5c2625a2	Berber Önü Ot
+36b3cd8c	Berber Dükkanı Ot Paravanı
+5c2625a2	Berber Dükkanı Ot Paravanı
 82490ff2	Frontier Golf 9 Delik
 e26a6bf7	Siktir, iyi misin????
 9671cf2f	Gellhorn Avlanma Noktası
@@ -21309,11 +21309,11 @@ adb67f47	Griffin 3 Sayılık Alan
 f744c689	Gulf Coast Kutu Kaplumbağası
 24565e0b	Gulf Coast Kutu Kaplumbağası
 b0b99634	H. R. Plastik Cerrahi
-5ecc4194	ARANMA ARTIŞI ~1~~2~~3~
+5ecc4194	ŞÜPHE ARTTI ~1~~2~~3~
 9c513a2d	~o~Cihazı~s~ hackle
 8c352e71	~o~Cihazı~s~ hackle
 4676b8a3	Halifax, Jason, Lucia
-1a2bb80f	Hamlet Polis Yediemin Parkı
+1a2bb80f	Hamlet Polis Çekici Otoparkı
 ebf54aaf	Sağlık Benlik Mutluluk
 50d4cac9	Hey, şu noktaya bak.
 75225c9b	Hillside Şaraphane Evi
@@ -21479,7 +21479,7 @@ d644ae95	Bilardo - Jacob's Tavern
 a8169d02	Bilardo - Jacob's Tavern
 87abc264	Bilardo - Tiki Touchdown
 41dbd32d	Bilardo - Tiki Touchdown
-3eb29bc3	Port Gellhorn Yediemin Otoparkı
+3eb29bc3	Port Gellhorn Çekici Otoparkı
 1705cb0d	Port Gellhorn Yarış Pisti
 daa8bc85	Port Vice City Tüneli
 940b96f3	Portekiz Fırkateyni Denizanası
@@ -21521,7 +21521,7 @@ c2fb951b	Saint Attaway Adaları
 ebf90895	Suçluyu Tara
 0825b309	Scarlet'in Montagne XL'i
 24e68e2a	Havaalanını Gözetle
-3f3956b7	Ekran Anlatımı (Açık)
+3f3956b7	Ekran Seslendirmesi (Açık)
 fbce2d21	Blanc & Giroux'yu Ara
 3f942508	Pelican Valley'yi Ara
 69f3fd0b	Skala Diamonds'ı Ara
@@ -21593,7 +21593,7 @@ faf6a39b	Thrax için sağ ol!
 a7a08a03	Bu işlem geri alınamaz.
 74b919d5	Bu işlem geri alınamaz.
 a50a22a2	Bu işlem geri alınamaz.
-566ab22d	Bu araç aranıyor
+566ab22d	Bu araç şüpheli
 7ee0cdf8	Thompson Court Garajı
 05ed16a9	Thompson Court Garajı
 50da3990	İkinci El Giyim Mağazası
@@ -21872,7 +21872,7 @@ c5606f6c	Griffin Yerleşkesi Poligonu
 0ae92ecd	Griffin Atış Poligonu
 05f9a493	Griffin Atış Poligonu
 d9621c54	Griffin Atış Poligonu
-32dee574	ARANMA TEMİZLENDİ ~1~~2~~3~
+32dee574	ŞÜPHE TEMİZLENDİ ~1~~2~~3~
 6e1e621e	Okul nöbetçisi kılıklı zenci
 d0818144	~o~Kalabalığı~s~ hallet
 cbb991b6	Lucia ile Kahve İç
@@ -22177,8 +22177,8 @@ e265a47d	Alderney Joe's - Salton
 3c113127	Tüm önemli değerli eşyalar bulundu
 46dd96a6	Allied Crystal Boru Hattı
 44f2dbf4	Alpha Sports - Şehir Merkezi
-dad4e9df	Ambrosia Polis Yediemin Otoparkı
-6d169dce	Ambrosia Polis Yediemin Otoparkı
+dad4e9df	Ambrosia Polis Çekici Otoparkı
+6d169dce	Ambrosia Polis Çekici Otoparkı
 8237f599	Ambrosia, su kenarı.
 1f93a8a8	Antik Tören Maskesi
 3e5a68a3	Annabelle, Jason, Lucia
@@ -22198,7 +22198,7 @@ bba84b85	Benefactor Schafter V12
 ea4976dd	Bobcat Key Avlanma Noktası
 4ff93353	Bonita Court Yaya Köprüsü
 93ee1cbd	Breakwater Taş Ocağı Kulesi
-77c269ae	BuckMe Seviyesi: İliği Kurutulmuş
+77c269ae	BuckMe Seviyesi: Tam Takır
 2c42e1c5	Buckingham Windsor Drop
 64bbf62f	Buckingham Windsor Drop
 569fb1c7	Buckingham Windsor Drop
@@ -22759,7 +22759,7 @@ a4e2cfc9	Kenny Brewster Özel
 a25376e3	Kettlebell Savurma (24 kg)
 94185a6d	Kettlebell Savurma (28 kg)
 c6c43fc8	Kettlebell Savurma (32 kg)
-89928cb0	Key Lento Polis Yediemin Otoparkı
+89928cb0	Key Lento Polis Çekici Otoparkı
 8a812fb9	Knick Knack Kürek Kulübesi
 94f901cc	La Villette Havuz Başı Barı
 95e3c5a7	Leaf Links Şampanya Barı
@@ -23163,8 +23163,8 @@ cf7a7d05	Toplam Alınan Aranma Yıldızı
 37a6cc48	Öfffff bu çok saçma.
 e25a34fe	Iıııı... Jay? Yaşıyor musun?
 a9ecb4be	Markasız Mobilya Mağazası
-0bfa5526	Vice Beach Polis Yediemin Otoparkı
-1765e4e1	Vice Beach Polis Yediemin Otoparkı
+0bfa5526	Vice Beach Polis Çekici Otoparkı
+1765e4e1	Vice Beach Polis Çekici Otoparkı
 c32264bb	Vice City Havalimanı Merkez
 c21698b4	Vice City Havalimanı Merkez
 7617ba32	Vice City Havalimanı Merkez
@@ -23587,7 +23587,7 @@ ad8292b6	Ayıp ayıp, beni takmıyorsun ha!
 b39f5ab8	Şu anda mevcut görev yok
 4a4231f7	Kuzey Leonard County Demiryolu
 163f8985	~o~Yazar kasayı~s~ aç
-bbce07eb	Port Gellhorn Polis Yediemini
+bbce07eb	Port Gellhorn Polis Çekici Otoparkı
 e52c7319	Port Gellhorn İstasyon Garajı
 70ddcd20	Port Gellhorn İstasyon Garajı
 24be07d7	Olumlu Mizaç Değişimleri
@@ -23753,8 +23753,8 @@ daff828b	Charles'ın dairesini araştır
 d0a574b6	Killtelligence stok yenileme ödemesi
 28913495	LOB SMAÇ~n~~n~D'ANGELOU MILES
 538ecb9c	~o~Giyim mağazasından~s~ çık
-49d69ad9	Leonard County Şerif Yediemin Otoparkı
-d3bdf462	Leonida Otoyol Devriyesi Yediemin Otoparkı
+49d69ad9	Leonard County Şerif Çekici Otoparkı
+d3bdf462	Leonida Otoyol Devriyesi Çekici Otoparkı
 507f0018	Doğası Gereği Ölümcül~n~Tom Everett
 41588838	Görev İşareti: Ambulans Takipçisi
 fe95893f	Leonida Üstünlüğü Anıtı

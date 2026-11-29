@@ -10,7 +10,7 @@ b419405f	Topher Lee Mocha
 36bd3023	Bennet "Koca Eller" Robicheaux
 ed80801f	18.
 179510af	Topher Lee Mocha
-677ee0d9	ÇAMURKRAL1
+677ee0d9	MUDK1NG
 234410b4	Ricky "Koca Rick"
 820610cb	Benicio "BB"
 201ae0bd	Wade Howard
@@ -164,7 +164,7 @@ bca69940	7.
 a398e96d	Dönüş
 fdafc908	MSEC:Havada Kalma
 a55c8996	Pelona
-d717c9cc	ÇAMURKRAL1
+d717c9cc	MUDK1NG
 c48349ea	Manuel
 6f9859f7	Uyku Vakti
 f4b979a2	Bubba Gunn
@@ -586,7 +586,7 @@ fb591913	Iskalamak puanını etkiler. Hedefleri vurgulamak ve atışını hizala
 d723816e	Sınıf
 ea3221c4	Döngü Aralığı
 b084d1a0	Saloon Range
-a87b0de0	Piyasa Aralığı
+a87b0de0	Pazar Poligonu
 6a0acdde	Alien Range
 57c699ae	Av Alanı
 df3e2df0	Başlangıç
@@ -1069,7 +1069,7 @@ a92a4fe6	UFO
 9a54cfb7	KTY
 fc73c36b	Street Trash 3: DeZombifier
 4e57d90e	Time Jackers: Geri Sar
-a9ffed23	Her Kuruşuna Değer
+a9ffed23	Bang For Your Buck
 5cfe4e95	Atari Makinesi
 a753905c	Öldürmelerden kazanılan ~b~XP~b~ miktarını kalıcı olarak artır~n~%~1~ > %~2~
 e48d5078	Zombilere hasar vererek ~b~Can~b~ kazan, ancak artık ~b~Can Paketleri~b~ çıkmaz.
@@ -2340,7 +2340,7 @@ fb67f47e	Lu... Hayır
 98169228	~o~Asansörle~s~ terasa çık
 2617e420	~o~Big House Storage Inc~s~'e git
 1c83aa21	~o~Andrea~s~ ile konuş
-33096ccd	Leonida genelinde polisler ve NOOSE ajanları alarma geçirildi; sıcak bölgeden kaçılamaz.
+33096ccd	Leonida genelinde polisler ve NOOSE ajanları alarma geçirildi; şüphe bölgesinden kaçılamaz.
 f03d5cbf	Lucia'yı yüzüstü bıraktın.
 6b1f3ad8	Sabit disk yok edildi.
 fc6164f8	Heykel kutusunu kaybettin.
@@ -2983,7 +2983,7 @@ d1215f97	~o~Arabanın kapısını~s~ aç
 8ac02487	Dre'Quan öldü.
 7d45caa3	Vale
 903908bd	KD
-ae944292	İmha Et
+ae944292	Etkisiz Hale Getir
 2292ceb4	Satıcıyla ve adamlarıyla kapış
 9adb92c8	~o~Dre'Quan~s~'a eşlik et
 100266ff	~o~Crowex satıcısıyla~s~ buluş
@@ -3189,7 +3189,7 @@ f927c2c9	ayyy bunun da husumeti varmış hahaha
 1f1882a7	vayyy amkkk
 14cac2d5	Nakavt et şu orospu çocuğunu
 d64442af	HOP!
-e51942ad	bu ateş ediyo!!!
+e51942ad	bu yakıyo!!!
 c387829c	burda durumlar fenaaa~BLIP_EMOJI_FACE_HEARTS~
 b8870286	BladeFace00
 edb24324	Dans Et
@@ -4624,7 +4624,7 @@ da5993ad	Donnie'nin ~o~karavanına~s~ gir
 8728f63b	Hazır olduğunda ayrıl
 2a272e2c	Beyzbol şapkasını takmak için ~INPUT_GAME_MENU_ACCEPT~ tuşuna bas
 c808f27e	~o~Parayı~s~ al
-dfbbae20	~o~Yediemin otoparkında~s~ Phoenix'i ara
+dfbbae20	~o~Çekici otoparkında~s~ Phoenix'i ara
 ec42081d	~o~Cal~s~'ın yanına dön
 8b7f6413	İstenmeyen İlgi
 65098485	Cal öldürüldü.
@@ -4638,10 +4638,10 @@ d3b388ff	Eşyalarına gitmek için ~INPUT_SELECT_NEXT_WHEEL~ tuşuna bas
 e15390ec	Phoenix'i ~o~yeniden boyat~s~
 eba088dd	Polisleri atlat
 c04f5ad0	~o~Phoenix~s~'i çal
-853a8eeb	Phoenix'i ~o~yediemin otoparkından~s~ çal
+853a8eeb	Phoenix'i ~o~çekici otoparkından~s~ çal
 42e1f2d4	Cal ile ~o~Hamlet~s~'e sür
 0b90f968	Şüphe çekmemek için aracını dikkatli sür. Polisler yine de yüzünden ve kıyafetlerinden kim olduğunu teşhis edebilir.
-4207a177	Polisler artık Jason'ın aracını tanıyamıyor; bu da sıcak bölgedeyken seni fark etmelerini zorlaştırıyor.
+4207a177	Polisler artık Jason'ın aracını tanıyamıyor; bu da şüphe bölgesindeyken seni fark etmelerini zorlaştırıyor.
 57f4e975	Mevcut hedefini görmek için istediğin zaman ~INPUT_REVEAL_HUD~ tuşuna bas.
 787b7d2e	Hedef
 470a8114	Nakit
@@ -4803,7 +4803,7 @@ dba45050	Moonstone Butik
 b3696ccf	Asidi toplamak için bir çantayı bırak ya da ~b~kişisel aracına ~BLIP_STYLE_PERSONAL_VEHICLE~~b~ koy.
 d3d81caf	Kira
 d7298caf	İncele
-cb164a91	İmha Et
+cb164a91	Etkisiz Hale Getir
 c6b5dafa	Brian'ın kirasını bul
 41361ce6	~o~Tezgahtarla~s~ konuş
 02f11767	Tezgahtar
@@ -6285,12 +6285,12 @@ a36d2958	Ayrıl
 e39c7f14	Kurbağayı Yala
 cdf92169	Domestobot
 6a9cca06	EVİNE GİT, DOSTUM...
-d5ea221e	SAHTE
+d5ea221e	ALAY ET
 e79ab607	TEKRAR MERHABA
 713eb41d	HÂLÂ ORADA MISIN...?
 a4b2d033	TEKRAR MERHABA...?
 727b2803	Tuhaf Ses
-c40167e5	SAHTE
+c40167e5	ALAY ET
 84dca5c7	NE SİKİM...?
 c55bfb8e	ALO...?
 d4545ae3	Ayağa Kalk
@@ -6303,7 +6303,7 @@ cfd03096	DÖNGÜYÜ KIR
 3ca5d3b6	Frances
 b4b043bd	Quintana
 582c0ab6	Russo
-716e58d3	Başbakan
+716e58d3	PrimeMinister
 14f09fd9	Kraliçe
 8b2eb370	Bir İşler Çeviriyor...
 dda14ed1	Çok Konuşuyorsun
@@ -6323,7 +6323,7 @@ e3992f64	Daha fazla paran olduğunda silah almak için sonra tekrar gelebilirsin
 7c679c4e	Hazır olduğunda ayrıl
 d140e060	~o~Andrew'un~s~ envanterine göz at
 72a69027	~o~Andrew~s~'a yaklaş
-70a25341	Silahlar ve Eklentiler
+70a25341	Silahlar ve Modlar
 cf38c743	Konuş
 eb25f499	Konuşmak için ~INPUT_INTERACT_LOCKON_POS|UrgentPulse~ bas
 5f53d9f7	Hazır olduğunda ayrıl
