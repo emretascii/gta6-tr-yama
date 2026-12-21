@@ -13,7 +13,7 @@ GTA VI’nın PC portlarında menüleri, görev metinlerini ve altyazıları Tü
 [![VODKA kurulumu](https://img.shields.io/badge/VODKA-Kurulum-4f46e5?style=for-the-badge)](#vodka-launcher)
 [![PortWatch portları](https://img.shields.io/badge/PortWatch-Portlar-0369a1?style=for-the-badge)](#diğer-portwatch-portları)<br>
 [![EXE Değişikliği](https://img.shields.io/badge/EXE%20De%C4%9Fi%C5%9Fikli%C4%9Fi-Yok-0f766e?style=for-the-badge)](#öne-çıkanlar)
-[![VirusTotal v1.0.1 · Önceki tarama 0/56](https://img.shields.io/badge/VirusTotal%20v1.0.1-0%2F56-16a34a?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/2c89921ae7e274fd91e3fdef825eb602f83a7873de9d7a5ac4590eba2a8a870d)
+[![VirusTotal v1.0.3 · 0/69 (DeepInstinct hariç)](https://img.shields.io/badge/VirusTotal%20v1.0.3-0%2F69%20%28DeepInstinct%20HAR%C4%B0%C3%87%29-16a34a?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/b048f83160ef21a77c0f07d59ceb8c2de8da61d69d874c2613fef40bc3cda9b9)
 
 <a href="https://github.com/emretascii/gta6-tr-yama/releases"><img alt="Toplam indirme sayısı" width="402" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Femretascii%2Fgta6-tr-yama%2Frozet%2Fdownloads.json&style=for-the-badge"></a>
 
@@ -93,7 +93,7 @@ Her zamanki gibi `series-x.cmd` veya `series-s.cmd` ile başlatın. larp pencere
 
 ### Larp More Better (LMB)
 
-LMB, `bin` içindeki harici `winmm.dll` dosyasını kullanmaz. Yamayı `mods` klasöründen yükleyin:
+LMB, `bin` içindeki harici `winmm.dll` dosyasını kullanmaz. Yamayı `mods` klasöründen yükleyin. Bu kurulum için yamanın **v1.0.3** veya daha yeni sürümü gerekir.
 
 1. LMB klasöründe, `bin` ile aynı düzeyde `mods` klasörünü açın. Yoksa oluşturun.
 2. `winmm.dll` dosyasının adını **`tr_yama.asi`** yapın ve `tr_yama` klasörüyle birlikte `mods` içine taşıyın.
@@ -299,13 +299,13 @@ Varsayılan `safe_font = 1` ayarı `ğ, ş, ı, İ` harflerini `g, s, i, I` olar
 
 Windows Güvenliği’nde [Koruma geçmişini](https://support.microsoft.com/tr-tr/windows/security/windows-security/protection-history-in-the-windows-security-app) açıp hangi dosyanın işaretlendiğini kontrol edin. Kaynağından emin değilseniz dosyayı karantinada bırakın.
 
-[v1.0.1 paketindeki](https://github.com/emretascii/gta6-tr-yama/releases/tag/v1.0.1) `winmm.dll` dosyasının SHA-256 değerini PowerShell’de `Get-FileHash .\winmm.dll -Algorithm SHA256` ile karşılaştırabilirsiniz.
+[v1.0.3 paketindeki](https://github.com/emretascii/gta6-tr-yama/releases/tag/v1.0.3) `winmm.dll` dosyasının SHA-256 değerini PowerShell’de `Get-FileHash .\winmm.dll -Algorithm SHA256` ile karşılaştırabilirsiniz.
 
 ```text
-2C89921AE7E274FD91E3FDEF825EB602F83A7873DE9D7A5AC4590EBA2A8A870D
+B048F83160EF21A77C0F07D59CEB8C2DE8DA61D69D874C2613FEF40BC3CDA9B9
 ```
 
-Rozetteki **0/56**, [7 Aralık 2026 tarihli README’de](https://github.com/emretascii/gta6-tr-yama/blob/b69006bfac40c0e3913806d2891f040232456de2/README.md#windows-defender-trojan-diyorsa-yanlış-alarm) bu dosya için kaydedilen tarama sonucudur. [Güncel VirusTotal raporunu açın](https://www.virustotal.com/gui/file/2c89921ae7e274fd91e3fdef825eb602f83a7873de9d7a5ac4590eba2a8a870d).
+Rozetteki **0/69**, bu dosyanın 22 Aralık 2026 tarihli VirusTotal taramasında DeepInstinct dışındaki 69 motorun sonucudur. Dosyayı yalnızca DeepInstinct’in yapay zekâ tabanlı taraması işaretliyor (toplam sonuç 1/70); aynı motor v1.0.1’in DLL’ini de işaretliyor. Microsoft dahil diğer motorlar temiz. [Güncel VirusTotal raporunu açın](https://www.virustotal.com/gui/file/b048f83160ef21a77c0f07d59ceb8c2de8da61d69d874c2613fef40bc3cda9b9).
 
 [Kaynaktan derleme](#kaynaktan-derleme)
 
