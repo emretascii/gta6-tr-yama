@@ -55,6 +55,7 @@ Milyar dolarlık bütçeye Türkçe sığmadı; biz **572.462 satırı** sığd�
 | Hangi portu kullanıyorsunuz? | Dosyaları nereye kopyalayacaksınız? |
 | --- | --- |
 | [LarpCity / CNF-Larp (Windows)](#larpcity-cnf-larp) | `Larp\bin` içinde `larp.exe` dosyasının yanına. |
+| [Larp More Better (LMB)](#larp-more-better-lmb) | `winmm.dll` dosyasının adını `tr_yama.asi` yapıp `tr_yama` klasörüyle birlikte `larp-more-better\mods` içine. |
 | [VODKA Launcher](#vodka-launcher) | **Modlar → Klasörü aç** ile açılan `mods` klasörüne. |
 | [Americas Launcher](#americas-launcher) | **Modlar → Klasörler** altında kullandığınız portun mod klasörüne. |
 | [VIctory, Darner, Leonida ve diğer PortWatch portları](#diğer-portwatch-portları) | [Port listesinde](#diğer-portwatch-portları) kendi sürümünüzün satırına bakın. |
@@ -89,6 +90,25 @@ Her zamanki gibi `series-x.cmd` veya `series-s.cmd` ile başlatın. larp pencere
 > larp’ın kendi arayüzünü de Türkçe yapmak için **F10** menüsünden Türkçeyi seçin veya `LARP_LANGUAGE=tr` ayarını kullanın. Bu ayar yalnızca larp’ın dilini değiştirir.
 
 [▶ İBRAHİM ÖZDEMİR ile LarpCity’de yama kurulumu · 03:55](https://www.youtube.com/watch?v=8-BKHUG9byo&t=235s)
+
+### Larp More Better (LMB)
+
+LMB, `bin` içindeki harici `winmm.dll` dosyasını kullanmaz. Yamayı `mods` klasöründen yükleyin:
+
+1. LMB klasöründe, `bin` ile aynı düzeyde `mods` klasörünü açın. Yoksa oluşturun.
+2. `winmm.dll` dosyasının adını **`tr_yama.asi`** yapın ve `tr_yama` klasörüyle birlikte `mods` içine taşıyın.
+3. Daha önce `bin` içine kopyaladığınız yama `winmm.dll` dosyası varsa kaldırın.
+
+```text
+larp-more-better/
+├── larp-launcher.exe
+├── bin/
+└── mods/
+    ├── tr_yama.asi
+    └── tr_yama/
+        ├── tr_yama.ini
+        └── *.tsv
+```
 
 ### VODKA Launcher
 

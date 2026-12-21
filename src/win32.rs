@@ -65,8 +65,27 @@ pub struct MEMORY_BASIC_INFORMATION {
     pub Type: u32,
 }
 
+#[repr(C)]
+pub struct MODULEINFO {
+    pub lpBaseOfDll: *mut c_void,
+    pub SizeOfImage: u32,
+    pub EntryPoint: *mut c_void,
+}
+
 #[link(name = "kernel32")]
 unsafe extern "system" {
+    pub fn K32EnumProcessModules(
+        hProcess: HANDLE,
+        lphModule: *mut HMODULE,
+        cb: u32,
+        lpcbNeeded: *mut u32,
+    ) -> BOOL;
+    pub fn K32GetModuleInformation(
+        hProcess: HANDLE,
+        hModule: HMODULE,
+        lpmodinfo: *mut MODULEINFO,
+        cb: u32,
+    ) -> BOOL;
     pub fn DisableThreadLibraryCalls(hLibModule: HMODULE) -> BOOL;
     pub fn GetModuleHandleW(lpModuleName: *const u16) -> HMODULE;
     pub fn LoadLibraryW(lpLibFileName: *const u16) -> HMODULE;

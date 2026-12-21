@@ -13,10 +13,14 @@ use std::ffi::c_void;
 use std::sync::Once;
 
 use win32::{
-    BOOL, DLL_PROCESS_ATTACH, DisableThreadLibraryCalls, GetModuleHandleW, GetProcAddress,
-    GetSystemDirectoryW, HMODULE, LDR_DLL_NOTIFICATION_DATA, LDR_DLL_NOTIFICATION_REASON_LOADED,
-    LdrRegisterDllNotificationFn, LoadLibraryW, wide,
+    BOOL, DLL_PROCESS_ATTACH, DisableThreadLibraryCalls, GetCurrentProcess, GetModuleHandleW,
+    GetProcAddress, GetSystemDirectoryW, HMODULE, K32EnumProcessModules, K32GetModuleInformation,
+    LDR_DLL_NOTIFICATION_DATA, LDR_DLL_NOTIFICATION_REASON_LOADED, LdrRegisterDllNotificationFn,
+    LoadLibraryW, MODULEINFO, wide,
 };
+
+/// Modules at or below this size cannot be `game_scarlett_master.exe`.
+const MIN_GAME_IMAGE_SIZE: u32 = 0x0500_0000;
 
 include!(concat!(env!("OUT_DIR"), "/winmm_proxy_gen.rs"));
 
@@ -61,8 +65,35 @@ unsafe extern "system" fn on_dll_notification(
     }
     unsafe {
         let loaded = &(*data).Loaded;
-        if !loaded.DllBase.is_null() && loaded.SizeOfImage > 0x0500_0000 {
+        if !loaded.DllBase.is_null() && loaded.SizeOfImage > MIN_GAME_IMAGE_SIZE {
             let _ = hook::try_install_on_module(loaded.DllBase as usize, loaded.SizeOfImage as usize);
+        }
+    }
+}
+
+/// Hooks the game if it was mapped before this DLL was loaded.
+///
+/// larp-more-better loads `mods\\*.asi` after `game_scarlett_master.exe`, so the notification
+/// registered in `DllMain` never fires for it there.
+unsafe fn install_on_loaded_modules() {
+    let mut modules: [HMODULE; 1024] = [std::ptr::null_mut(); 1024];
+    let mut needed = 0u32;
+    unsafe {
+        let process = GetCurrentProcess();
+        let bytes = std::mem::size_of_val(&modules) as u32;
+        if K32EnumProcessModules(process, modules.as_mut_ptr(), bytes, &mut needed) == 0 {
+            return;
+        }
+        let count = (needed as usize / std::mem::size_of::<HMODULE>()).min(modules.len());
+        for &module in &modules[..count] {
+            let mut info: MODULEINFO = std::mem::zeroed();
+            let size = std::mem::size_of::<MODULEINFO>() as u32;
+            if K32GetModuleInformation(process, module, &mut info, size) != 0
+                && info.SizeOfImage > MIN_GAME_IMAGE_SIZE
+                && hook::try_install_on_module(info.lpBaseOfDll as usize, info.SizeOfImage as usize)
+            {
+                return;
+            }
         }
     }
 }
@@ -82,6 +113,7 @@ pub extern "system" fn DllMain(hinst: HMODULE, reason: u32, _reserved: *mut c_vo
                     let _ = register(0, on_dll_notification, std::ptr::null_mut(), &mut cookie);
                 }
             }
+            install_on_loaded_modules();
         }
     }
     1
