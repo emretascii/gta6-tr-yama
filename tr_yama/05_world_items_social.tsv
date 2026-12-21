@@ -83,7 +83,7 @@ b7e8e4ca	Yeni bir araç bul
 a2825b11	Lucia ve Cal'ı yarı yolda bıraktın.
 4ac19b43	Balık Tutma Noktası
 6de51d59	Cal'ın Teknesi
-bde7092b	Gelişim
+bde7092b	Figür Yap
 05cdf560	Cal'ın ~o~iskelesine~s~ yanaş
 69e77f34	Cal ile konuş
 daac0d68	~o~Cal~s~'ın yanına git
@@ -118,7 +118,7 @@ c2a7045a	Plastik Tabanca Mermisi
 9aaa64ac	Flaş Bombası
 f84b15c2	Yapışkan Bomba
 6d3194f3	Golf Topu
-7ee6caa1	Bobin Şoklayıcı Şarjı
+7ee6caa1	Coil Şok Tabancası Şarjı
 171f0cf9	İşaret Fişeği Mermisi
 6c7d23b8	SMG Mermisi
 0d05319f	Taarruz Tüfeği Mermisi
@@ -1846,7 +1846,7 @@ f586443a	Sundown Plaj Atleti
 e543c415	Siyah ve Beyaz Süet
 8aeac47f	Lekeli Krem
 8679c4fe	Kullanılmış Rivers 9 Forma
-c47644fa	Sessanta Nove Kort Ayakkabısı
+c47644fa	Sessanta Nove Topuklu Ayakkabı
 56d1c4fc	Shodi Eşofman Şortu
 975a44f0	İkinci El Basketbol Şortu
 126444a6	Soluk Siyah ve Kahverengi Yapraklar
@@ -4147,7 +4147,7 @@ ebd8e8b0	Tüten Çiçekler
 b519e8bc	Yıldız Dansı
 5e9de8c2	Düz Uzun Bob
 b95128fd	Sol Ben Piercingi
-3370e941	Yut
+3370e941	Kırlangıç
 7d24a966	Gezgin Yaması
 4ce86930	Yoğun Sarı Balyaj
 8d8fe946	Tehlikeli Aşk Yaması
@@ -5066,7 +5066,7 @@ a63530b0	KOD
 5f2fa2a6	Retro Groovy
 421e6884	İki Tonlu Şehir Kamuflajı
 185214ec	Klasik Şehir Kamuflajı
-6e9744f9	Deniz İnekleri
+6e9744f9	Manatees
 39615a8e	Kristal Şeffaf
 827c6cc3	Uzak Dur
 e91d38cf	Hakiki OG
@@ -5076,7 +5076,7 @@ e59cacb9	Macenta
 46ff014a	Düz Renk Telefon Kılıfı
 d552cb57	Vava Voom
 5fd8a77c	Yağmacı
-269f350a	Solungaç Keyfi
+269f350a	Gill Joy
 46527340	Savaş Fırtınası
 1640470e	Kalay Grisi
 cd530df0	Kamuflaj Telefon Kılıfı
@@ -5216,7 +5216,7 @@ d4a1453d	Bomber Ceketler
 a3e6053d	Renk
 0169856b	Pro Modifiyeler
 afe8c57e	Track Marks Atlet
-361e0515	Şarjör Stilleri
+361e0515	Dergi Stilleri
 4f13451d	Bikiniler
 4a49854e	Kelepir
 5fdc85b1	Mud Club'daki tüm yarışları tamamla
@@ -5249,7 +5249,7 @@ e06ec68a	Yavaş ama isabetli geleneksel silahlar.
 c42bc6e9	Keten Pantolonlar
 2c6a4699	Maskeler
 380246cd	Kar Tanesi
-6ea386e6	Şarjör Stilleri
+6ea386e6	Dergi Stilleri
 ae2a46d2	İmza Seri
 9ff306d6	Moda
 7ea18700	Bu özel bir araç. Bu aracı kaydedip özel adını kaybetmek istediğinden emin misin?
@@ -5869,7 +5869,7 @@ f40f6314	Uzun Kollu
 75c3a379	Akçaağaç
 686aa37a	Renk Paletleri
 3fa9e356	Çeki Demiri
-d4efa361	Kort Ayakkabıları
+d4efa361	Topuklu Ayakkabılar
 70ffa369	Premium
 eeb5a38d	Döşemeyi Yenile
 0f4f23dd	Spor Formaları
@@ -6041,7 +6041,7 @@ dbb4eba6	Kaplamalar
 65e46bba	Açık Hava
 92df6bf1	Takım Elbise
 15c72bc0	Gömlek Ceketler
-46ea2baa	Cıvatalar
+46ea2baa	Sürgüler
 02506b97	İmza Seri
 42efebcb	Direksiyon Açısı
 1e2bab94	Gece Pantolonları
@@ -6184,7 +6184,7 @@ b305720f	Konsinye Tişörtler
 dffcb236	Gözlük
 10b2f201	Döşeme Düzenleri
 6683b22b	Tıraşlar
-84cd3221	Şarjör Stilleri
+84cd3221	Dergi Stilleri
 6c06f27e	Saç Bantları
 40dcb202	Küpeler
 1d8bb20c	Pilot Gözlüğü
@@ -6275,7 +6275,7 @@ f1287581	Spor
 04e63643	Sağ Arka Bacak
 f06cb603	Spor Ayakkabılar
 ce143675	Sade Crop Üstler
-9962f668	Kas
+9962f668	Muscle
 941c766c	Pembe
 e0c5b67d	Moda
 df3a76a7	Mekanik Nişangahlar
@@ -6446,7 +6446,7 @@ f1797db4	Ayakkabı
 5c6dbdcc	Önerilen
 c7367dff	Renk Seçenekleri
 0504bddc	Varyantlar
-e9857e3a	Cıvatalar
+e9857e3a	Sürgüler
 51817e48	Şarjörlü otomatik ateşli silahlar.
 a9077e07	Tek Parçalar
 23fafe2d	İmza Seri
@@ -6551,14 +6551,14 @@ f3f52084	Cargobob
 59702047	Yüksek performanslı superbike. Şık, gürültülü ve akıl almaz derecede hızlı. Modern güvenlik özellikleriyle gelebilir.
 923bc005	Genellikle ciddi olaylara sevk edilen ağır hizmet tipi ambulans. Gelişmiş güvenlik özelliklerine sahiptir.
 090e2137	Squalo
-05c8a166	Vites
+05c8a166	Shifter
 0881c14e	SFB 1000
 773cc134	Suya iniş yapabilen amfibi helikopter. Kendine özgü küre şeklindeki kokpitiyle hemen tanınır.
 a3aa0174	Uzun aks mesafesi ve benzersiz iç hacmiyle tam boy SUV. Konforlu ve çok yönlü.
 4d73a158	Geniş mürettebat kamaralarına sahip lüks süperyat. Genellikle gelişmiş güvenlikle korunan bir statü sembolü.
 b0e96110	1970'~case_lower~ler~case_end~den kalma klasik cruiser motosiklet. Konforlu bir sürüş için ağır ve sağlam üretilmiştir.
 cac34113	Asterope GZ
-eee54143	Yaprak Biti
+eee54143	Aphid
 b4b2c12f	Alvino V1
 4cf2e1ec	'99 Fieldmaster
 2ce8c1e0	'20 Impaler
@@ -6592,7 +6592,7 @@ c806c320	'98 Stanier
 84bde358	Zorlu ve engebeli arazilerde harikalar yaratan kompakt, sağlam SUV. Çok yönlü, pratik ve çevik.
 a1e8c314	Optimum aerodinamik için tasarlanmış şık silüete sahip son teknoloji süper otomobil. Genellikle gelişmiş güvenliğe sahiptir.
 22b1035d	Yük Dorsesi
-12fe6320	Servet
+12fe6320	Fortune
 f915430b	Suya iniş yapabilen hafif, tek pervaneli deniz uçağı. Leonida'nın coğrafyasına tam uyum sağlar.
 a6818353	'19 Buffalo
 bc1ca373	Küçük, düz tabanlı yolcu teknesi. Sığ sularda balık tutmak için birebir.
@@ -6619,7 +6619,7 @@ d3bf0497	Sportif, orta boy sedan. Sağlamlığı, çok yönlülüğü ve geniş 
 742044f6	'55 Bobcat 500
 b454e4a5	Polis Garda
 a0ca24bd	Sahil güvenlik tarafından sıkça devriye ve kurtarma operasyonlarında kullanılan yüksek performanslı, sert tabanlı şişme bot. Genellikle gelişmiş güvenliğe sahiptir.
-14e2857b	Evsiz
+14e2857b	Transient
 d58aa510	Tarım ve kırsal işlerde kullanılmak üzere üretilmiş sağlam, dayanıklı ATV. Arazi sürüşü için ideal.
 b66f855e	Servis pencerelerine ve geniş bir hazırlık alanına sahip büyük yemek kamyonu.
 f9f80501	Yolcuları kısa mesafelerde taşımak için tasarlanmış deniz taksisi.
@@ -6632,7 +6632,7 @@ f9f80501	Yolcuları kısa mesafelerde taşımak için tasarlanmış deniz taksis
 ab3aa548	Retro tasarıma sahip modern muscle car. Muhtemelen modern güvenlik özellikleriyle gelir.
 e373055e	'65 Dominator
 4100255f	Como
-34f0c579	Kıro
+34f0c579	Bogan
 cb65c5c9	Swamp Blaster
 b56865f7	1950'~case_lower~ler~case_end~in retro tarzına sahip zarif, modern chopper. Konforlu ve kıvrımlı hatlara sahip.
 ac74c599	Shasa
@@ -6694,8 +6694,8 @@ a58d4886	Sağlam ATV. Polis tarafından engebeli veya dar arazilerde devriye ve 
 a81e48b0	Römork
 fba2a8f3	Şık ve fütüristik gövdeye sahip lüks üstü açık coupe. Genellikle gelişmiş güvenlik sistemlidir.
 9b63c8b1	360 derece açıyla patlayıcı mermi ateşleyebilen modern muharebe tankı. Son derece dayanıklı.
-3708e892	Ahbap
-29b6c8bc	Davetsiz Misafir
+3708e892	Mucker
+29b6c8bc	Intruder
 228f88c8	FCR 1000
 38b94886	Coquette
 b624a8e8	Clarion
@@ -6726,7 +6726,7 @@ cce2e907	Uzun yolculuklar için geniş yataklı kabine ve aerodinamik tasarıma 
 56f96a78	Ekstra kalın arka tekerlekli, kompakt ve kaslı chopper. Hızlı ve ağır.
 c8bb4a25	Tek kişilik, üstüne oturmalı kano. Leonida'nın su yollarında gezmenin en sessiz yollarından biri.
 4192ca0e	Polisin kullandığı küçük, sert tabanlı şişme bot. Gelişmiş güvenlik sistemleriyle korunur.
-adbf6a2c	Kretase
+adbf6a2c	Cretacean
 1f286ace	Aerodinamik profilli sportif lüks sedan; genellikle modern güvenlik sistemiyle korunur.
 9479ea85	Arka ve yan kargo kapılarına sahip modern ticari minibüs. Pratik ve çok yönlü.
 fb5a6aea	Çamur ve kum gibi engebeli zeminlerde harikalar yaratan popüler arazi motosikleti. Sağlam ve güvenilir.
@@ -6744,9 +6744,9 @@ c4132b34	Valkyrie
 c64b8b4d	Aerodinamik siluetli, şık ve yüksek performanslı yarış motosikleti.
 85d66b73	Schafter V12
 72e00b10	Çift arka tekerlekli ve geniş kasalı ağır hizmet pikabı. Genellikle modern güvenlik sistemiyle korunur.
-a87a2b1d	Moloz
+a87a2b1d	Rubble
 8a88cb61	Riata
-25ac4b59	Geri Alıcı
+25ac4b59	Reclaimer
 2fd02b02	Ragno
 62c96b13	Metromule
 c8f4ab14	Ülke çapında ucuz yolculuklar için kullanılan uzun yol otobüsü.
@@ -6758,7 +6758,7 @@ c8258b88	Geniş, iyi döşenmiş iç mekana ve yüksek tavana sahip lüks miniva
 2f6febe0	Pulsebike
 dc91ebd7	Ponton
 95a5ebe3	Daha hantal araçların giremediği yerlere ağır yük taşıyabilen kompakt mini kamyonet.
-b6d96b85	Pompacı
+b6d96b85	Pumper
 86d9ebf4	Zorlu araziler için yuvarlak hatlı profile ve yükseltilmiş süspansiyona sahip dayanıklı SUV.
 6b464bb0	Akrobasi ve hareketler için ideal klasik BMX.
 f42aab8b	Cankurtaran Blast
@@ -6769,7 +6769,7 @@ fc4e8c1a	Vitello
 6b532c5f	Modern, üstü açık muscle car. Heybetli profiliyle güçlü bir makine. Büyük ihtimalle modern güvenlik sistemlidir.
 3fb92c59	'70 Reclaimer
 38dfac1b	Konforlu bir sürüş için tasarlanmış lüks sedan. Keskin, köşeli profiliyle hemen tanınır.
-505bcc5f	Aşındır
+505bcc5f	Erode
 cc038c12	'82 Crawler
 857d2c7c	Dashound
 59ca0c83	Geniş yaşam alanıyla popüler lüks karavan. Konfor içinde keşfe çıkmak için ideal; modern güvenlik sistemine sahip olabilir.
@@ -6918,8 +6918,8 @@ c9857296	Tarım sektörünün gözdesi, kapalı kabinli ve sağlam bir traktör.
 16fd328a	Arazi yarışları için ideal, hafif bir kros motoru. Kıvrak ve yüksek manevra kabiliyetli.
 247e12a8	Tahıl Römorku
 06d9f280	Tahıl Yük Vagonu
-0b1572c3	Çöplük
-4aa25307	Zombi Şamandıra
+0b1572c3	Dump
+4aa25307	Zombie Bobber
 7ba67316	Kit Araç
 aa1fd368	Denizaltı
 bb31b336	Sandking XT
@@ -6978,7 +6978,7 @@ e89675bb	1960'~case_lower~ların~case_end~ belirgin kıvrımlarına sahip kompak
 5d8d764d	Tailgater S
 1f2bd642	Yıllara meydan okumuş taş gibi Amerikan pikabı. Sağlam ve çok yönlü.
 b8ac965b	Her türlü arazinin hakkından gelen, çok amaçlı sağlam askeri kamyon. Modern güvenlik özellikleriyle donatılı.
-0e4b5625	Kanun Kaçağı
+0e4b5625	Outlaw
 9a481610	Nimbe
 30e47657	Yüksek direği ve ahşap güvertesiyle hemen tanınan ince, zarif yelkenli yat.
 2aa39613	Şişme Çekme Simidi
@@ -7022,7 +7022,7 @@ c514b87c	Geniş yolcu alanına sahip konforlu ve çok yönlü minivan. Ailelerin
 d5149852	Görünce hemen tanınan silüetiyle klasik Amerikan kaslı arabası. Bazen modern güvenlik sistemine sahiptir.
 aa3b9841	'85 Emperor
 893f984b	Dominator
-e569d872	Tugay
+e569d872	Brigade
 23d1183f	Amerika'nın en popüler spor arabalarından biri. Seri, kıvrak ve genelde gelişmiş güvenlik sistemleriyle korunur.
 ce469824	'77 Bandito
 27ba38b1	Römork
@@ -7067,7 +7067,7 @@ dd757aa7	Wastelander
 f395ba8d	Römork
 9c9f3aa7	Kolluk kuvvetleri arasında popüler olan büyük sedan. Gelişmiş güvenlik önlemleriyle donatılmıştır.
 6f433a91	'77 Phoenix
-a4dbfa98	Kısa Konaklama
+a4dbfa98	Sojourn
 deb9baa9	'96 Infernus
 3479dad3	Akıcı hatlı, yere yakın ve şık silüetli Amerikan spor otomobili. Genellikle gelişmiş güvenlik özelliklerine sahiptir.
 667e1ad0	Cavalcade XL
@@ -7116,12 +7116,12 @@ bc7e5c2b	Leonida genelinde hem özel hem de ticari pek çok alanda görev yapan 
 b1377cd4	'69 Gauntlet Custom
 89d63c9b	Dominator ASP
 3560fc8e	Yüksek gidonu, uzun selesi ve küçük ön tekerleğiyle ünlü, 1970~case_lower~'li~case_end~ yılların ikonik bisikleti.
-34483cae	Gök Mavisi
+34483cae	Azure
 5bab7d3f	Windsor Drop
 f0ee7d0f	Bagaj Römorku
 367f9d0c	Bol kromlu, retro-fütüristik tasarıma sahip klasik 1950~case_lower~'ler~case_end~ sedanı. Vintage Vice City Paketi ödülü.
 a0315d24	Lombike
-8b205d2b	Patlama
+8b205d2b	Blast
 75c79da4	'61 Sungrazer
 2cc6ddbf	Leonida'daki polis departmanlarının sıkça kullandığı sağlam sedan. Gelişmiş güvenlik sistemleriyle korunur.
 91cbddaa	Granger 3600LX
@@ -7149,7 +7149,7 @@ b52a3f73	'67 Transgressor
 cffb5f32	Teleskopik kaldırma koluna sahip ağır hizmet tipi teleskopik yükleyici. İnşaat, tarım ve benzeri sektörlerde kullanılır.
 5c9a1f3d	Polis Montagne
 b2be5f52	Modern teknolojiyle üretilmiş retro tarzlı spor motosiklet. Hızlı ve havalı.
-16887f07	Ezici
+16887f07	Crusher
 eef17f72	Carbonizzare
 7c3a1f4e	Cankurtaranların sahilde devriye gezmek için kullandığı kompakt arazi aracı. Kumda sürmek için birebir.
 f8ea5f36	Akıcı tasarıma sahip modern lüks sedan. Geniş ve güvenilir.
@@ -7193,7 +7193,7 @@ fe4b00ca	Çevir
 5e8e00c2	Etli Taşaklar
 1d8000f1	Yol Katili
 e06b00a2	İz Çizgileri
-2105009e	Kirli Bizon
+2105009e	Kirli Bison
 1de500ae	Astron Spor Sürüm
 73eb0153	Zit Yarışçı Sponsoru
 b2340158	Kıvrımlı 2
@@ -7234,7 +7234,7 @@ eca40297	Lectro Yarış Pisti
 a554028d	80'ler Şeridi
 64df02e5	Geniş Ağızlı Egzoz
 4f6402ed	Klasik Lowrider Tek Kollu
-9d9d02dd	Sarı Işık Hüzmesi
+9d9d02dd	Sarı Litebeam
 34f00297	Lowriderz Plaketi
 81de02d4	Latte
 338d031c	Üçlü Şeritler 2
@@ -7684,7 +7684,7 @@ c7c0189d	Hawx Yarış Lastikleri
 0e571976	OG Chicano 3
 b5761923	Orman Kamuflajı
 3022190b	46 Sports Drift Yarışçısı
-1f181937	Kirli Bizon 2
+1f181937	Kirli Bison 2
 b6751918	Tekspeed Racing
 02961940	Premium Metalik
 f60d197a	60~case_lower~'lar~case_end~ Hot Rod Farları
@@ -7858,7 +7858,7 @@ cac32252	Contender Sıçrama 1
 6d76224c	Zenshin Logosu
 6d2f22dc	Kamuflajlı Caddy
 672322e9	Retro Dış Hat Bej
-9bcb22a2	Kanunsuz Yıkım 3
+9bcb22a2	Outlaw Destruction 3
 f4202299	Standart Arazi Tamponu
 62dd22bb	Çift Renk Koltuk
 591a22cf	Kar Tanesi 10~case_lower~'lar~case_end~ SUV Jantları
@@ -8099,7 +8099,7 @@ cd532eb3	Krom Dudaklı Renkli Dolgu
 69072ebf	Tatlım
 18032f0f	Pembe Şampanya Caddy
 14d62f5d	Minimal Şerit 1
-62332f6f	Kamuflajlı Haydut
+62332f6f	Kamuflajlı Outlaw
 a5942f28	Süpernova
 340c2f05	Basit Yan Egzozlar
 cda82f61	Düz Saten
@@ -8122,7 +8122,7 @@ b4082fb3	Sarı Fukaru
 75522f87	Çift Ton
 094d3020	Dolce Vita RSX
 e3663039	Özel boya, özel iç mekân ve modifiyeli motora sahip muscle yapımı.
-10b4306f	Sürünen Yılan 1
+10b4306f	Serpent Crawler 1
 96f63048	Timsah
 04613028	Parazitli Dazzle
 36ac3033	Sanatçı HoxxoH
@@ -8201,7 +8201,7 @@ e5673471	Meyan Siyahı
 91fe341f	Mashina
 d068341e	Cehennem Sürücüsü
 f72e344e	Jackal Yarışçı
-38db3490	Erotik Yolculuk
+38db3490	Erotic Journey
 c56e34e2	%30 Siyah
 645434ee	Siber Çizgiler 6
 025b34c5	RON Retro Yarışçı 1
@@ -8235,11 +8235,11 @@ bc1c3591	Sağlam Retro Jant
 9e6c35f4	Kavisli Açık Tabut Beşli
 92c035bb	Dori
 89c735f6	Delikli Sokak Sac Jantı
-69ae35d3	Atomik Sprey
+69ae35d3	Atomic Spreyi
 22cc359d	VC Gangster Plakası
 59913583	Yarışçı Şeridi
 55d2367e	Gold Rush Tempesta
-534c361a	Brimstone Golfçüsü
+534c361a	Brimstone Golfer
 50883601	Mosaic Dibnah
 94dd3601	Phoenix Amiral Gemisi Mavisi
 cd253656	Üçlü Geniş Şerit 3
@@ -8514,7 +8514,7 @@ bfa6434a	Asimetrik Arka Çamurluk
 7b424335	Oluklu Kaput
 abb7437e	Davis Çapraz Telli Üç Kanat
 192d434b	Yarım Ton Klasik
-837e43b6	Elmas Jübile
+837e43b6	Diamond Jubilee
 29a543d4	Hız Şeridi 3
 fb174397	Takio Sponsor Yarışçısı 2
 b16a43d3	Altı adede kadar spot lambası ile ekstra küçük ve orta boy ışık barları için montaj yuvaları içerir.
@@ -8556,7 +8556,7 @@ eb284652	Sade Elcik Korumaları
 84d14619	Oval Tavan Hava Girişi
 7e304675	Düz Arka Çamurluk
 562f463b	Köşeli 10~case_lower~s~case_end~ Jantlar
-669d46bc	Bahar Güneşçisi
+669d46bc	Springtime Sungrazer
 037446ba	Allegiance Dorado
 1ad546eb	Amerikan Zaferi
 93d24681	Nu Lig
@@ -8609,7 +8609,7 @@ b57148ee	Dolgulu Lowrider 3 Kollu
 b90d48fc	Mor Hot Rod Alevleri
 9f15493d	Mor Anka Alevleri
 d6ab4962	Yarış Şeridi
-b2f34900	Yaprak Biti Şeridi 1
+b2f34900	Aphid Şeridi 1
 b382497a	Kırmızı Terada
 0f944904	Hot Rod Farlar
 27474918	Zaman Makinesi Kırmızısı
@@ -8640,7 +8640,7 @@ dd144b74	Amerikan Ateşi 2
 812f4b63	Çift Çıkışlı Tuner Egzoz
 71a94b6e	Yüksek Lüks Koltuklar
 c3204b22	Klasik Ultra Şerit
-b06c4be4	Kanunsuz Yıkım 2
+b06c4be4	Outlaw Destruction 2
 f31f4bd6	Klasik Çift Renk Alt 1
 c97d4bbf	Lârss & Elbö '46 RACER
 e9264ba1	Düz Muscle Beşli Jantlar
@@ -8703,7 +8703,7 @@ adc44ec4	Mesa Gezgini 1
 83674eff	Kısa Küt Egzoz
 08ea4ebe	Preslenmiş Ön Maşa
 7ba94ea7	Marka Koleksiyonu 4
-74ec4ec7	Kırmızı Sakar
+74ec4ec7	Kırmızı Klutz
 2d244ef2	Growler Şeridi
 7f434ead	Karin Ralli Yarışçısı
 445a4ebf	Zenshin Bıçak
@@ -8992,10 +8992,10 @@ ec295c9c	Mudslinger Arazi Jantları
 8be95cf0	Klasik Şeritler
 0dab5cdf	Torpido Köpekbalığı
 8ce15c9d	Kalın Şerit
-cd3a5d4b	Buzul Aşınması
+cd3a5d4b	Glacier Erode
 f73f5d0a	Pro Yarışçı 4
 6f895d12	Çamurlu Şeritler 3
-af365d6f	Kirli Asi 2
+af365d6f	Kirli Rebel 2
 7cf25d3a	Klasik Turuncu Alevler 2
 78905d24	İki Tonlu Birleşim 2
 c2305d44	10'~case_lower~lar~case_end~ Damla Kollu Jantlar
@@ -9140,7 +9140,7 @@ b8616429	Boyut: 25
 0d036467	Büyük Düz Parlak Karbon
 1d51647e	Eğimli Hot Rod Farları
 9db96470	Büyük Baloncuklu Vites Topuzu
-12eb646b	Kirli Vatansever
+12eb646b	Kirli Patriot
 1f6464c7	Retro Üst Dolgu Karamel
 a83e64b1	Verus Spor 2
 acd064b3	Ters Mor Anka Alevleri
@@ -9178,7 +9178,7 @@ e94865ee	Klutz Arazi Lastikleri
 fd17658c	Reynolds
 c14265fc	Kil
 2df6663c	Caracara Klasik Şeritler 4
-bdb66678	Kanun Kaçağı Yıkım 1
+bdb66678	Outlaw Destruction 1
 ac0e6677	Yanan Banshee 2
 117c662a	Özel Ön Koruma Demirleri
 0a1b663d	Sokak Tipi Difüzör
@@ -9540,7 +9540,7 @@ b5e77897	Contender Sıçrama 3
 96307880	Alternatif Zincirli Hot Rod Jantı
 cecf7884	Boyut: 16
 c9cc7886	Alternatif Zenshin Spreyi
-4d7378a4	Yılan Sponsorluğu
+4d7378a4	Serpent Sponsorluğu
 997478f6	Karo Şerit
 3e4e7967	Arazi Yapısı - Standart
 c171792b	Chicano Dairesel 3
@@ -9589,7 +9589,7 @@ c46b7af9	Grotti
 abdc7b7b	Muckspreader Bandito
 86937b59	Çeki Demiri
 cad97b47	Retro Alevler 1
-f60e7b24	Kaya Yılanı 3
+f60e7b24	Serpent Crawler 3
 48c57b2c	Mandalina
 647a7b02	Arazi Arka Çamurluğu
 a4027b69	Sokak Tipi Depo Kapağı
@@ -9609,7 +9609,7 @@ b14c7c49	Retro Üst Dolgulu Bej
 70df7c58	Bravado Şeritleri
 2c487c23	Raptor Derisi 1
 0c6a7c30	Zikzak Çizgiler Mavi 1
-357f7c49	Kaya Dövüşçüsü
+357f7c49	Crawler Brawler
 1c397c6f	Çift Konik Susturucu
 5dcd7c46	Dışa Dönük Egzoz Boruları
 515a7c7d	Brigante Çok Kollu Donk Jantlar
@@ -9812,7 +9812,7 @@ c7fd85e6	Beyaz Çerçeveli Dikenler
 b3c485ee	Uzatılmış Ön Cam
 d46d8592	Asil
 5e3685c4	Anodize Mor
-2fb4862b	Üçkağıtçı Şeritleri 1
+2fb4862b	Hustler Şeritleri 1
 d8e28672	Declasse Yüksek Voltaj Yıpranmış 1
 0bd9866d	Nimbe Şık
 bcba8641	Contender Sıçrama 2
@@ -10113,7 +10113,7 @@ a7a3950f	Denizci
 7b889598	Blazing Mallard
 3860958f	Akım Çizgileri 2
 8bef95eb	Agresif Ön Çamurluk
-186295b5	Beyaz Sakar
+186295b5	Beyaz Klutz
 25a895b5	Çapraz Örgü Mat Karbon
 f5f095bd	4'lü Sis Farı
 27cd95a6	Kraliyet Şeritleri
@@ -10185,7 +10185,7 @@ c30698b3	Kaynaklı Off-Road Tampon
 9f9998bf	AmRims Beş Yıldız Muscle Jantlar
 17019894	Avalanche Off-Road Jantlar
 7a2598a1	Zar Uçlu Anten
-f3939953	Kaçış Dırdırı
+f3939953	Getaway Grouse
 ed0b9928	Panel Tonu 1
 eaa59975	Özel Yan Basamaklar
 ea6c9907	Klasik Oval Aynalar
@@ -10258,8 +10258,8 @@ c3659dd9	Nemesis 2
 1b2f9df9	Yeşil Hot Rod Alevleri
 7c959da6	Kasa Duvarına Çoklu Montajlı Kafes
 71699da3	Kavisli Difüzör
-25af9dd4	Thrillbilly Vatansever
-96789df8	Metal
+25af9dd4	Thrillbilly Patriot
+96789df8	MTL
 fde09db5	Damalı Süet
 d0669df8	Fairway Yeşili
 8fa59d8b	Taba
@@ -10286,7 +10286,7 @@ d5bb9ee7	Sokak Yarışçısı Şeritleri
 ec679f33	Sokak Yarışçısı 2
 25bb9f70	Rideout Customs Büyük
 3e879f26	Mavi alev
-2eb89f09	Yaprak Biti Şeridi
+2eb89f09	Aphid Şeridi
 c83e9fc3	Donk Verus
 cb3a9fd8	Booty Bang Cavalcade
 07569fee	Dori Dubois Vahşi 2
@@ -10531,7 +10531,7 @@ cdc6ac82	Alt Dolgu 3
 ed54acf9	Jilet Çizgiler 1
 8f26aca8	Yanan Banshee 4
 81d4aca7	El Bombası Vites Topuzu
-db9eacd9	Sürünen Yılan
+db9eacd9	Serpent Crawler
 6a63ad0c	Ürkütücü
 38e0ad3b	Silah Grisi
 828dad22	Pist Çizgileri
@@ -10602,7 +10602,7 @@ d03bb169	Hız Çizgileri
 37deb155	Aphid Dolgu
 ee05b1a1	Pharaoh Sanchez
 55b5b1ee	Lowrider Klasik Mavi
-d97cb1fb	Kirli Asi 1
+d97cb1fb	Kirli Rebel 1
 97c4b1b9	Liman
 7636b1a0	Tam Kapalı Ön Çamurluk
 9c25b1b7	Derin Ofset Kar Taneleri
@@ -10762,7 +10762,7 @@ cebbb96b	Klasik Beyaz Dış Çizgi
 bdb6b91f	Karbon Kaplı Çift Çıkışlı Egzozlar
 1a0db92f	Hawx Performans Lastikleri
 318cb95b	Parlak Mavi
-056eb936	Turbolu Ördek
+056eb936	Duck Souped
 e718b958	Davis Çoklu Çapraz Telli Üç Kanat
 2377b910	Dinka
 ec94b900	Lagün
@@ -10893,7 +10893,7 @@ e7bebf12	Imponte Spor Klasik Kar Tanesi Jantlar
 7026bf56	Kalın Alaşım Kollu Jantlar
 bd0ebf5c	Korna Pedli Üst Düzey 3 Kollu
 fcdebf4d	Çift Top Uçlu Anten
-006ebf72	Sert Bizon
+006ebf72	Sert Bison
 d7c5bf8c	Cellerica Caddy
 d412bf91	Zaman Makinesi Mavi Ters
 ab13bf95	Çift Şerit Yarışçı 3
@@ -11049,7 +11049,7 @@ e296c609	Drag Spoyleri
 fe17c645	Delikli Arazi 3 Kollu
 c20fc64e	Kırmızı Atomic
 19a1c677	Tam Siyah, Jant Rengi Başlık
-a349c625	Turbo Rüzgarcı
+a349c625	Turbo Drafter
 8256c644	Çift Ton Üst Dolgu
 6612c6c3	Çift Ton 6
 70d5c684	Yarış Yeşili
@@ -11087,7 +11087,7 @@ c13fc7a8	Sanatçı Ahol 'Çöp Coğrafyaları'
 8035c7cb	Zenshin Parlak
 f136c86a	Nagasaki Drift
 2d65c825	Karnaval 4
-b696c832	Kirli Vatansever
+b696c832	Kirli Patriot
 6cbec845	Bravado
 4006c839	Boyalı
 0739c850	Kirli Sert Çalı
@@ -11220,7 +11220,7 @@ f836ce5c	Şampanya
 8021ce1a	Gökyüzü
 d07ace52	Büyük Işık Barı
 ea2ecefd	Lav Alevleri Mavi
-14fbcec6	Cici Vatansever
+14fbcec6	Cici Patriot
 f39dced6	Ters Kırmızı Dikenler
 ac78cebc	Tırtıklı Katmanlı 3
 49e2ce86	Karbon Gömme Kaput
@@ -11232,7 +11232,7 @@ f7e0cef3	Alternatif Kesimli 3 Kollu Sokak Jantı
 82b2ceb0	12 Ayar Altın
 0560ce8a	Rippa Pro
 45c7ce6b	NEDS Yol Canavarı
-de08cf67	Yılan Sponsorluğu 2
+de08cf67	Serpent Sponsorluğu 2
 303ccf04	Venturas BLVD 3
 4ba2cf34	X Çizgileri 2
 feefcf6b	Tornadik Ralli Yarışçısı
@@ -11314,7 +11314,7 @@ a110d317	Üstten Alev Dolgusu 1
 2166d336	Kasa Kafesi
 2723d35b	Miras Süet
 f3d0d335	Forgbilt Master Jantlar
-1262d322	Sakar
+1262d322	Klutz
 7a08d32a	Tam Dışa Taşan Jantlar
 eeadd305	Gutsprung
 dd06d38d	Team Terada Drift Yarışçısı 1
@@ -11374,7 +11374,7 @@ c72ad660	Kaput Hava Girişi
 5364d651	Zümrüt Kadranlar
 e4add635	Rimbalzo Paletli Lastikler
 760fd65f	İblis Toprağı
-ad16d627	Üçkağıtçı Şeritleri
+ad16d627	Hustler Şeritleri
 1cf6d6dc	Ralli Sürücüsü 2
 f701d6c1	1985 Sürümü 3
 7044d6b9	Cheval İçbükey Kubbeli Jant
@@ -11437,7 +11437,7 @@ d719d9e0	Özel Kesim Karter Koruma
 b14cd9af	TORQ Driftmeister Jant
 1fe2d9a3	Sokak 10~case_lower~s~case_end~ Jant
 71c4d9e5	Klasik Jant
-22d4d9fa	Kirli Asi
+22d4d9fa	Kirli Rebel
 0d4ad9af	Sportif
 dfb8da09	Pençe İzli Rimmers Sponsor 3
 2cf5da1f	Azrail 2
@@ -11497,7 +11497,7 @@ b1b3dcd3	Dash VIP Jant
 de25dce0	Zebra Desen
 4914dc86	Mavi Ok Şerit
 598cdd1d	%10 Siyah
-9b22dd06	Üçkağıtçı Şeritleri 2
+9b22dd06	Hustler Şeritleri 2
 443bdd27	Declasse Yüksek Voltaj 2
 0774dd7a	Sökülmüş Panel
 584add3e	Doğa Kamuflajı
@@ -11556,7 +11556,7 @@ dd0fe02b	Pro-Yarışçı 1
 8644e037	Chicano Çiçek Deseni
 cc1ae038	Alev ve Öfke
 1346e06a	Grotti Pro
-d0a2e0e5	Alfa Bizon
+d0a2e0e5	Alpha Bison
 5be7e0c7	%50 Mavi
 ff63e09e	Sessanta Nove Klasik
 7b97e0d0	Limon Yeşili
@@ -11703,7 +11703,7 @@ cc20e867	CSI Sıçrama
 90cbe883	Çift Kare Hava Filtresi
 faa6e8a4	Arazi Alevleri
 ea4be8e9	Vampirik
-d4c3e8a2	Kanun Kaçağı Yıkım
+d4c3e8a2	Outlaw Destruction
 5441e8fb	Jilet Çizgiler
 78e3e928	Çift Renk Alt Çizgi Kırmızı
 1ee1e973	Sağlam Retro Tavan Sepeti
@@ -11743,7 +11743,7 @@ a3bdea85	Tabut Şeklinde Filtre
 43e8eb28	Turbo Çizgiler 3
 6f2beb21	Fütüristik 3
 3defeb04	Forgbilt Derin Kar Tanesi Jantlar
-eb56eb1b	Yılan Sponsorlu
+eb56eb1b	Serpent Sponsorlu
 5293eb32	OG Chicano
 9e08ebe7	Geçiş Çizgileri 2
 7fb8ebb7	Siber Çizgiler 8
@@ -11910,7 +11910,7 @@ c2b3f42e	Cartright
 576ff406	Yeşil Alev Dili
 7f4bf431	Klasik Çift Ton Üst
 c0dff4c4	Alev Süvarisi 2
-727ef494	Gözde Dalavereci
+727ef494	Gözde Hustler
 6e74f4ca	Alevli Kurukafa Meydanı
 cdf5f4cf	3 Kollu Lüks Jant
 0804f4af	Ön %10  Arka %40
@@ -11983,7 +11983,7 @@ bcfaf801	Sokak Arka Çamurluk
 f9dbf801	Hafif Sac Jant
 0be2f856	Boyut: 9
 7521f812	Kaportayı Onar
-e1a4f886	Hayalet Kruvazör
+e1a4f886	Ghost Cruiser
 ea17f8f3	Sokak Dekoru 1
 4041f8a7	İki Yüzlü 1
 dcb5f8f1	İki Parçalı Ön Çamurluk
@@ -11999,7 +11999,7 @@ d9d2f96d	Sörfçü
 be6cf9a6	Retro Yapım - Ultimate Sürüm
 ad41f9f8	Yılan Geçişli
 057df987	Lüks Şerit 5
-bd44f98c	Kirli Asi 3
+bd44f98c	Kirli Rebel 3
 684af9df	Yol Canavarı 2
 ab29f9e4	Raptor Derisi 4
 5205f981	Ekşi Limon
@@ -12086,14 +12086,14 @@ b029fc81	Ekşi Limon
 b340fd74	Yanan Bayrak 3
 0379fd3f	Karin Ralli Yarışçısı 2
 8385fd07	Takio Yarış Pisti
-8f6afd7b	Sert Bizon 3
+8f6afd7b	Sert Bison 3
 de12fd1c	Dört adede kadar sis farı ve ekstra küçük bir ışık barı için montaj yuvaları içerir.
 dbbefd20	Dayanıklı Gidon
 2e1efd7f	Animus 10~case_lower~'lar~case_end~ Jantları
 9daffd76	Büyük Dövme Parlak Karbon
 1bb1fd55	Mesa Gezgini
 41fdfd3e	Dinamik Dolgu
-fd08fdf5	Zümrüt Zombi Şamandırası
+fd08fdf5	Emerald Zombie Bobber
 c4a0fdbe	Hawx Sponsorlu Yarışçı
 26d7fdbe	RON Retro Yarışçı 3
 408efde5	Kraliyet Şeritleri 1
@@ -12109,7 +12109,7 @@ ca5cfe2f	Çift Şeritli Yarışçı 1
 3197febe	Sanatçı Tatiana Suarez
 0bcafeb2	XT Arazi Çamurcusu 3
 be1bfe93	Zürafa
-51cdfea2	Kirli Bizon 1
+51cdfea2	Kirli Bison 1
 1888feb8	Örgülü Trompetler
 098bfeab	Forgbilt Wheels Cıvatalı Yarış Jantları
 4b2cfefd	Maibatsu 90~case_lower~'lar~case_end~ Spor Jantları
@@ -12137,9 +12137,9 @@ b935906b	Taarruz Tüfeği
 665a20b5	Basketbol
 243a8090	W-10 Hafif Makineli
 90ea70e3	Vom Feuer üretimi ikonik hafif makineli. On yıllardır SWAT ekiplerinin gözdesi.
-518bd089	Tam otomatik Kozlov pompalı tüfeği. Neredeyse bir saldırı tüfeği kadar hızlı ateş eder.
+518bd089	Tam otomatik Kozlov av tüfeği. Neredeyse bir saldırı tüfeği kadar hızlı ateş eder.
 886950ec	Auto Shotgun
-cb22a0dc	Goodwin üretimi sağlam yarı otomatik pompalı tüfek. Bina temizlemek için ideal.
+cb22a0dc	Goodwin üretimi sağlam yarı otomatik av tüfeği. Bina temizlemek için ideal.
 0d0940b5	Ekstra tepmeli Duke altıpatları. Tek atışta iş bitirmek için birebir.
 0633f0c1	Durdurucu gücü fazlasıyla yüksek ağır altıpatlar. Scorpio üretimi.
 8cb4b0fd	Hatırı sayılır hasar verebilen masif çelik İngiliz anahtarı.
@@ -12209,7 +12209,7 @@ d25ba34b	Özel Karabina
 0d8d730a	Altıpatlar
 517ab3f0	Molotof
 f6f083a9	Fairview FF-50
-d5cbe3c6	Çifte Namlulu Pompalı
+d5cbe3c6	Çift Namlulu Av Tüfeği
 afa633bb	MK Shortstraw Pompalı
 e98503f0	Hem sivillerin hem de kolluk kuvvetlerinin taşıdığı popüler ve güvenilir tabanca.
 7f0243fe	Tabanca
@@ -12221,7 +12221,7 @@ a6023444	Kamera
 a482d414	Güvenilir Shrewsbury keskin nişancı tüfeği. Hem avcılar hem de kolluk kuvvetleri tarafından kullanılır.
 c43a8436	Schlamm hassasiyetine sahip taktiksel hafif makineli. Etkili bir seri atışlı uzun namlulu silah.
 3a06d479	Spor Kısa Namlulu
-7e3d7400	Girardi'den taktiksel yarı otomatik pompalı tüfek. Ordunun gözdesi.
+7e3d7400	Girardi'den taktiksel yarı otomatik av tüfeği. Ordunun gözdesi.
 b19a9475	Duke üretimi, ekstra durdurucu güce sahip zamansız bir Amerikan klasiği.
 ba57f42a	Girardi ES18 Tabanca
 1f1a340c	Fileto Bıçağı
@@ -12285,7 +12285,7 @@ b4ceb6bd	Karabina Tüfek
 b77a8708	Paskalya Yumurtası
 3db03763	Shrewsbury SM-69
 534c170a	Gelişmiş Keskin Nişancı Tüfeği
-4ad5074f	Kısa yarı otomatik pompalı tüfek. Kompakt, hafif ve yıkıcı.
+4ad5074f	Kısa namlulu yarı otomatik av tüfeği. Kompakt, hafif ve yıkıcı.
 731a673b	MK Longshot Pompalı Tüfek
 3058d715	Ağır Altıpatlar
 72e7b75c	Tokmak
@@ -12428,8 +12428,8 @@ cc393d09	Deever Tech
 9a4e3d8b	FF-50 Keskin Nişancı Tüfeği
 34af1db6	Micro SMG
 91565d94	Makineli Tabanca
-e9554df0	Girardi üretimi yarı otomatik pompalı tüfek. Sürekli baskı kurmada üstüne yok.
-47da1db2	Yarı Otomatik Pompalı Tüfek
+e9554df0	Girardi üretimi yarı otomatik av tüfeği. Sürekli baskı kurmada üstüne yok.
+47da1db2	Yarı Otomatik Av Tüfeği
 3a7f4de1	Shrewsbury Drifter
 0905edb5	Scorpio Akulus Altıpatlar
 3bb4edf6	Çatal Çekiç
@@ -12460,13 +12460,13 @@ f6850eb5	FRA Piyade Tüfeği
 01a40e9b	3'lü Seri Atış
 a92f0ef8	6.5mm
 9dcf0ea2	Hillinger
-5cddcf5f	Keskin Nişancı Tüfeği
+5cddcf5f	Nişancı Tüfeği
 f009bf63	Wortham üretimi kompakt taktik tüfek. Hem isabetli hem de taş gibi sağlam.
 77080f3e	Wortham W-14
 d61f5f2d	Taktik SMG
 7da48f3f	Type 9 SMG
-d75abf0b	Yarı Otomatik Kısa Namlu Pompalı
-07cf1f5a	Shrewsbury Serseri Pompalısı
+d75abf0b	Kısa Namlulu Yarı Otomatik Av Tüfeği
+07cf1f5a	Shrewsbury Hobo Av Tüfeği
 796a1f2a	Hawk & Little Morgan
 79ed8f18	Duke 1922 Tabanca
 b6617f6e	Otomatik Tabanca
@@ -12513,8 +12513,8 @@ c7add0e4	Deniz Yılanı
 5a9458b8	Vaha
 3f79b8dd	Nükleer Orman Kamuflajı
 fb6570e7	Mono Kaplan Çizgili Kamuflaj
-4a40b0db	Işık
-e26e8098	Işık
+4a40b0db	Açık
+e26e8098	Açık
 2406d0c7	Mürdüm
 a31a18f5	Askeri
 001360fe	Açık Bronz
@@ -12542,7 +12542,7 @@ e7b2d099	Coatrez Mat
 366141e6	Ölü Şeker Balığı
 17f101fb	Temellere Dönüş
 772a31f1	Sessanta Nove
-45ef99db	Deniz İnekleri
+45ef99db	Manatees
 a4dc89f1	Neon Pop
 5d66d9fb	Kaleydoskop
 c96b59b5	Dijital Çöl Kamuflajı
@@ -12558,7 +12558,7 @@ cc75f1a3	Sert Eloksal Kaplama
 b2cb6230	Kum Tepesi Kamuflajı
 5cb72230	Pastel Moda Kamuflajı
 c7469a6f	Biz de Isırırız
-afe7220a	Sıçan Surat
+afe7220a	Ratface
 1ec03237	Disko Kedisi
 51b9222f	Tetiklenmiş
 aa5bfa2d	Altın Topoğrafik Harita
@@ -12579,7 +12579,7 @@ aa5bfa2d	Altın Topoğrafik Harita
 c1f292c3	Yosun Kamuflajı
 7a62a2bf	Pamuk Ağızlı Engerek
 d310a2da	Alacakaranlık Kamuflajı
-582c82c2	Işık
+582c82c2	Açık
 efd5a29a	Kırmızı
 3704aa9c	Kırmızı
 836ea2a2	Köpekbalığı
@@ -12601,7 +12601,7 @@ b655039b	Arazi
 34d873f6	Şehir Kamuflajı
 e62f53ec	Bahar Geliyor
 140dc3a7	Hakkıyla Kazanılmış Şeritler
-54c2fbef	Karanlık
+54c2fbef	Koyu
 dce05bf5	Petrol Mavisi
 4c56439d	Safir
 6c952b86	Yapraklar
@@ -12648,7 +12648,7 @@ a05055a1	Kan İzleri
 1d27eda6	Siyah Ağaçlık Kamuflajı
 60b03d92	Hakiki OG
 209a5d8f	Doğal
-e9140dcf	Karanlık
+e9140dcf	Koyu
 5076dd80	Ekstra Koyu
 2f4885ea	Yanardöner Kaplama
 9492be29	Kıymık Kamuflaj
@@ -12658,11 +12658,11 @@ bfead64c	Huzursuz
 1578b627	Ördek Avcısı Kamuflajı
 21168e37	Yazlık Ağaçlık Kamuflajı
 25f81e5a	Kırmızı
-09c25673	Karanlık
-ed8a9e04	Işık
+09c25673	Koyu
+ed8a9e04	Açık
 2b816636	Doğal
-08ebce6b	Karanlık
-e8de8e51	Işık
+08ebce6b	Koyu
+e8de8e51	Açık
 97530e41	Panter
 45009666	Buzul
 1c63b64b	Koyu Bronz
@@ -12688,7 +12688,7 @@ f5148f3f	Avcı
 7559677a	Derin Su Kamuflajı
 c3675f0f	Altıgenler
 c7cf8f17	Oyun Odası
-8fea2f0a	Karanlık
+8fea2f0a	Koyu
 8539970a	Tungsten
 4ade0f1a	Gizlilik
 ee93170b	Korucu
@@ -12702,8 +12702,8 @@ de512f86	Klasik Şehir Kamuflajı
 c954d7d0	Sert Geometri
 0c83c7a5	Sıfırıncı Gün
 05f32784	Gece Kamuflajı
-f5c207df	Karanlık
-ac43e7bd	Işık
+f5c207df	Koyu
+ac43e7bd	Açık
 905017fa	Titanyum Nitrür Kaplama
 05f8cfd6	Teclak Kaplama
 e14f3f73	Bronz Kaplama
@@ -12739,7 +12739,7 @@ b45b016e	Lyle'ın H&L .38'i
 ce1a61ff	Namlu Freni
 9a6a41bf	22" Standart
 2aee21d2	2" Ağır
-a6e961e5	Işık
+a6e961e5	Hafif
 57478199	Modern Polimer
 ce2cc1fe	10.5" Kısa
 7334a196	Moneymaker W-10
@@ -12802,7 +12802,7 @@ b58e2471	Spangled Vatra Hafif Makineli
 377864d9	Taktiksel
 5e50e4e2	Copperheads W-14
 cca0a486	Firebreak SM-69 Keskin Nişancı Tüfeği
-e6e3a4e2	Son Bölüm: Shortstraw
+e6e3a4e2	Final Chapter Shortstraw
 599a84fe	Duval Signature ES9
 c7eaa549	Susturucu
 0574a516	8" Ağır
@@ -12887,7 +12887,7 @@ a97c49f0	Swamp Bait Akulus Altıpatlar
 824f2a44	14.5" Karabina
 82536a08	Kingfishers Laird 350 Keskin Nişancı Tüfeği
 97c8aa2a	Zenon's Pawn Shop'a özel benzersiz bir varyant.
-8be3aa44	Arka Kapı Berduşu
+8be3aa44	Backdoor Hobo
 6dbbea37	Basher Gorse 425
 ec552a26	Hellspawn Comshot 12
 50f88a6e	Donnie'nin Bıçağı
@@ -12922,7 +12922,7 @@ d7c86cc8	18.5" Standart
 c070acb0	Brighthour Mikro
 0b366ce4	Standart
 06576cc9	Kürklü DW-9 Hafif Makineli
-b3f04cc9	Arka Sokak Serserisi Pompalı Tüfek
+b3f04cc9	Backdoor Hobo Av Tüfeği
 1eac0ce3	San4San Gorse 425
 04458cf7	Özgür Sürüş H&L .38 Altıpatlar
 95c3ec9a	Martha'nın 1922 Tabancası
@@ -12932,7 +12932,7 @@ b3f04cc9	Arka Sokak Serserisi Pompalı Tüfek
 1cdb2cbb	Vice City Zındığı
 a140ad7e	28" Standart
 657acd0b	Oymalı
-ca11ed5a	Oluk Topu Moreland 850 Pompalı Tüfek
+ca11ed5a	Gutterball Moreland 850 Pompalı Tüfek
 1fff4d15	Honky Tonk Mustang .357
 24708d4a	Cargo H&L .38
 4e1ccd51	EJ's K17
@@ -13005,7 +13005,7 @@ b19a9114	IAA SMS-01 Keskin Nişancı Tüfeği
 2d4b3165	Raul'un CQB 556'sı
 454bd1b9	Polimer
 879291fc	Furry DW-9
-e2d331af	Guardia Kardeşler FRA
+e2d331af	Guardia Brothers FRA
 47e8b229	19" Standart
 fbb67209	2.5" Kısa
 8d0ab25f	Modüler
@@ -13013,10 +13013,10 @@ eafe1260	100 Mermilik
 a6aab22e	Standart
 0bfab262	Eris Fresh DSG
 4323321a	Boğucu Verro Pompalı Tüfek
-11a1b24a	Kirli Driftçi
+11a1b24a	Dirty Drifter
 a9d4522f	CPD Moreland 850
-815a120d	Son Bölüm KVGA-12 Pompalı Tüfek
-0074f271	Koltuk Patatesi Mustang .357 Altıpatlar
+815a120d	Final Chapter KVGA-12 Av Tüfeği
+0074f271	Couch Potato Mustang .357 Altıpatlar
 e467d276	Turnt Nipper .38
 d9c532a7	Yükseltmeli Polimer
 acc192b1	Susturucu
@@ -13030,7 +13030,7 @@ e70db29e	Nişan alırken ~INPUT_WEAPON_SPECIAL~ ile aç/kapat.
 2734929a	Kolt & Associates Vatra
 06ef72cc	Yıldızlı Bayrak 556 Taarruz Tüfeği
 00e292b5	GRX 556
-829972ce	Patron Heathen Taarruz Tüfeği
+829972ce	Kingpin Heathen Taarruz Tüfeği
 9745d31d	5.5" Kısa
 6352131d	14" Standart
 14e5f354	Alpha Defense Kompakt
@@ -13039,14 +13039,14 @@ db585319	Modifiye Şok
 67b83350	Avcı Laird 350 Keskin Nişancı Tüfeği
 c4ed1317	Küçük Dost W-10 Hafif Makineli
 7ac01354	Chronic Vatra
-79e5735b	Son Bölüm KVGA-12
+79e5735b	Final Chapter KVGA-12
 c8db537a	San4San K17
 a77fb324	Caminos İmzalı K17 Tabanca
 6267136c	Candy Suxxx Sopası
 7045d3c4	Standart
 b4f613bd	Uzun
 e96513dc	İç İşleri FF-SR
-efbb93b2	Darknite Serserisi Pompalı Tüfek
+efbb93b2	Darknite Drifter Av Tüfeği
 fa45f3cf	The Patriarch DRX
 5234b3fd	Beyin Yıkayan 1922 Tabanca
 b3a99468	Standart Ahşap
@@ -13096,7 +13096,7 @@ c21e9695	Duke Alev Gizleyen
 c1aab681	17 Mermilik
 2e92d6ed	Ağır
 0b9536fa	Taşralı W-22 Küçük Av Tüfeği
-32e656b6	Son Bölüm Kısa Çöp Pompalı Tüfek
+32e656b6	Final Chapter Shortstraw Av Tüfeği
 f71dd6de	Low Point Nipper .38
 aea97691	Vice City Heathen Taarruz Tüfeği
 4cd636ac	Kingpin Heathen
@@ -13113,7 +13113,7 @@ a639f7fd	Görünümü ~INPUT_ACCURATE_AIM~ ile değiştir, ~INPUTGROUP_SNIPER_ZO
 3a3c17a8	Standart
 230097eb	Modern
 50b817d4	Hunter'ın Laird 350'si
-6856d78e	Guardia Kardeşler VF5
+6856d78e	Guardia Brothers VF5
 dd5ed790	Nite Raptor K17 Tabanca
 9e7557a0	Çöp Konteyneri K17 MCD
 7447b7d5	Kafası Güzel Nipper .38 Tabanca
@@ -13122,7 +13122,7 @@ c0bdd838	AdB Alev Gizleyen
 434a3852	Müsabaka
 65181829	Flexor 2× Sabit Yakınlaştırma
 77ee3876	Fenerler ve ön kabzalarla uyumludur.
-9ba43839	Silah Delisi SMS-01
+9ba43839	Gun Nut SMS-01
 20f85842	Rogue Alpha DRX
 60daf863	Kolt & Associates 556
 940c187d	Soğuk Savaş 556 Taarruz Tüfeği
@@ -13256,7 +13256,7 @@ ec3edf2a	16" Standart
 48577f2d	Modern
 e74b1f1b	36 Mermilik
 fc465f10	Iron & Oak'a özel benzersiz bir varyant.
-d7979f08	Marabunta Grande Serserisi
+d7979f08	Marabunta Grande Hobo
 d48fdf60	Watcher Pro Moreland 850 Pompalı Tüfek
 0f44df15	Russo'nun 1922 Tabancası
 3ab8ff26	Drug Mule KZ-59 Taarruz Tüfeği
@@ -13365,7 +13365,7 @@ beabf097	~o~Ashely'nin~s~ fotoğrafını çek
 0289f68c	Vücut Yağı
 d27e89c7	Vücut Yağını Kullan
 8dc8c00d	Bırak
-4f06da04	Kanca
+4f06da04	Yakala
 225860db	Kabul Et
 c13c4999	Müdahale Et
 d8396880	Uyar
@@ -13404,14 +13404,14 @@ cad91889	Her şeyi gördün mü?
 6c26b69a	dikkatini ver...
 f14dc0ea	dinlesen iyi olur...
 6d0216f3	Son Ret
-f7a5e48e	Özel Güvenlik
+f7a5e48e	Private Security
 fd83a525	~e~Jackson'ı~s~ vur
 3ae26b12	~o~Yabancıyı~s~ arabasına kadar takip et
 93713119	Başarı Hikayesi
 9626ff7b	Bonus?
 6510a339	Bağımlısı oldun mu?
 29e64912	Taş Gibi
-8e6c694e	Jackson Askısı
+8e6c694e	Jackson Strap
 b2e253e5	Az kalsın oluyordu...
 a2f1cdd4	Boka Sardı
 7329b981	Ödesen İyi Olur
@@ -14865,7 +14865,7 @@ c2f5db1a	~o~Dubleks Paketi~s~
 91b2c789	Bagajlı yeni bir araç bul
 9532a7fc	~o~Paketleri~s~ yeni araca aktar
 61a66781	Vardın mı? Ceza süreme az kaldı...
-be1493a6	Yer
+be1493a6	Yerleştir
 a3568fe2	Teslimat Noktası
 1acf43fc	Sahara Paketi
 b34127e3	Sakin ol...
@@ -14956,7 +14956,7 @@ eb0f8968	Orada mı Kalıyorsun?
 a4bd7982	Hiçbir Şey Değil miydi?
 c750bea8	İçeride Bir Şey Yok mu?
 262b1648	Güzel Kokuyor
-8cfff92a	Kedi Kumu mu Yapıyorsun?
+8cfff92a	Kitty Litter mı Üretiyorsun?
 8dbcec5f	DEFOL!
 c88daa65	YAYLAN!
 d1cbb009	O KADAR DA KÖTÜ DEĞİLDİ
@@ -15435,7 +15435,7 @@ b9361c9f	~BLIP_PICKER_MULTI~ Sipariş
 df659cad	Araya Gir
 cf2250f8	Ne Uçuruyorsun?
 8e274cda	Princess?
-bb0bbc86	Prenses
+bb0bbc86	Princess
 cefa64a8	Koruma
 519898f0	Minibüs, kamyon ve servis araçları Lucia'yı almak için uygun değil.
 31bc7d68	Arabayı terk ettin.
@@ -15591,7 +15591,7 @@ c6fc1ccc	Kamacho
 709c84c5	Baller ST-D
 ef6ad2c5	Baller ST-D'yi Seç
 de61bae6	Kamacho'yu Seç
-3c3a42ad	Soy
+3c3a42ad	Rob
 2f9122f8	~o~Y Hotel~s~'e yarış
 df2344f7	Jason için bir ~o~araba~s~ seç
 6ad65d50	Kadın Satıcı
@@ -15836,7 +15836,7 @@ e5736134	~o~Lucia~s~'yı kurtar
 55272d1f	~o~Vicki~s~ ile konuş
 bf561d3c	~o~Delights~s~'a dön
 4170b1e0	Martin
-3a0addf3	Şanslı
+3a0addf3	Lucky
 37f077ff	Bekarlığa Veda
 812345d0	Kasayı soymadın.
 68e077fc	Şov gecesini terk ettin.
@@ -16111,7 +16111,7 @@ bd11e75d	Safranlı pirinç, midye, karides ve kalamarla hazırlanmış taze deni
 9fa2cb7d	Araba terk edildi.
 765a4756	Kıyafetleri İncele
 173f5510	Tersane
-e32f2553	Sunucu
+e32f2553	Garson
 27f5cf4f	Arabayı konteyneri kırıp çıkar
 d1f90103	~o~Scoop konteynerlerini~s~ aç
 b697515e	~o~Tersaneye~s~ git
@@ -16237,7 +16237,7 @@ d811036a	Orta Görüş
 87972318	Metrik
 37a2c32b	Sokak Adları
 601a834f	Açıklamalı altyazıların ne zaman gösterileceğini seç.~n~~n~~b~Açık:~b~ ~b~Konuşma dışı~b~ ve ~b~çevresel~b~ sesleri detaylandıran metinleri gösterir.
-98eea339	Sağlam
+98eea339	Opak
 7b00434f	Oyuncu Rengi
 bc404301	Kontrolcü Özellikleri
 c35ca319	Nişan Yardımı Gücü
@@ -16346,7 +16346,7 @@ b2fd675d	Telefon Bildirimleri
 ab94e75c	~b~Sağlık~b~, ~b~dayanıklılık~b~ ve ~b~odak~b~ göstergelerini görüntüler.~n~~n~~INPUT_REVEAL_HUD~ tuşuna basılarak geri çağrılabilir.
 e485e775	~b~Düz kontak yapma~b~, ~b~maymuncuk kullanma~b~ ve ~b~anahtar kopyalama~b~ gibi belirli eylemleri tamamlamak için yönlendirici ipuçları gösterir.~n~~n~~b~Uyarı:~b~ Bunu kapatmak oyunun bazı kısımlarını oynamayı zorlaştırabilir.
 e71e276c	Dürbünü Uzaklaştır
-78382728	Kanca
+78382728	Yakala
 ba07a7e0	Basılı Tut ve Bırak
 d179c7a8	Nişangâh Boyutu
 acbb87f6	Rockstar Games Hesabı
@@ -16415,7 +16415,7 @@ d237ea29	Seninle çatışmada olan ~b~yakındaki düşmanlar~b~ için göstergel
 4cec8a5b	Mini haritanın HUD'da ne zaman görüneceğini seç.~n~~n~~b~Dinamik:~b~ Mini harita oynanış gereği ~b~dinamik olarak~b~ veya ~INPUT_REVEAL_HUD~ tuşuna basıldığında görünür.
 8f9faa2e	Pusula
 dfa30a48	Sürekli Merkez Noktası
-fc7d2a63	Oyuncu Değerleri
+fc7d2a63	Oyuncu Durum Göstergeleri
 3b24ea6c	Zil
 02caca68	Yüzey
 b374aa9a	Çevrimiçi araçlarımız, destek makalelerimiz ve temsilci desteğimizle her türlü teknik sorunda yardım al.
@@ -16529,7 +16529,7 @@ b0ebaecb	Ayakta Dur ve Depar At
 1e2ceee0	Tut
 b7df0eab	Mevcut aranma seviyeni göstermek için yıldızları görüntüler.
 f4e2cee7	Etkileşim İşaretçileri
-219eaf5d	Varış Noktalarında Mini Haritayı Göster
+219eaf5d	Hedef Belirlendiğinde Mini Haritayı Göster
 f26cef77	Düşman canını ve karakterinin aldığı hasarı azaltır.~n~~n~~b~Uyarı:~b~ Bu ayar, oynanış dengesini ve deneyimini önemli ölçüde değiştirir.
 3f304f5a	Ses ile görüntü senkronu bozulduğunda ikisini eşitlemek için ses gecikmesini ayarlar.
 3a8ecf51	Tritan
@@ -16538,7 +16538,7 @@ d6b74f2d	Aranma Yıldızları
 d6156f0a	Aktiviteler
 05ad6f3f	3x
 45e18f5a	Açık
-651dcf3e	Alt Takım
+651dcf3e	İniş Takımı
 74bdef00	Siper
 f7b48f89	Çatışma sırasında ~INPUTGROUP_MOVE~ kullanırken hareket hızı.~n~~n~Varsayılan hareket hızın daha yüksekse bu ayarı geçersiz kılar.
 82734f9e	Kilitlenme etkinken ~INPUT_LOOK_LR~ ile yakındaki diğer hedeflere geçmeye izin verir.
@@ -16603,7 +16603,7 @@ fa6e3194	Bas
 bddf7180	Mevcut hedefini HUD üzerinde gösterir. ~INPUT_REVEAL_HUD~ tuşuna basılarak tekrar çağrılabilir.~n~~n~~b~Uyarı:~b~ Bunu kapatmak oyunun bazı bölümlerini oynamayı çok daha zorlaştırır.
 b73b919f	Polislerin bir suçtan dolayı seni tespit etmek için nelerden faydalanabileceğini bildiren simgeleri HUD'da gösterir.
 b94bf234	Siper Seçimi
-d959b222	Kontrolcü Polis Tarayıcısı
+d959b222	Kontrolcüde Polis Telsizi
 fc32721f	Arayüz ses seviyesi.
 532a3248	Bir araca bindiğinde radyonun durumunu seç.~n~~n~Araca bindiğinde radyoyu açar.
 3ad1f26c	Kamera
@@ -16632,7 +16632,7 @@ bdb75297	Hızlı Fırlatma
 b5999298	Yunuslama / Yatış
 471f92b8	Hızlı Gezinme
 2d221311	Klasik
-4522f370	Sağlam
+4522f370	Opak
 77535376	Nokta
 0c8d331a	Yeni bir akrobasi noktası keşfedildiğinde bildirim gösterir.
 fa34d305	Araç Adı ve Durumu
@@ -16665,7 +16665,7 @@ dea9d476	Yayayken kamera yüksekliği.
 d6b4b452	Altyazılar ve açıklamalı altyazılar için arka planı seç.~n~~n~~b~Şeffaf:~b~ Yarı şeffaf bir arka plan gösterir.
 9a22f460	Kontrolcünün titreşim şiddeti.
 ede51427	Teçhizatına nasıl erişeceğini seç.~n~~n~~b~Basılı Tut:~b~ Teçhizatını açmak için ~INPUT_OPEN_WHEEL_MENU~ tuşuna basılı tut.
-d3635473	Hızlı Çekiş
+d3635473	Hızlı Silah Çekme
 e34554cd	Navigasyon
 b711b4d2	Kapalı
 e78354d2	Kontrolcü Hoparlörü
@@ -16676,7 +16676,7 @@ d8ffd498	Bazı araç kazalarında ağır çekim sinematik kamera açısının de
 107614f0	Nişan alırken ~INPUTGROUP_LOOK~ kullandığında dikey ~b~kamera~b~ hızının hassasiyeti.
 d0b134fc	Radyo Kontrolleri
 fd9b955d	Şeffaf
-3183d522	Teselli Et
+3183d522	Konfor
 dca0f500	Oyun İçi İşaretçiler
 b6ae7515	Nişan alırken nişangâhın görünürlüğü.
 0a97f514	Altyazıların ve açıklamalı altyazıların boyutu.
@@ -16696,7 +16696,7 @@ fe0c35f7	GTA+ Üyeliği
 09e955ce	Ekran anlatıcısının ses seviyesi.
 3d8fb5b9	Su Altı
 b324b5d7	Santigrat
-4567f5df	İlerleme menüsündeki ~b~toplanabilirler~b~ ve ~b~meydan okumalar~b~ gibi güncellemelerin yanı sıra yeni keşfedilen harita konumları ve görevler için bildirimler gösterir.
+4567f5df	İlerleme menüsündeki ~b~koleksiyon eşyaları~b~ ve ~b~meydan okumalar~b~ gibi kategorilerdeki gelişmelerin yanı sıra haritada yeni keşfedilen yerleri ve görevleri de bildirir.
 de13d595	Pusulayı HUD üzerinde ne zaman göstereceğini seç.~n~~n~Pusula, mini haritayı desteklemek veya alternatif bir yön bulma yöntemi olarak kullanılabilir.~n~~n~~b~Açık:~b~ Pusula, ~b~sinematik anlar~b~ ve ~b~ara sahneler~b~ dışında her zaman görünür.
 0eda95de	Varsayılan
 ba40f5e7	Mini haritadaki ve Duraklatma menüsü haritasındaki simgelerin boyutu.
@@ -16740,7 +16740,7 @@ bbc33785	QR kodunu telefonunla tara veya ~COLOR_THEME_ACCENT_PRIMARY~support.roc
 c11f77e6	Hızlı
 7f8817a0	Gelen hasar için ekran kenarı efektlerini gösterir.
 c49e5784	Bölge Adları
-cdbbf7f1	Ses bombalarının parlak mı yoksa koyu bir parlama mı göstereceğini seç.
+cdbbf7f1	Flaş bombalarının ekranda parlak mı yoksa koyu renkli mi bir efekt oluşturacağını seç.
 a20637ee	~INPUTGROUP_MOVE~ kullanırken maksimum hareket hızı~n~~n~~b~Hızlı Yürüme:~b~ ~INPUTGROUP_MOVE~ sonuna kadar itildiğinde maksimum hızın hızlı yürüme olur. Daha yavaş hareket etmek için çubuğu hafifçe bırak.
 3a92f7dd	Hava aracını kontrol ederken ~INPUT_VEH_PLANE_PITCH_UD~ dikey hareketini tersine çevirir.
 8fa1d780	Etkileşime Geç
@@ -16757,7 +16757,7 @@ b938586b	Para
 4390584c	Harita
 e52c1832	Dön
 12ff9821	Gazı Kes
-ea1ff812	Silahı Kaldır
+ea1ff812	Silahı Kılıfa Koy
 00e1187d	Dinlen
 cc61d8cc	Birinci Şahıs
 3dbad8d3	Ara sahneler için sesli betimleme sağlar.~n~~n~Yalnızca ~b~İngilizce~b~ olarak mevcuttur.
@@ -23144,7 +23144,7 @@ bde18efb	Ressamın ruhunu ele geçirene kadar boyayı yalayıp sökmek istiyorum
 f1258f5c	Kim arkama geçip bana öğretmek ister?
 23098f4b	tam orta çağ kafası amk
 ed658f1c	İşimin en iyi yanı... manzaralar!~n~#ViceCityRealtor #VCRealEstate #VCLuxuryLiving
-6b758f7d	J Wang Yolculuğu, daha iyi bir benliğe giden alışılmışın dışında bir yol. Az bilinen bu yolda benimle yürü. Pörsümüş halden taş gibi kaslı hale gelişimi ve genel sağlık tüyolarımı izle. Daha iyi işlevsellik ve daha iyi görünürlük için sertliği ve kan akışını artırmana yardımcı oluyorum ~BLIP_EMOJI_ROCK_HAND~
+6b758f7d	J-Wang Journey, kendimin daha iyi bir versiyonu olmak için çıktığım sıra dışı bir yolculuk. Benimle gel, pek az kişinin cesaret ettiği bu yola birlikte çıkalım. Pörsük vücudumu nasıl hayvan gibi kaslandırdığımı izle, bir yandan da sağlık tüyolarımı kap. Hem daha iyi çalışsın hem de daha çok göze çarpsın diye sertliği ve kan akışını artırmana yardım ediyorum ~BLIP_EMOJI_ROCK_HAND~
 66718f01	onu cam sileceği diye kullanırdım
 a7d98f30	Renklerin birbirine karıştırılıp uydurulmasına bayıldım
 b01d8f3a	yavşaklar
@@ -25046,7 +25046,7 @@ b54a0ecf	Bu herif ne bok yiyor amk?? Burası spor salonu değil birader!! #toplu
 653e0ef5	Her gün bu eyaleti ülkenin EN İYİSİ yapmak için canla başla çalışan GURURLU LEONİDALILARLA tanışma şansına sahip oluyorum. Bugün Ammunation mağazalarımızı gezme ve müşterilerle her evde bir otomatik tüfek bulunmasının önemi hakkında sohbet etme zevkine eriştim. Ben sadece işimi yapmam, iş dünyasının yanında dururum!
 77460ebc	Konum lazım ~BLIP_EMOJI_JOY~
 add20ece	ANNENİ CANLI YAYINA ÇIKAR!
-12b20e8a	~b~Sponsorlu~b~ Girardi AZ1200'ü denemediyseniz yaşadığınızı sanmayın. Bu yarı otomatik pompalı tüfek varyantı uğruna ölmeye değer. SADECE BLACK EAGLE'DA.  #girardi #özelpompalı
+12b20e8a	~b~Sponsorlu~b~ Girardi AZ1200'ü denemediyseniz yaşamış sayılmazsınız. Bu yarı otomatik av tüfeği için ölmeye değer. SADECE BLACK EAGLE'DA.  #girardi #özelavtüfeği
 e3de0f45	@ReggieP NASIL SÜREKLİ BENİ BULUYOR. KESİN PARMAĞIN VAR BU İŞTE SEN DE AYNASIZSIN
 36520f4d	Senin için bu orospu çocuklarıyla kavga etmem. DM'imi okuma, ciddi değildim
 cd4e0f69	~b~Sponsorlu~b~ Herkes YIKILACAK KADAR HAVALI olmak için ikinci bir şansı hak eder, buna hapisten yeni çıkanlar da dahil. Koltuklarımıza her divayı bekleriz. #saçbakımıkendinebakımdır #sarasunisexsalon #hamlet
@@ -25787,7 +25787,7 @@ e36e3f81	ne saçmalıyorsun sen be?
 67b63fb3	Benim işte ~BLIP_EMOJI_CASH_BAG~
 f44a3fe1	basık sferoit kız bebeğe çok yakışacak bir isim olurdu~n~~n~~m~Görsel Metni: Dolu dünyacı biriyle her tartışma:~n~dÜnYa KaTı BiR BaSıK SfErOiTtİr!~n~oyuk dünya brrrrrr diye gider~s~
 1eb23fbb	İyiki doğdun... bi de dm'lere bakar mısın rica etsem. Aldığım şeyde sıkıntı çıktı. Beni burada rezil ettirme ~BLIP_EMOJI_SWEARING~
-bca63fa0	"Deniz ineklerinin yıldızı" ~BLIP_EMOJI_JOY~ ~BLIP_EMOJI_JOY~ ~BLIP_EMOJI_JOY~
+bca63fa0	"Manatees'in yıldızı" ~BLIP_EMOJI_JOY~ ~BLIP_EMOJI_JOY~ ~BLIP_EMOJI_JOY~
 c2a63fa7	Kadınlar koşturmayı bıraktığında alacağın ödüldür ve koşturmayı ASLA bırakamazsın, o yüzden kadınların etrafında ASLA olmamalısın! Çalışma kafanı öldürürler, hırsını köreltirler!
 f10e3f85	BİZİM SİKTİĞİMİN AİLESİ!!!
 47923fff	~b~Sponsorlu~b~ Kendine bir çeki düzen ver. Y Hotel bünyesindeki son teknoloji spor salonumuz Zenith'e gel. Hedefin: FİTNES. Üyelik için bugün başvur. #zenithgyms #zenithattheY
@@ -29483,7 +29483,7 @@ cc372962	Kanka ikiniz de kafayı mı çektiniz?
 596729c8	Orospu senin BAŞKA KIYAFETİN YOK MU??
 ce7b29af	o çirkin suratına biraz daha çamur sür
 097329d8	bir şeyin adında bomba geçiyorsa ben o boku yemem aga
-0a9329e2	Shirley Baker~n~Bebeğim Roka ~BLIP_EMOJI_HEART~
+0a9329e2	Shirley Baker~n~Bebeğim Arugula ~BLIP_EMOJI_HEART~
 d7bf29d3	La Perle'de parayı kırıyoruz ~BLIP_EMOJI_MONEY~ twop lajan
 0f9b29a1	Johnson Johnson'ın üstünde ~BLIP_EMOJI_EGGPLANT~ #TheJohnsons~n~~n~~m~Görsel Metni: "Ah, Bay Johnson"~s~
 262729be	karavan varoşu
@@ -30650,7 +30650,7 @@ b57f7631	20 tane alıyorum!!
 53337671	aradım mesaj attım, olay ne?
 44e7760e	Doğum günün kutlu olsun kardeşim! Yakında ziyarete geleceğim x
 8d9f761d	şkalara devam et moruq
-2ae77647	JWANG Yolculuğu zayıflara göre değil @NolanInsanityFitness beni geri takip etti #ikonik #hardcore
+2ae77647	J-Wang Journey zayıflara göre değil. @NolanInsanityFitness da beni takibe aldı #iconic #hardcore
 d5c376c6	Moruk o para odun gibi duruyor.
 863776db	ikinizde de acayip bir aura var
 4bc3773b	Leonida'daki en iyi dövmeler, hadi ama ~BLIP_EMOJI_FIRE~
@@ -33012,7 +33012,7 @@ bd1f0739	Didn't It Rain
 c64c0745	JUSTICE FT. TAME IMPALA, SZA, KING GIZZARD & THE LIZARD WIZARD
 705847cb	I'm Alright
 23ed87c0	Takin' It To The Streets
-339e47f2	SIRADAKİ
+339e47f2	NEXT
 b6f6c791	GLEN CAMPBELL
 f33a07f8	Got My Mojo Working
 5010c7ea	SETH TROXLER
@@ -33091,7 +33091,7 @@ b75a89f0	JADEN THOMPSON & RAMPA FT. NAFE SMALLZ
 c6b34a1d	712PM
 389aca2a	JANE'S ADDICTION
 0b8fc9dc	Kızım
-0f700af3	Sarhoş Krallar
+0f700af3	Drunk Kings
 9f318acf	TOM PETTY
 fdca0aeb	GUNNA
 829d4a83	Everything I Own
@@ -33217,7 +33217,7 @@ d0734e01	Mystery Of Raw
 1f150e1d	Inner Smile
 a0bf0dbd	THE BELLAMY BROTHERS
 24404e4e	QUEEN
-54aa8efb	Sarhoş Krallar
+54aa8efb	Drunk Kings
 00ee4ea3	300 Blackout
 42fe0ea6	Fox The Fox
 02724ecd	SIMPLE MINDS
@@ -33293,7 +33293,7 @@ c5691133	METALLICA
 78849147	What U Gon' Do
 354e1119	Bright Lights, Big City
 8bbf9120	TOKISCHA & BULIN 47
-d59e91c5	Sarhoş Krallar
+d59e91c5	Drunk Kings
 4b62919a	YOUNG THUG
 93de5185	Pedro Navaja
 af9191d2	THREE 6 MAFIA FT. PAULA CAMPBELL
@@ -33683,7 +33683,7 @@ e9dbe0f7	CeeSeeMee
 b38960c1	Cheap Thrills
 497fe092	Go Easy
 052160c5	THE KENTUCKY HEADHUNTERS
-80076134	Sarhoş Krallar
+80076134	Drunk Kings
 4ceda149	Koul Non
 734d6132	Cars And Girls
 215d6101	Stro Kyat
@@ -34213,7 +34213,7 @@ b5b5b582	You Can Have Her
 a9a375ef	Accuse
 3badf5c7	Sandunguea
 b6877628	Kasa Tuzağı
-a4aa3661	Sarhoş Krallar
+a4aa3661	Drunk Kings
 8d1df629	CLOUD ONE
 88a6361d	MICHAEL MCDONALD
 9f467672	GERRY RAFFERTY

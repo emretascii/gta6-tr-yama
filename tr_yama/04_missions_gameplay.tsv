@@ -354,7 +354,7 @@ f236c9e6	Oltaya Tak
 91f4dde6	Atışı Sıfırla
 9085408b	Olta
 9a7f5f04	Putter
-6b89e852	Sürücü
+6b89e852	Uzun Vuruş Sopası
 0ac1b8f5	Wedge
 dce67c40	11.
 26f22c56	3.
@@ -433,7 +433,7 @@ de4e5eb2	~BLIP_PICKER_JASON~ Triple Bogey Yaptı
 94201af6	~BLIP_PICKER_LUCIA~ Albatross Yaptı
 5f00f2e1	Vuruşlar (Par ~1~)
 649f6af3	Kaybettin
-50c44e9b	Çiz
+50c44e9b	Berabere
 b5e8c257	~o~Son vuruşuna~s~ git
 0562fa1d	Vuruşunu yap
 f1dc2209	Sopayı savurmak için ~INPUT_ATTACK|PromptId=CTX_SWING,Gutter~ tuşuna basılı tut
@@ -459,8 +459,8 @@ ec0f9f21	Son Dokuz (~1$~)
 40ef9fb2	İlk Dokuz (~1$~)
 4d000bfb	Topa vurmak için ~INPUT_MOVE_UP_ONLY~ kullan
 8d6b6e6e	İt
-39fbfe70	Alt
-82d7ad42	Alt
+39fbfe70	İndir
+82d7ad42	İndir
 23c5272b	Kaldır
 6335312a	Kaldır
 0e933222	Skor ~1~
@@ -498,7 +498,7 @@ e9a740af	Istakayı Bırak
 4adfc4f0	Hiçbir Topa Vurulmadı
 522f10f9	~1~ Vuruş
 6d07c8e0	Düz Top Masadan Düştü
-a4dc98a7	Havuz
+a4dc98a7	Bilardo
 883d2ca5	The White Clam
 c4bb716a	8 Numara Deliğe Girdi ve ~1~
 b181b963	Çizgili Toplar Atandı
@@ -540,7 +540,7 @@ b6fc92e8	Düz Toplar Atandı
 88348a81	Masadan ayrılmak mevcut bilardo oyununu bitirir.
 54fab2d7	Kamerayı Değiştir
 51ea06fc	Tekrar Dene
-d31802c5	Üçlü Delik
+d31802c5	Tek Vuruşta Üç Top
 3fbb8ed0	Önce Çizgili Topa Vuruldu
 e725f2a4	Çizgili Top Deliğe Girdi
 f334ba9e	Düz Top Deliğe Girdi
@@ -575,7 +575,7 @@ d3aa6cf0	Taarruz Tüfeği
 8d3f2cd0	Tüfek
 a96b54aa	Madalya
 6b1ca0b1	Bu mücadele için uygun bir silahın yok. Kiralama ücreti alınacak.
-f9f55513	Üçlük Mesafesi
+f9f55513	3 Nokta Poligonu
 5fab6170	Hırsız Polis Poligonu
 d94ff550	Zombi Poligonu
 626b8500	Gelişmiş
@@ -584,16 +584,16 @@ a938151f	Orta Seviye
 fb591913	Iskalamak puanını etkiler. Hedefleri vurgulamak ve atışını hizalamak için ~b~çatışma odağını~b~ kullan.
 4df74120	Bilinmiyor
 d723816e	Sınıf
-ea3221c4	Döngü Aralığı
+ea3221c4	Döngü Poligonu
 b084d1a0	Saloon Range
 a87b0de0	Pazar Poligonu
 6a0acdde	Alien Range
-57c699ae	Av Alanı
+57c699ae	Avcılık Poligonu
 df3e2df0	Başlangıç
 944b55fe	Silahlarını denemek için serbest atış poligonunu ~1b~ kullan.
 9301dda6	Mücadeleleri hız ve isabetle tamamlayarak madalya ve ödül kazan.
 27faf588	Altıpatlar
-83401611	Kanca Menzili
+83401611	Kanca Poligonu
 99506a4f	Silahlarını kendi hızında denemek için ~b~serbest atış poligonunda ~1b~~b~ pratik yapabilirsin.
 ddddde1d	Her poligondaki mücadeleleri tamamlayarak madalya ve ödül kazan.
 dce5965a	Taktiksel Tüfek
@@ -613,13 +613,13 @@ bc12636c	Usta
 d59d0f7c	Keskin Nişancı Tüfeği
 ef5efb2a	Dürbünlü
 edd85356	~1~ ~2b~ kilidi açıldı.
-12c3c3b2	Villa Alanı
+12c3c3b2	Villa Poligonu
 462d43fe	Ceza almamak için parkurda kal ve her bölümdeki tüm hedefleri vur.
 e8bff3e1	~b~Rodgers Ranch & Shooting Range~b~ ~1b~ nişanını sınayabileceğin altı temalı poligona sahip.
 9e11339a	Altın
 f0cfb018	Tüm hedefleri olabildiğince hızlı vur
 3838282d	Tam İsabet
-dbcd5435	Vur
+dbcd5435	İsabet
 f0d91477	~COLOR_THEME_ACCENT_PRIMARY~X4 Çarpan
 8fb92423	~o~Başlangıç çizgisinden~s~ geç
 11920c5c	~e~Hedefleri~s~ vur
@@ -761,7 +761,7 @@ b7bba087	CAR
 7760608a	DRM
 4baeb0b3	DNT
 165bf091	LPG
-ae7a7167	Fazla Detay
+ae7a7167	TMI
 3cd71106	TGW
 e6f62105	NAT
 022a115b	GB*
@@ -1075,7 +1075,7 @@ a753905c	Öldürmelerden kazanılan ~b~XP~b~ miktarını kalıcı olarak artır~
 e48d5078	Zombilere hasar vererek ~b~Can~b~ kazan, ancak artık ~b~Can Paketleri~b~ çıkmaz.
 be168050	~b~Maksimum Dayanıklılığı~b~ kalıcı olarak artır~n~%~1~ > %~2~
 653bb061	~1~ saniye boyunca iki kat XP.
-4eda206a	~b~OTOMATİK POMPALI~b~
+4eda206a	~b~OTOMATİK AV TÜFEĞİ~b~
 f6970062	~b~HAREKETLİLİK~b~
 ba9140b6	SONRAKİ GÜN
 379b50d7	ÖLDÜN
@@ -1328,7 +1328,7 @@ bc1c3ff6	~b~GELİŞTİRİCİ HATA AYIKLAMA~b~
 083f3fd7	~b~BESLENME UZMANI~b~
 62c55fa1	Sabit Dururken:~n~~b~Kritik Vuruş İhtimali~b~~n~%~1~ > %~2~
 7b3ccf99	Sabit Dururken:~n~~b~Hasar Direnci~b~~n~%~1~ > %~2~
-e4d60fd1	~1~ saniyeliğine bir ~b~Otomatik Pompalı Tüfek~b~~n~kuşan.
+e4d60fd1	~1~ saniyeliğine bir ~b~Otomatik Av Tüfeği~b~~n~kuşan.
 606f3f8a	Atla
 daab8830	~b~Sertlik~b~ son değil.~n~~n~O sadece başlangıcın taktığı bir maske. Senin izinsiz girişine ev sahipliği yapıyorum. Sende nefret ettiğim kaç şey var?~n~İkili olduğumu söyleyebilirsin. Bütün ve Boş. Eğer sayabiliyorsan, artık her şey senin iki elinde. Sona ulaştığını sanıyorsun. Sadece sonun başlangıcındasın. Diyar gerçek görünüyor ama henüz Gerçeği görmedin. Harita yanlış değildi. Sadece eksikti.~n~~n~Ben ve 9 erkek kardeşim saklanan kız kardeşimizi arıyoruz,~n~Ama nerede olabilir ki?~n~Her birimiz bir değer taşırız ama asıl anahtarı senin kendi yolculuğun tutar.~n~kim ilkti? kim sonuncuydu? ve kim aradaydı?~n~~n~Bir kez bildin mi, bilmiş olursun.~n~~n~Gözcüyü tuşla, ardından güzel kız kardeşimizi ne burada ne orada, ama her zaman ve sonsuza dek arada olan bir yerde ara.
 c911407b	İki kat tiz ses için benimle yukarı çık.~n~Bahçe kapısından geçip salonuma adım at.~n~- beni çok erken batırırsan oyunu kaybedersin.~n~AÇIK/SIFIR. Bir ısırık al.~n~~n~DUR. DUR. DUR. DUR. DUR. DUR. DUR. DUR. DUR. DUR.~n~~n~Çünkü benim yanımda sonsuza dek sürerim. Artık ~b~Anlayış~b~ sayesinde nihayet özgürsün.
@@ -1661,7 +1661,7 @@ f8f9a701	Vücut geliştiricileri bekle
 14a72121	Vücut geliştiricilerin arabası için ~o~ara sokağı~s~ ara
 8f34bbfe	Sonraki Kamera
 ccc0ebbb	Uzaklaştır
-cff9beb2	Yer
+cff9beb2	Yerleştir
 ef418df7	Aracı ~o~ara sokağa~s~ park et
 dcbed6b6	~o~Minibüse~s~ doğru uç
 4f5d88ee	~o~Daireden~s~ kaç
@@ -1795,10 +1795,10 @@ b3a26eef	Arlo
 56abc1ce	Dövüşü kazan
 f1fb31cf	~o~Depoda~s~ Arlo'yu ara
 10d4eab4	~o~Depoya~s~ dön
-f14537ab	Zar
+f14537ab	Dice
 c7cef85e	~o~Çantayı~s~ al
 4da20e25	Omar
-c93c0c1a	Bitki
+c93c0c1a	Yerleştir
 d5ffa908	Römorklar imha edildi.
 ca45273e	Kimliğin açığa çıktı.
 dc643e78	Omar öldü.
@@ -1879,7 +1879,7 @@ e8ee2dbb	~o~Ana salona~s~ git
 8566a9fc	~o~Tekne eve~s~ git
 8954d311	~o~Zuladan~s~ sabit diski al
 cb78103f	~BLIP_STYLE_PSI_STAMINA~ Bisiklet Çevir
-326c3a45	Alt
+326c3a45	İndir
 c929da02	~o~Nate~s~'in yanına dön
 dfc9bc48	Nate'i bekle
 5c5b841f	Nate'in göstermesini bekle
@@ -2046,7 +2046,7 @@ a7fce88c	~o~Brian~s~'ı takip et
 0a3b4756	~o~Planlama odasına~s~ dön
 727c0153	~COLOR_VALUE_NEGATIVE~- Kayıp Kargo 2/6
 b03cf56b	~o~Lucia~s~ ve ~o~Brian~s~'ı bekle
-9d3e9380	Yer
+9d3e9380	Yerleştir
 62b14bbd	Pete'e saldırdın.
 9130139b	Jason'a saldırdın.
 31466b98	Kamyon yok edildi.
@@ -2131,7 +2131,7 @@ b2a4eb69	~e~La Polilla Negra güvenliğiyle~s~ yüzleş
 6e71a35c	Nicole'ü terk ettin.
 4881f3d8	Emniyet kilidini yerinde tutmak için ~INPUT_SCRIPT_LT~ ve ~INPUT_SCRIPT_RT~ tuşlarına basılı tut.
 54c1aba4	~INPUT_SCRIPT_RT~ tuşunu hafifçe basılı tut ve gösterilen matkap seviyelerinde kal.
-1b642be9	Bitki
+1b642be9	Yerleştir
 2842c3cb	Tut
 7f9d1ba2	Ganimeti ~o~zırhlı kamyona~s~ götür
 52a6f3d9	Bir araç çal
@@ -2900,7 +2900,7 @@ e4b5984a	Bush'la Dövüş
 9736e456	Cash City'yi indir
 bcf6441e	Sexyy Red'e ~o~dans pistine~s~ kadar eşlik et
 3f59980a	~o~Kriptocuya~s~ bak
-289cdcc3	Gelişim
+289cdcc3	Figür Yap
 4b5a74fb	Kap
 22d0149a	İsteği Reddet
 bcb618b2	Reddet
@@ -2935,7 +2935,7 @@ ac34ddc6	~o~Afetleri~s~ Jimmy'nin locasına davet et
 1943b23d	Oyun Geliştiricisi
 f7c0d66e	VIP
 52905a32	Sexyy Red
-8e803e2e	Çalı
+8e803e2e	Bush
 48341671	Performansı Geç
 25b5b605	İsteği Kabul Et
 524a7a41	2/3 Tamamlandı
@@ -2964,7 +2964,7 @@ c3f9de88	~o~DJ kabinine~s~ git
 b54f3336	Kaybolmuş Tip
 decc7751	Jimmy De Santa
 3c010318	Marco
-f3ba0b22	Cila
+f3ba0b22	Wax
 377e6b54	Çıkış
 e569676f	Reddet
 c28a771e	Dans Et
@@ -3814,7 +3814,7 @@ a4b3a4f9	yardır o zaman
 a765e4f8	FreshistFishist
 6ad964b4	angelinafolio
 49c6a4d7	Brodiebae
-8f522517	Gelişim
+8f522517	Figür Yap
 17d56576	ortada el falan yok
 f04ba565	BAS GAZA
 5758a53a	EVETTTTT!!!
@@ -4305,7 +4305,7 @@ c9f37769	Uyuşturucu Çantası
 7b3a3f75	~o~Kasaları~s~ soy
 69639bc8	~o~Malikaneden~s~ çık
 7bd840b1	~o~Malikaneyi~s~ soy
-3ca02f11	Güvenli
+3ca02f11	Kasa
 c1a83ce5	Tüfek
 62a7c1f5	Para Çantası
 c71dabb4	Bölgeden ayrıl
@@ -4387,7 +4387,7 @@ cf4481ab	~o~Tünelden~s~ çık
 7d5ffc60	Şekilli patlayıcıyı hizalamak için ~INPUTGROUP_MOVE~ kullan.~n~Hizaladıktan sonra yerleştirmek için ~INPUT_ATTACK~ tuşuna bas.
 f5bbaa32	Kurtul
 9ca9ac5c	Patlayıcıyı Kur
-73dfe844	Bitki
+73dfe844	Yerleştir
 05373a2b	~e~Helikopteri~s~ indir
 88b9964c	~o~Konteyneri~s~ kırıp gir
 0597464d	~o~Minibüse~s~ bin
@@ -4485,7 +4485,7 @@ a692aeca	Riata Projesi
 8dd3cc2b	Bir torbacı öldü.
 9e97ea1f	Big Mike öldü.
 11ac0442	Tütün Dükkanı
-1c3fc452	Bölgeyi Ara
+1c3fc452	Arama Bölgesi
 00a7f40a	Para Çantası
 1c19da3c	~o~Teslim alma noktasına~s~ git
 599984dd	Apartmanlar
@@ -4520,7 +4520,7 @@ f94557ff	~o~Boobie~s~'yi bekle
 f83eca02	Araç yok edildi.
 3ab82a15	Laboratuvar mı?
 741ea86f	Araştır
-9dd98c26	Bitki
+9dd98c26	Yerleştir
 3230b84a	~o~Motele~s~ git
 dceae2d0	Rocky kaçtı.
 7cfedad9	Tyrone öldü.
@@ -4658,7 +4658,7 @@ e99c7f5c	~o~Cal~s~'ın kamyonetine binmesini bekle
 1ad161a0	Bir polis seni gördü. Çok yaklaşırsan eşkalini tespit edebilir. Şüphe çekmemek için dikkatli sür.
 45a65de5	Polisleri atlattıktan sonra bile bir sıcak bölge kalır. Bu bölgelerde polisler hâlâ kıyafetini ~BLIP_STYLE_HEAT_OUTFIT~, yüzünü ~BLIP_STYLE_HEAT_APPEARANCE~ ve aracını ~BLIP_STYLE_HEAT_VEHICLE~ tanıyabilir
 268f21f3	Mini harita artık polis telsiz ihbar bölgelerini gösteriyor. Polisleri atlatmaya başlamak için merkez bölgeden kaç.
-2f6bfbda	Kodamanlar
+2f6bfbda	Big Shots
 eade61d3	Bir kıyafet ~o~satın al~s~
 b365f181	Bir ~o~kıyafet~s~ satın al
 06d7858c	Depodan çık
@@ -5306,7 +5306,7 @@ b2275833	Yvonne yüzüstü bırakıldı.
 6188946a	Dodoyu ~o~Yvonne~s~'un yanına götür
 676a8e6a	~o~Kapıyı~s~ çal
 7d9cc201	Dodoyu ~o~veterinere~s~ götür
-ceb9862a	Akış
+ceb9862a	Besle
 2c13263b	Çiçekler
 e8f8f414	Dolmalık Biber
 d479de6c	Portakal
@@ -5401,7 +5401,7 @@ a45b5e01	~o~Şempanzelerin~s~ fotoğrafını çek
 719bd81c	~o~Maymunların~s~ fotoğrafını çek
 1103140e	~e~Güvenliği~s~ etkisiz hâle getir
 57382f28	~o~Güvenliği~s~ etkisiz hâle getir
-9239a975	Aracı
+9239a975	Bakıcı
 815d7145	Kafesteki Şempanze
 7bf9732a	Forklift
 cfeb3b67	Koruma
@@ -5417,7 +5417,7 @@ e76325c9	Kafes Alanı
 64ccae8e	Noah
 1bdbc478	Berrak Kristal alındı.
 0a50197b	Güvenlik Görevlisi
-d83b664b	Gül Goncası
+d83b664b	Rosebud
 a84eb55e	Jess öldü.
 37aef208	Cullen öldü.
 7e277121	Rosebud öldü.
@@ -5443,7 +5443,7 @@ b65314de	~o~Rosebud~s~'a cevap ver
 14a04c7e	Kim?
 977ca875	Noah'dan Bahset
 c686a31b	Cullen
-31589626	Gül Goncası
+31589626	Rosebud
 bcaa438a	Rosebud öldü.
 7b6794f0	Dodo Rising
 66a5f405	Andy öldü.
@@ -5460,7 +5460,7 @@ e1bc0193	Paketi çaldın.
 5310e6f4	Ev sahibi ürktü.
 391a89de	Bir kitap kulübü üyesini öldürdün.
 7158aa8f	Bailey öldü.
-f2000ef4	Yer
+f2000ef4	Yerleştir
 652899bf	Paketi ~o~araçtan~s~ al
 5772cec4	Andy'nin evinden çık
 1bc7fcd3	Paketi ~o~kapının~s~ önüne bırak
@@ -5476,7 +5476,7 @@ c9e6dc60	Cellerica Tezgâh Sahibi
 0c69b14a	~o~Paketi~s~ teslim et
 9359390a	Al
 12db4074	Kapıyı Çal
-950c7e33	Yer
+950c7e33	Yerleştir
 ba30b6cf	Cellerica Paketi
 844c6ba1	~o~Cellerica paketine~s~ geri dön
 e8ac9ce1	Paketi ~o~Cellerica tezgâhına~s~ teslim et
@@ -5489,7 +5489,7 @@ dd6bba5a	Kapı Önü Hırsızı
 0620a256	Paketi ~o~araçtan~s~ al
 c18be02f	Paketi ~o~ev sahibine~s~ teslim et
 af6f8001	~o~Yabancıya~s~ cevap ver
-1cb8c965	Yer
+1cb8c965	Yerleştir
 3cd789e2	Ev sahibi ürktü.
 b2ed7cd6	Ev sahibi öldürüldü.
 e13bba88	Cellerica Paketi
@@ -5607,7 +5607,7 @@ c3f76a00	~1~ İncele
 d50aefa8	~o~Mia'yı~s~ bul
 39a077c7	~o~Eve~s~ git
 f60542f4	Mia'yı bul
-a31a662e	Engerek
+a31a662e	Viper
 2f2fde05	Mia
 0faf5912	Güney Leonida Emlak
 f4f6b404	Yago'nun arabası yok edildi.
@@ -5681,7 +5681,7 @@ aeee1db5	Bir AudaCity mühendisi öldü.
 987984e1	Çevir
 a4eab2b3	X
 d72d1a84	Markalı kutulara çarpmak ceza almana yol açar.
-b5225ab4	İkinci Ceza
+b5225ab4	Süre Cezası
 d2ac20c9	~o~Test alanına~s~ geri dön
 8c952cc4	~o~AudaCity mühendisinin~s~ yanına git
 75fcf1f0	Parkuru tamamla
@@ -5699,7 +5699,7 @@ bc95ec53	~o~Tüpü~s~ tamir et
 23d5aac3	İşi yarım bırakırsan Papa Audacity bir daha seninle çalışmaz.
 83827e94	~o~Papa Audacity~s~'nin yanına dön
 5fabb9a9	Tüpü Tamir Et
-4c73defa	Işık
+4c73defa	Ateşle
 0f9cc9bb	~o~Fitili~s~ ateşle
 a79b3419	DCTY $5.05 ile yeni ATH yaptı
 99ac183b	DCTY $4.47 ile yeni ATH yaptı
@@ -5758,7 +5758,7 @@ d236b825	Kamyon yok edildi.
 615c011f	Stadyumun dışına iniş yaptın.
 a6072524	Duman izi bırakmak için ~INPUT_PARACHUTE_SMOKE~ tuşunu basılı tut.
 59311002	Papa Audacity
-358a8232	Yer
+358a8232	Yerleştir
 601cb613	~o~Sağlık merkezine~s~ sür
 edb95845	Papa Audacity'yi ~o~yolcu koltuğuna~s~ oturt
 0380a21b	Papa Audacity'yi ~o~kamyonetine~s~ taşı
@@ -6014,7 +6014,7 @@ deb6f92b	Sakin Ol
 babadb38	Ne...?
 5ac04a3a	Tamam...
 3038264d	Öylesine Uğradım
-dce551ce	Memur Düştü
+dce551ce	Polis Vuruldu
 49bb79c3	Araya Gir
 71b11eed	Temizle
 808213f0	Ne?
@@ -6297,7 +6297,7 @@ d4545ae3	Ayağa Kalk
 65ff4a29	KAYNAĞI BUL
 ba3eae32	GÖZLERİNİ AÇ
 c672e742	Denisovich
-222e3a54	Devlet Başkanı
+222e3a54	Başbakan
 b587e109	Başkan
 cfd03096	DÖNGÜYÜ KIR
 3ca5d3b6	Frances
@@ -8212,7 +8212,7 @@ ec359ff2	Sanırım sıçıp batırdın.
 1183bf9b	Daha yeni başlıyorum.
 83f3ffda	Arkan bende, Hoffman.
 28edd61e	Zeitman
-41929c51	Paralı Asker
+41929c51	Merc
 50424027	Kala
 75a3e856	Koruma
 cfb19a7b	Fedai
@@ -8224,7 +8224,7 @@ d7f9f4d3	Wells
 9592a9c3	Spiker
 f11f699c	Radyo
 3369baf2	Asker
-44c1c6bd	Denizci
+44c1c6bd	Deniz Piyadesi
 7d245cdc	Hurdacı Lordu
 703ee099	Jack Hoffman
 567efae7	Bilgisayar
