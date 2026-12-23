@@ -279,6 +279,8 @@ Larp/
 
 [**PengVIn paketini indir (`GTA6-TR-Yama-PengVIn-Linux.zip`)**](https://github.com/emretascii/gta6-tr-yama/releases/latest/download/GTA6-TR-Yama-PengVIn-Linux.zip)
 
+🙏 **Teşekkürler [@58zara](https://github.com/58zara)!** Çevirilerimizi PengVIn’e ilk o uyarladı, bu paket de onun bulduğu yöntemi kullanıyor.
+
 [PengVIn](https://radicle.network/nodes/iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b) yerel bir Linux portudur ve yalnızca Linux için derlenmiş `.so` modlarını yükler. Diğer portların kullandığı `winmm.dll` burada çalışmaz, adını `.asi` yapmak da bunu değiştirmez. Çeviriler iki pakette de aynıdır.
 
 1. Oyunu kapatın. Daha önce denediyseniz `mods` klasöründeki yama `winmm.dll` veya `tr_yama.asi` dosyasını ve eski `tr_yama` klasörünü silin.
@@ -297,7 +299,7 @@ Larp/
 
 > Bu paketi PengVIn’de henüz oyun içinde denemedik. Çalışırsa veya sorun çıkarsa [#13’e](https://github.com/emretascii/gta6-tr-yama/issues/13) yazın. Yama yüklenmezse nedeni **Mods** sekmesinde ve `mods/.pengvin/logs/tr_yama.log` dosyasında görünür.
 
-Çevirilerimizi PengVIn’e ilk uyarlayan ve bu yöntemi bulan [@58zara](https://github.com/58zara)’ya teşekkürler. Bizim paket sizde çalışmazsa [58zara’nın paketini](https://github.com/58zara/pengvin-turkce-yama/releases/latest) deneyebilirsiniz. [#9’daki bir kullanıcı](https://github.com/emretascii/gta6-tr-yama/issues/9#issuecomment-7892460600) onun çalıştığını bildirdi.
+Bizim paket sizde çalışmazsa [58zara’nın paketini](https://github.com/58zara/pengvin-turkce-yama/releases/latest) deneyebilirsiniz. [#9’daki bir kullanıcı](https://github.com/emretascii/gta6-tr-yama/issues/9#issuecomment-7892460600) onun çalıştığını bildirdi.
 
 ---
 
