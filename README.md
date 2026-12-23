@@ -37,7 +37,7 @@ Milyar dolarlık bütçeye Türkçe sığmadı; biz **572.462 satırı** sığd�
 
 ## Öne Çıkanlar
 
-- **Tek paket, farklı portlar.** [LarpCity](#larpcity-cnf-larp), [VODKA Launcher](#vodka-launcher) ve [diğer portlar](#diğer-portwatch-portları) için aynı ZIP’i indirin. Kullandığınız porta göre hedef klasörü seçin.
+- **Tek paket, farklı portlar.** [LarpCity](#larpcity-cnf-larp), [VODKA Launcher](#vodka-launcher) ve [diğer portlar](#diğer-portwatch-portları) için aynı ZIP’i indirin. Kullandığınız porta göre hedef klasörü seçin. [PengVIn (Linux)](#pengvin-linux) için ayrı bir ZIP var.
 - **`.exe` dosyaları değişmez.** Oyun ve başlatıcı dosyalarınız olduğu gibi kalır.
 - **572.462 Türkçe metin.** Yama, çevirileri bilgisayarınızdaki `.tsv` dosyalarından okur.
 - **Sokak dili ve Rockstar mizahı korunur.** Argo ve diyaloglar bağlama göre çevrilir. Tuş, simge ve renk etiketleri olduğu gibi kalır.
@@ -48,7 +48,7 @@ Milyar dolarlık bütçeye Türkçe sığmadı; biz **572.462 satırı** sığd�
 # Hızlı Kurulum
 
 1. Oyunu kapatın ve [GTA6-TR-Yama.zip](https://github.com/emretascii/gta6-tr-yama/releases/latest/download/GTA6-TR-Yama.zip) dosyasını indirin. ZIP’i açın.
-2. **`winmm.dll` dosyasını ve `tr_yama` klasörünü birlikte** aşağıdaki tabloda gösterilen yere kopyalayın. LarpCity’yi Linux’ta kullanıyorsanız [dosya adını da değiştirin](#linux-ve-proton).
+2. **`winmm.dll` dosyasını ve `tr_yama` klasörünü birlikte** aşağıdaki tabloda gösterilen yere kopyalayın. LarpCity’yi Linux’ta kullanıyorsanız [dosya adını da değiştirin](#linux-ve-proton). PengVIn kullanıyorsanız bu ZIP yerine [PengVIn paketini](#pengvin-linux) indirin.
 3. Oyunu her zamanki gibi açın. Duraklatma menüsünü açıp metinlerin Türkçe olduğunu kontrol edin.
 4. **Türkçe harfler (UTF-8, isteğe bağlı).** `ğ, ş, ı, İ` harflerini görmek için `tr_yama\tr_yama.ini` dosyasında **`safe_font = 0`** yapıp oyunu yeniden başlatın. Bazı kelimelerde, özellikle büyük başlıklarda, harfler eksik veya hatalı görünebilir. Böyle bir durumda varsayılan **`safe_font = 1`** ayarına dönün. [Ayrıntılar](#türkçe-harfler-ş-ı-ğ-i̇-görünmüyorsa)
 
@@ -60,6 +60,7 @@ Milyar dolarlık bütçeye Türkçe sığmadı; biz **572.462 satırı** sığd�
 | [Americas Launcher](#americas-launcher) | **Modlar → Klasörler** altında kullandığınız portun mod klasörüne. |
 | [VIctory, Darner, Leonida ve diğer PortWatch portları](#diğer-portwatch-portları) | [Port listesinde](#diğer-portwatch-portları) kendi sürümünüzün satırına bakın. |
 | [LarpCity (Linux / Proton)](#linux-ve-proton) | `winmm.dll` dosyasının adını `tr_yama.asi` yapıp `tr_yama` klasörüyle birlikte `Larp/mods/` içine. |
+| [PengVIn (Linux)](#pengvin-linux) | [Ayrı ZIP’teki](#pengvin-linux) `tr_yama` klasörünü `~/.local/share/PengVIn/mods/` içine. Sonra modu **Mods** sekmesinden açın. |
 
 > **Doğru yerleşim** · `tr_yama` klasörünü açtığınızda doğrudan `tr_yama.ini` ve `.tsv` dosyalarını görmelisiniz. Aynı port için yamayı tek bir klasöre kurun.
 
@@ -274,6 +275,30 @@ Larp/
         └── *.tsv
 ```
 
+### PengVIn (Linux)
+
+[**PengVIn paketini indir (`GTA6-TR-Yama-PengVIn-Linux.zip`)**](https://github.com/emretascii/gta6-tr-yama/releases/latest/download/GTA6-TR-Yama-PengVIn-Linux.zip)
+
+[PengVIn](https://radicle.network/nodes/iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b) yerel bir Linux portudur ve yalnızca Linux için derlenmiş `.so` modlarını yükler. Diğer portların kullandığı `winmm.dll` burada çalışmaz, adını `.asi` yapmak da bunu değiştirmez. Çeviriler iki pakette de aynıdır.
+
+1. Oyunu kapatın. Daha önce denediyseniz `mods` klasöründeki yama `winmm.dll` veya `tr_yama.asi` dosyasını ve eski `tr_yama` klasörünü silin.
+2. ZIP’i açıp içindeki `tr_yama` klasörünü `~/.local/share/PengVIn/mods/` içine kopyalayın. PengVIn’de başka bir mod klasörü seçtiyseniz oraya kopyalayın.
+3. PengVIn Launcher’da **Mods** sekmesini açıp **GTA VI Türkçe Yama** modunu etkinleştirin. PengVIn yeni eklenen modları kapalı tutar.
+4. Oyunu **Play with mods** ile başlatın.
+
+```text
+~/.local/share/PengVIn/mods/
+└── tr_yama/
+    ├── mod.toml
+    ├── libtr_yama.so
+    ├── tr_yama.ini
+    └── *.tsv
+```
+
+> Bu paketi PengVIn’de henüz oyun içinde denemedik. Çalışırsa veya sorun çıkarsa [#13’e](https://github.com/emretascii/gta6-tr-yama/issues/13) yazın. Yama yüklenmezse nedeni **Mods** sekmesinde ve `mods/.pengvin/logs/tr_yama.log` dosyasında görünür.
+
+Çevirilerimizi PengVIn’e ilk uyarlayan ve bu yöntemi bulan [@58zara](https://github.com/58zara)’ya teşekkürler. Bizim paket sizde çalışmazsa [58zara’nın paketini](https://github.com/58zara/pengvin-turkce-yama/releases/latest) deneyebilirsiniz. [#9’daki bir kullanıcı](https://github.com/emretascii/gta6-tr-yama/issues/9#issuecomment-7892460600) onun çalıştığını bildirdi.
+
 ---
 
 ## Sorun giderme
@@ -341,8 +366,8 @@ Oyundaki **2.347 İngilizce metin tablosundan** çevrilebilir **572.462 kayıt**
 | :--- | :---: | :--- |
 | `enabled` | `1` | Yamayı açar (`1`) veya kapatır (`0`). |
 | `safe_font` | `1` | `1` ile `ğ, ş, ı, İ` yerine `g, s, i, I` görünür. `0` ile [Türkçe harfleri](#türkçe-harfler-ş-ı-ğ-i̇-görünmüyorsa) kullanırsınız. |
-| `log` | `1` | Çalışma durumunu `tr_yama/tr_yama.log` dosyasına yazar. |
-| `dump_banks` | `0` | *Geliştiriciler için:* `1` yapıldığında belleğe yüklenen yeni metin bankalarını `tr_yama/dump_en.tsv` dosyasına döker. |
+| `log` | `1` | Çalışma durumunu `tr_yama/tr_yama.log` dosyasına yazar. PengVIn’de kayıt `mods/.pengvin/logs/tr_yama.log` dosyasındadır. |
+| `dump_banks` | `0` | *Geliştiriciler için:* `1` yapıldığında belleğe yüklenen yeni metin bankalarını `tr_yama/dump_en.tsv` dosyasına döker. PengVIn’de çalışmaz. |
 
 ---
 
@@ -359,6 +384,7 @@ Oyundaki **2.347 İngilizce metin tablosundan** çevrilebilir **572.462 kayıt**
 - `winmm.dll`, standart Windows `winmm.dll` kütüphanesinin 180 export'unu `%SystemRoot%\System32\winmm.dll` dosyasına yönlendiren hafif bir proxy DLL'dir (harici Rust crate bağımlılığı yoktur).
 - larp, `larp.exe` yanındaki `winmm.dll` dosyasını açılışta tam yoluyla kendisi yükler (VIctory'de ise Windows, `victory.exe` başlarken yükler). `tr_yama` klasörü her zaman DLL'nin bulunduğu klasörde aranır.
 - Yama, `ntdll!LdrRegisterDllNotification` ile `game_scarlett_master.exe` belleğe eşlendiği an merkezi metin veritabanı aramasını (`fwTextDatabase::FindInBank`, `+0x3758453`) yakalar ve `tr_yama/*.tsv` içindeki statik Türkçe karşılığı döndürür.
+- PengVIn sürümü (`pengvin/`) aynı çeviri dosyalarını ve aynı çağrı noktasını kullanır. Kancayı PengVIn’in kendi mod arayüzü kurar.
 
 ### Çeviri Formatı
 `tr_yama/` klasöründeki tüm `.tsv` dosyaları UTF-8 olarak alfabetik sırayla yüklenir (`dump_en.tsv` otomatik atlanır):
@@ -371,6 +397,8 @@ cargo test
 cargo build --release
 # Dağıtım ZIP'i oluşturmak için:
 .\scripts\paketle.ps1
+# PengVIn (Linux) ZIP'i için (WSL Ubuntu ve gcc gerekir):
+.\scripts\paketle-linux.ps1
 ```
 
 </details>

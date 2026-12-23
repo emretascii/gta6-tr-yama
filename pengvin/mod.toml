@@ -1,0 +1,5 @@
+name = "GTA VI Türkçe Yama"
+version = "1.0.3"
+author = "emretascii"
+description = "Menüleri, görev metinlerini ve altyazıları Türkçeye çevirir (572.462 satır)."
+library = "libtr_yama.so"

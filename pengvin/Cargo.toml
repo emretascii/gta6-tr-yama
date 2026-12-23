@@ -1,0 +1,19 @@
+[package]
+name = "gta6-tr-yama-pengvin"
+version = "1.0.3"
+edition = "2024"
+description = "GTA VI (VIctory) icin PengVIn Linux portu offline Turkce yama yukleyici"
+license = "MIT"
+
+[workspace]
+
+[lib]
+name = "tr_yama"
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "unwind"
+strip = "symbols"

@@ -1,4 +1,5 @@
 /target/
+/pengvin/target/
 /dist/
 /ham_metinler/
 tr_yama/dump_en.tsv
