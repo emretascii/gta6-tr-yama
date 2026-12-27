@@ -96,6 +96,8 @@ Her zamanki gibi `series-x.cmd` veya `series-s.cmd` ile başlatın. larp pencere
 
 LMB, `bin` içindeki harici `winmm.dll` dosyasını kullanmaz. Yamayı `mods` klasöründen yükleyin. Bu kurulum için yamanın **v1.0.3** veya daha yeni sürümü gerekir.
 
+✅ **LMB 0.9.1’de kullanıcı tarafından doğrulandı.** [@Aka86-prog, #14’te](https://github.com/emretascii/gta6-tr-yama/issues/14#issuecomment-8106873087) yamanın `mods` klasöründen çalıştığını bildirdi. Dosya adı `tr_yama.dll` olarak da çalışıyor.
+
 1. LMB klasöründe, `bin` ile aynı düzeyde `mods` klasörünü açın. Yoksa oluşturun.
 2. `winmm.dll` dosyasının adını **`tr_yama.asi`** yapın ve `tr_yama` klasörüyle birlikte `mods` içine taşıyın.
 3. Daha önce `bin` içine kopyaladığınız yama `winmm.dll` dosyası varsa kaldırın.
@@ -235,7 +237,7 @@ Bir dakikada kurulum
 | [VI-AIO](https://github.com/elaaabozak/VI-AIO) | `Content\mods`. Tek oyunculu modda **Settings → Mods** seçeneğini açın. |
 | [Smoothlarp](https://github.com/a76374915-coder/smoothlarp), [larp-amd](https://github.com/iceboerg00/larp-amd), [larp-amd-rdna1](https://github.com/my-git-mirrors/larp-amd-rdna1), [larp-amd-rx6000-21x9-custom](https://github.com/Jarvis-69/larp-amd-rx6000-21x9-custom), [ProjectMattia](https://github.com/wehatemattia/ProjectMattia), [K0rruptt](https://github.com/Korruptt-cd/K0rruptt) | `bin\larp.exe` bulunan paketlerde [larp adımlarını](#larpcity-cnf-larp) izleyin. |
 | [AMER](https://github.com/MorizBrasco/amer) | Ana klasörde, `bin` ile aynı düzeydeki `mods` klasörü. `winmm.dll` dosyasının adını **`tr_yama.dll`** yapın: RTX 30/20 kartlarda AMER’in kurduğu MFG Unlocker da `winmm.dll` adını kullanıyor. Bu çözüm henüz denenmedi. |
-| [Tequila](https://github.com/recompdev/tequila) | `tequila.exe` yanındaki `mods` klasörü (`native` klasörü değil). `winmm.dll` dosyasının adını **`tr_yama.dll`** yapın. Yamanın **v1.0.3** veya daha yeni sürümü gerekir. Bu çözüm henüz denenmedi. |
+| [Tequila](https://github.com/recompdev/tequila) | `tequila.exe` yanındaki `mods` klasörü (`native` klasörü değil). `winmm.dll` dosyasının adını **`tr_yama.dll`** yapın. Yamanın **v1.0.3** veya daha yeni sürümü gerekir. ✅ Tequila 0.7.1’de [kullanıcı tarafından doğrulandı](https://github.com/emretascii/gta6-tr-yama/issues/14#issuecomment-8107271755). |
 | [clancy-larp](https://github.com/ka1qux/clancy-larp), [Flint-VI](https://github.com/VexFlint/Flint-VI), [vcrr](https://github.com/sh4rron/vcrr) | Sırasıyla `clancy.exe`, `flint-vi.exe` veya `vcrr.exe` ile aynı klasör. |
 | [Kestrel](https://github.com/AGVibecoder/Kestrel), [kestrel-next](https://github.com/niansi12580/kestrel-next), [thanos-larp](https://github.com/LovelyCrybaby/thanos-larp), [DelusionFix](https://github.com/DelusionalWizard/DelusionFix), [LimberDev](https://github.com/rxmanocontact-del/LimberDev-main), [VIvid-8GB](https://github.com/Awakelol/VIvid-8GB), [vigilante](https://github.com/vi-gilante/vigilante), [Port.live](https://github.com/t11248729-crypto/Port.live) | Portun ana klasöründe, `bin` ile aynı düzeydeki `mods` klasörü. |
 
