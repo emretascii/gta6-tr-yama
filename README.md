@@ -3,6 +3,17 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/emretascii/gta6-tr-yama/releases/latest"><img src="https://img.shields.io/github/v/release/emretascii/gta6-tr-yama?label=S%C3%BCr%C3%BCm&amp;color=16a34a&amp;style=for-the-badge" alt="Son sürüm"></a>
+  <a href="#kapsam"><img src="https://img.shields.io/badge/MET%C4%B0N-572.462%20Sat%C4%B1r%20(%25100)-2563eb?style=for-the-badge" alt="572.462 satır, metnin %100’ü"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/emretascii/gta6-tr-yama?label=L%C4%B0SANS&amp;style=for-the-badge" alt="MIT lisansı"></a><br>
+  <a href="#larpcity-cnf-larp"><img src="https://img.shields.io/badge/LarpCity-Kurulum-7c3aed?style=for-the-badge" alt="LarpCity kurulumu"></a>
+  <a href="#vodka-launcher"><img src="https://img.shields.io/badge/VODKA-Kurulum-4f46e5?style=for-the-badge" alt="VODKA kurulumu"></a>
+  <a href="#diğer-portwatch-portları"><img src="https://img.shields.io/badge/PortWatch-Portlar-0369a1?style=for-the-badge" alt="PortWatch portları"></a><br>
+  <a href="#kaynaktan-derleme"><img src="https://img.shields.io/badge/EXE%20DE%C4%9E%C4%B0%C5%9E%C4%B0KL%C4%B0%C4%9E%C4%B0-Yok-0f766e?style=for-the-badge" alt="EXE değişikliği yok"></a>
+  <a href="https://www.virustotal.com/gui/file/b048f83160ef21a77c0f07d59ceb8c2de8da61d69d874c2613fef40bc3cda9b9"><img src="https://img.shields.io/badge/VirusTotal%20v1.0.3-0%2F69%20%28DeepInstinct%20HAR%C4%B0%C3%87%29-16a34a?style=for-the-badge&amp;logo=virustotal&amp;logoColor=white" alt="VirusTotal v1.0.3 · 0/69 (DeepInstinct hariç)"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/emretascii/gta6-tr-yama/releases/latest/download/GTA6-TR-Yama.zip"><img width="444" src="https://raw.githubusercontent.com/emretascii/gta6-tr-yama/main/.github/assets/indir.png" alt="Yamayı indirin (GTA6-TR-Yama.zip)"></a>
   <a href="https://github.com/emretascii/gta6-tr-yama/releases"><img width="444" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Femretascii%2Fgta6-tr-yama%2Frozet%2Fdownloads.json&amp;style=for-the-badge&amp;labelColor=192948&amp;color=086e70" alt="Tüm sürümlerin toplam indirme sayısı"></a>
 </p>
@@ -214,9 +225,9 @@ Yama yüklenmezse nedenini **Mods** sekmesinde ve `mods/.pengvin/logs/tr_yama.lo
 
 [PortWatch VI](https://portwatch-vi.xyz/) listesinde etkin görünen portları **27 Aralık 2026**’da kontrol ettik. Klasörler portların belgelerine ve kodlarına dayanıyor. **Çoğu oyunda denenmedi.** Bağlantı vermediğimiz portların depoları kapandı veya kaldırıldı. Sizde kuruluysa klasörler aynı.
 
-Portunuzun ilk harfini seçin. Aksi belirtilmedikçe `winmm.dll` dosyasını ve `tr_yama` klasörünü birlikte kopyalayın. `%LOCALAPPDATA%` ile başlayan yolları Dosya Gezgini’nin adres çubuğuna yapıştırabilirsiniz.
+Portlar alfabetik sırada. Aksi belirtilmedikçe `winmm.dll` dosyasını ve `tr_yama` klasörünü birlikte kopyalayın. `%LOCALAPPDATA%` ile başlayan yolları Dosya Gezgini’nin adres çubuğuna yapıştırabilirsiniz.
 
-<details>
+<details open>
 <summary><b>A ile D arası</b> · AMER, Darner, delphinium</summary>
 
 - [**AMER**](https://github.com/MorizBrasco/amer) · `bin` ile aynı düzeydeki `mods` klasörünü kullanın. Dosyanın adını **`tr_yama.dll`** yapın. RTX 30/20 kartlarda AMER’in kurduğu MFG Unlocker da `winmm.dll` adını kullanıyor. **Bu çözüm henüz denenmedi.**
@@ -232,7 +243,7 @@ Portunuzun ilk harfini seçin. Aksi belirtilmedikçe `winmm.dll` dosyasını ve 
 
 </details>
 
-<details>
+<details open>
 <summary><b>E ile K arası</b> · Hyperport, JLVI, Kestrel</summary>
 
 - [**Flint-VI**](https://github.com/VexFlint/Flint-VI) · `flint-vi.exe` yanına kopyalayın.
@@ -246,7 +257,7 @@ Portunuzun ilk harfini seçin. Aksi belirtilmedikçe `winmm.dll` dosyasını ve 
 
 </details>
 
-<details>
+<details open>
 <summary><b>L ile O arası</b> · larp-amd, miamiVice, Omega-VI</summary>
 
 - **larp-amd**, [**larp-amd-rdna1**](https://github.com/my-git-mirrors/larp-amd-rdna1), **larp-amd-rx6000-21x9-custom** · `bin\larp.exe` yanına kopyalayın. [LarpCity adımlarını izleyin.](#larpcity-cnf-larp)
@@ -262,7 +273,7 @@ Portunuzun ilk harfini seçin. Aksi belirtilmedikçe `winmm.dll` dosyasını ve 
 
 </details>
 
-<details>
+<details open>
 <summary><b>P ile U arası</b> · Palmline, RadeonVI, SHADDER</summary>
 
 - [**Palmline**](https://github.com/DismalWraps/Palmline) · `palmline.exe` yanındaki `mods` klasörünü açın.
@@ -279,7 +290,7 @@ Portunuzun ilk harfini seçin. Aksi belirtilmedikçe `winmm.dll` dosyasını ve 
 
 </details>
 
-<details>
+<details open>
 <summary><b>V ile Z arası</b> · VIctory, Vilocity, vodka-rdna</summary>
 
 - [**vcrr**](https://github.com/sh4rron/vcrr) · `vcrr.exe` yanına kopyalayın.
