@@ -29,7 +29,7 @@
 
 # Hızlı kurulum
 
-PengVIn kullanıyorsanız [ayrı Linux paketini](#pengvin-linux) indirin. Diğer portlar için şu adımları izleyin.
+[PengVIn (Linux)](#pengvin-linux) ve [WingVIn (Windows)](#wingvin-windows) için ayrı paketler var. Diğer portlar için şu adımları izleyin.
 
 1. **Oyunu kapatın.** [GTA6-TR-Yama.zip](https://github.com/emretascii/gta6-tr-yama/releases/latest/download/GTA6-TR-Yama.zip) dosyasını indirip açın.
 2. **İki öğeyi kopyalayın.** `winmm.dll` dosyasını ve `tr_yama` klasörünü birlikte [portunuzun klasörüne](#portunuzu-seçin) koyun.
@@ -54,7 +54,7 @@ Bu kurulumların oyunda çalıştığı kullanıcılar veya videolarla doğrulan
 
 [**Americas Launcher**](#americas-launcher) kullanıyorsanız klasör ve dosya adı, içinde seçtiğiniz porta göre değişir.
 
-[Kelvaroq](#kelvaroq-ve-coroq), [Coroq](#kelvaroq-ve-coroq) ve [VIctory Suspect](#victory-suspect) için dosya adını **`tr_yama.dll`** yapın. Bu üç kurulum **oyunda henüz denenmedi**.
+[Kelvaroq](#kelvaroq-ve-coroq), [Coroq](#kelvaroq-ve-coroq) ve [Suspect (eski adı VIctory Suspect)](#victory-suspect) için dosya adını **`tr_yama.dll`** yapın. [WingVIn](#wingvin-windows) için [ayrı paket var](#wingvin-windows). Bu dört kurulum **oyunda henüz denenmedi**.
 
 **Listede yok mu?** [Diğer portlara bakın (40+).](#diğer-portwatch-portları)
 
@@ -169,13 +169,32 @@ Görüntüleri [#6’da](https://github.com/emretascii/gta6-tr-yama/issues/6#iss
    - **Coroq** · `%LOCALAPPDATA%\Coroq\mods`
 3. Başlatıcıda **Mods → Refresh**’i seçip modu açın. Yeni modlar kapalı gelir.
 
-### VIctory Suspect
+<a name="victory-suspect"></a>
 
-**Oyunda henüz denenmedi.** [VIctory Suspect](https://github.com/DKSus17/Suspect) için `winmm.dll` dosyasının adını **`tr_yama.dll`** yapın. Dosyayı ve `tr_yama` klasörünü şu konuma kopyalayın.
+### Suspect (eski adı VIctory Suspect)
 
-`%LOCALAPPDATA%\VIctorySuspect\mods`
+**Oyunda henüz denenmedi.** [Suspect](https://github.com/DKSus17/Suspect) için `winmm.dll` dosyasının adını **`tr_yama.dll`** yapın. Dosyayı ve `tr_yama` klasörünü sürümünüze uyan konuma kopyalayın. `mods` klasörü yoksa oluşturun.
 
-Bu üç portun klasörlerini kendi belgelerinden veya kodlarından aldık. Denerseniz [sonucu bize yazın](https://github.com/emretascii/gta6-tr-yama/issues/new).
+- **3.0.0 ve sonrası** · `%LOCALAPPDATA%\Suspect\mods`
+- **2.4.0 ve öncesi** · `%LOCALAPPDATA%\VIctorySuspect\mods`
+
+Suspect’te farklı bir veri klasörü seçtiyseniz onun içindeki `mods` klasörünü kullanın. Oyunu kapattıktan sonra **Mods** sayfası yamanın yüklenip yüklenmediğini gösterir.
+
+### WingVIn (Windows)
+
+[**WingVIn paketini indirin**](https://github.com/emretascii/gta6-tr-yama/releases/latest/download/GTA6-TR-Yama-WingVIn-Windows.zip)<br>
+`GTA6-TR-Yama-WingVIn-Windows.zip`
+
+**Oyunda henüz denenmedi.** [WingVIn](https://radicle.network/nodes/iris.radicle.network/rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho), PengVIn’in Windows sürümüdür. Yalnızca PengVIn’in mod arayüzüyle hazırlanmış `.dll` dosyalarını yükler, burada `winmm.dll` çalışmaz. Çeviriler aynıdır.
+
+1. Oyunu ve WingVIn’i kapatın. `mods` klasöründe yamanın eski dosyaları varsa silin.
+2. ZIP’teki `tr_yama` klasörünü `WingVIn.exe` yanındaki `mods` klasörüne kopyalayın.
+3. **Mods** sayfasında **GTA VI Türkçe Yama** modunu açın. Yeni modlar kapalı gelir.
+4. Oyunu başlatın.
+
+Yama yüklenmezse nedenini **Mods** sayfasında ve `mods\.pengvin\logs\tr_yama.log` dosyasında görebilirsiniz.
+
+Bu dört portun klasörlerini kendi belgelerinden veya kodlarından aldık. Denerseniz [sonucu bize yazın](https://github.com/emretascii/gta6-tr-yama/issues/new).
 
 [Port listesi](#portunuzu-seçin) · [Videolar](#videolu-anlatımlar) · [Sorun giderme](#sorun-giderme)
 
@@ -429,15 +448,15 @@ Varsayılan `safe_font = 1` ayarında `ğ, ş, ı, İ` harfleri `g, s, i, I` ola
 
 Windows Güvenliği’nde [Koruma geçmişini](https://support.microsoft.com/tr-tr/windows/security/windows-security/protection-history-in-the-windows-security-app) açın. Hangi dosyanın işaretlendiğini kontrol edin. **Kaynağından emin değilseniz dosyayı karantinada bırakın.**
 
-**Dosyayı karşılaştırın.** SHA-256, dosyanın içeriğinden hesaplanan bir özet değeridir. [v1.0.3 paketindeki](https://github.com/emretascii/gta6-tr-yama/releases/tag/v1.0.3) `winmm.dll` dosyasının bulunduğu klasörde PowerShell’i açın. Aşağıdaki komutu çalıştırın.
+**Dosyayı karşılaştırın.** SHA-256, dosyanın içeriğinden hesaplanan bir özet değeridir. [v1.0.4 paketindeki](https://github.com/emretascii/gta6-tr-yama/releases/tag/v1.0.4) `winmm.dll` dosyasının bulunduğu klasörde PowerShell’i açın. Aşağıdaki komutu çalıştırın.
 
 `Get-FileHash .\winmm.dll -Algorithm SHA256`
 
 Sonucu bu değerle karşılaştırın.
 
-`B048F83160EF21A77C0F07D59CEB8C2DE8DA61D69D874C2613FEF40BC3CDA9B9`
+`7CBF1057824994B6D2B115EF58E1FA45CA9C9AEA7E1A923BEF01A64DBE60F664`
 
-**VirusTotal taraması** · 22 Aralık 2026’da bu dosya için toplam sonuç **1/70** idi. Yalnızca DeepInstinct’in yapay zekâ tabanlı taraması dosyayı işaretledi. Microsoft dahil diğer 69 motor tehdit bildirmedi. Aynı motor v1.0.1’in DLL dosyasını da işaretliyor.
+**VirusTotal taraması** · Aşağıdaki sonuç v1.0.3’ün DLL dosyasına aittir. 22 Aralık 2026’da toplam sonuç **1/70** idi. Yalnızca DeepInstinct’in yapay zekâ tabanlı taraması dosyayı işaretledi. Microsoft dahil diğer 69 motor tehdit bildirmedi. Aynı motor v1.0.1’in DLL dosyasını da işaretliyor.
 
 Rozetteki **0/69** yalnızca DeepInstinct dışındaki motorları gösterir.
 
@@ -477,8 +496,8 @@ Harici MFG Unlocker da `winmm.dll` adını kullanıyorsa iki dosyayı aynı klas
 
 - **`enabled = 1`** · Yama açıktır. Kapatmak için `0` yapın.
 - **`safe_font = 1`** · `ğ, ş, ı, İ` yerine `g, s, i, I` gösterir. [Türkçe harfleri](#turkce-harfler) kullanmak için `0` yapın.
-- **`log = 1`** · Çalışma durumunu `tr_yama/tr_yama.log` dosyasına yazar. PengVIn’de kayıt yeri `mods/.pengvin/logs/tr_yama.log` dosyasıdır.
-- **`dump_banks = 0`** · Geliştiriciler `1` yaparak belleğe yüklenen yeni metin bankalarını `tr_yama/dump_en.tsv` dosyasına yazdırabilir. PengVIn’de çalışmaz.
+- **`log = 1`** · Çalışma durumunu `tr_yama/tr_yama.log` dosyasına yazar. PengVIn ve WingVIn’de kayıt yeri `mods/.pengvin/logs/tr_yama.log` dosyasıdır.
+- **`dump_banks = 0`** · Geliştiriciler `1` yaparak belleğe yüklenen yeni metin bankalarını `tr_yama/dump_en.tsv` dosyasına yazdırabilir. PengVIn ve WingVIn’de çalışmaz.
 
 <a name="öne-çıkanlar"></a>
 
@@ -538,6 +557,8 @@ cargo test
 cargo build --release
 # Dağıtım ZIP paketini oluşturun
 .\scripts\paketle.ps1
+# WingVIn (Windows)
+.\scripts\paketle-wingvin.ps1
 # PengVIn (WSL Ubuntu ve gcc)
 .\scripts\paketle-linux.ps1
 ```
@@ -556,7 +577,7 @@ Yama `tr_yama/` klasöründeki tüm `.tsv` dosyalarını UTF-8 olarak alfabetik 
 - `winmm.dll`, Windows’un standart `winmm.dll` kitaplığının dışa aktardığı 180 işlevi `%SystemRoot%\System32\winmm.dll` dosyasına yönlendiren hafif bir aracı DLL’dir. Harici Rust paketi gerektirmez.
 - larp, `larp.exe` yanındaki `winmm.dll` dosyasını açılışta tam yoluyla kendisi yükler. VIctory’de aynı dosyayı `victory.exe` başlarken Windows yükler. Yama, `tr_yama` klasörünü her zaman DLL’nin bulunduğu klasörde arar.
 - Yama, `ntdll!LdrRegisterDllNotification` ile `game_scarlett_master.exe` belleğe eşlendiği anda merkezi metin veritabanı aramasını (`fwTextDatabase::FindInBank`, `+0x3758453`) yakalar. `tr_yama/*.tsv` dosyalarındaki sabit Türkçe karşılığı döndürür.
-- PengVIn sürümü (`pengvin/`) aynı çeviri dosyalarını ve aynı çağrı noktasını kullanır. Kancayı PengVIn’in kendi mod arayüzü kurar.
+- PengVIn sürümü (`pengvin/`) aynı çeviri dosyalarını ve aynı çağrı noktasını kullanır. Kancayı PengVIn’in kendi mod arayüzü kurar. WingVIn paketi aynı kodun Windows için derlenmiş hâlidir.
 
 </details>
 
