@@ -10,7 +10,7 @@
   <a href="#vodka-launcher"><img src="https://img.shields.io/badge/VODKA-Kurulum-4f46e5?style=for-the-badge" alt="VODKA kurulumu"></a>
   <a href="#diğer-portwatch-portları"><img src="https://img.shields.io/badge/PortWatch-Portlar-0369a1?style=for-the-badge" alt="PortWatch portları"></a><br>
   <a href="#kaynaktan-derleme"><img src="https://img.shields.io/badge/EXE%20DE%C4%9E%C4%B0%C5%9E%C4%B0KL%C4%B0%C4%9E%C4%B0-Yok-0f766e?style=for-the-badge" alt="EXE değişikliği yok"></a>
-  <a href="https://www.virustotal.com/gui/file/b048f83160ef21a77c0f07d59ceb8c2de8da61d69d874c2613fef40bc3cda9b9"><img src="https://img.shields.io/badge/VirusTotal%20v1.0.3-0%2F69%20%28DeepInstinct%20HAR%C4%B0%C3%87%29-16a34a?style=for-the-badge&amp;logo=virustotal&amp;logoColor=white" alt="VirusTotal v1.0.3 · 0/69 (DeepInstinct hariç)"></a>
+  <a href="https://www.virustotal.com/gui/file/7cbf1057824994b6d2b115ef58e1fa45ca9c9aea7e1a923bef01a64dbe60f664"><img src="https://img.shields.io/badge/VirusTotal%20v1.0.4-0%2F70-16a34a?style=for-the-badge&amp;logo=virustotal&amp;logoColor=white" alt="VirusTotal v1.0.4 · 0/70"></a>
 </p>
 
 <p align="center">
@@ -456,13 +456,11 @@ Sonucu bu değerle karşılaştırın.
 
 `7CBF1057824994B6D2B115EF58E1FA45CA9C9AEA7E1A923BEF01A64DBE60F664`
 
-**VirusTotal taraması** · Aşağıdaki sonuç v1.0.3’ün DLL dosyasına aittir. 22 Aralık 2026’da toplam sonuç **1/70** idi. Yalnızca DeepInstinct’in yapay zekâ tabanlı taraması dosyayı işaretledi. Microsoft dahil diğer 69 motor tehdit bildirmedi. Aynı motor v1.0.1’in DLL dosyasını da işaretliyor.
+**VirusTotal taraması** · 30 Aralık 2026’da bu dosya için sonuç **0/70** oldu, hiçbir motor tehdit bildirmedi. v1.0.3’ün DLL dosyasını yalnızca DeepInstinct’in yapay zekâ tabanlı taraması işaretlemişti.
 
-Rozetteki **0/69** yalnızca DeepInstinct dışındaki motorları gösterir.
+[![VirusTotal v1.0.4 · 0/70](https://img.shields.io/badge/VirusTotal%20v1.0.4-0%2F70-16a34a?style=flat-square&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/7cbf1057824994b6d2b115ef58e1fa45ca9c9aea7e1a923bef01a64dbe60f664)
 
-[![VirusTotal v1.0.3 · 0/69 (DeepInstinct hariç)](https://img.shields.io/badge/VirusTotal%20v1.0.3-0%2F69%20%28DeepInstinct%20hari%C3%A7%29-16a34a?style=flat-square&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/b048f83160ef21a77c0f07d59ceb8c2de8da61d69d874c2613fef40bc3cda9b9)
-
-[Güncel VirusTotal raporu](https://www.virustotal.com/gui/file/b048f83160ef21a77c0f07d59ceb8c2de8da61d69d874c2613fef40bc3cda9b9) · [Kaynaktan derleme](#kaynaktan-derleme)
+[Güncel VirusTotal raporu](https://www.virustotal.com/gui/file/7cbf1057824994b6d2b115ef58e1fa45ca9c9aea7e1a923bef01a64dbe60f664) · [Kaynaktan derleme](#kaynaktan-derleme)
 
 </details>
 
