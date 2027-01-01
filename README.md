@@ -10,7 +10,7 @@
   <a href="#vodka-launcher"><img src="https://img.shields.io/badge/VODKA-Kurulum-4f46e5?style=for-the-badge" alt="VODKA kurulumu"></a>
   <a href="#diğer-portwatch-portları"><img src="https://img.shields.io/badge/PortWatch-Portlar-0369a1?style=for-the-badge" alt="PortWatch portları"></a><br>
   <a href="#kaynaktan-derleme"><img src="https://img.shields.io/badge/EXE%20DE%C4%9E%C4%B0%C5%9E%C4%B0KL%C4%B0%C4%9E%C4%B0-Yok-0f766e?style=for-the-badge" alt="EXE değişikliği yok"></a>
-  <a href="https://www.virustotal.com/gui/file/7cbf1057824994b6d2b115ef58e1fa45ca9c9aea7e1a923bef01a64dbe60f664"><img src="https://img.shields.io/badge/VirusTotal%20v1.0.4-0%2F70-16a34a?style=for-the-badge&amp;logo=virustotal&amp;logoColor=white" alt="VirusTotal v1.0.4 · 0/70"></a>
+  <a href="https://www.virustotal.com/gui/file/2dab3f36a8a9dc46826a65d79deac7674af991b580da28d1cbde6ba30784fd26"><img src="https://img.shields.io/badge/VirusTotal%20v1.0.5-1%2F69-ca8a04?style=for-the-badge&amp;logo=virustotal&amp;logoColor=white" alt="VirusTotal v1.0.5 · 1/69"></a>
 </p>
 
 <p align="center">
@@ -46,6 +46,7 @@ Bu kurulumların oyunda çalıştığı kullanıcılar veya videolarla doğrulan
 | Port ve hedef klasör | Dosya adı |
 | :--- | :--- |
 | [**LarpCity (CNF-Larp)**](#larpcity-cnf-larp)<br>`bin` içinde `larp.exe` yanı | `winmm.dll` |
+| [**cnf**](#cnf-cnfexe)<br>`bin` içinde `cnf.exe` yanı | `winmm.dll` |
 | [**Larp More Better (LMB)**](#larp-more-better-lmb)<br>`bin` yanındaki `mods` | `tr_yama.asi` |
 | [**VODKA Launcher**](#vodka-launcher)<br>Modlar → Yerel modlar → Klasörü aç | `winmm.dll` |
 | [**Tequila**](#tequila)<br>`tequila.exe` yanı → `mods` | `tr_yama.dll` |
@@ -95,13 +96,13 @@ Larp/
 
 ### cnf (`cnf.exe`)
 
+Yamanın **v1.0.5 veya daha yeni** bir sürümünü kullanın. Önceki sürümler cnf’de çalışmaz.
+
 > `cnf-ee424ca0e9` sürümünde oyunda denendi: duraklatma menüsü Türkçe açıldı. Diğer cnf sürümleri denenmedi.
 
 1. `launch.cmd` dosyasının bulunduğu klasörde **`bin`** klasörünü açın.
 2. `winmm.dll` dosyasını ve `tr_yama` klasörünü **`cnf.exe` dosyasının yanına** kopyalayın.
 3. Oyunu `launch.cmd` ile başlatın.
-
-cnf oyunu Windows yükleyicisini kullanmadan belleğe yerleştirir. v1.0.4 ve önceki sürümler bu yüzden cnf'de çalışmaz.
 
 ### Larp More Better (LMB)
 
@@ -458,19 +459,19 @@ Varsayılan `safe_font = 1` ayarında `ğ, ş, ı, İ` harfleri `g, s, i, I` ola
 
 Windows Güvenliği’nde [Koruma geçmişini](https://support.microsoft.com/tr-tr/windows/security/windows-security/protection-history-in-the-windows-security-app) açın. Hangi dosyanın işaretlendiğini kontrol edin. **Kaynağından emin değilseniz dosyayı karantinada bırakın.**
 
-**Dosyayı karşılaştırın.** SHA-256, dosyanın içeriğinden hesaplanan bir özet değeridir. [v1.0.4 paketindeki](https://github.com/emretascii/gta6-tr-yama/releases/tag/v1.0.4) `winmm.dll` dosyasının bulunduğu klasörde PowerShell’i açın. Aşağıdaki komutu çalıştırın.
+**Dosyayı karşılaştırın.** SHA-256, dosyanın içeriğinden hesaplanan bir özet değeridir. [v1.0.5 paketindeki](https://github.com/emretascii/gta6-tr-yama/releases/tag/v1.0.5) `winmm.dll` dosyasının bulunduğu klasörde PowerShell’i açın. Aşağıdaki komutu çalıştırın.
 
 `Get-FileHash .\winmm.dll -Algorithm SHA256`
 
 Sonucu bu değerle karşılaştırın.
 
-`7CBF1057824994B6D2B115EF58E1FA45CA9C9AEA7E1A923BEF01A64DBE60F664`
+`2DAB3F36A8A9DC46826A65D79DEAC7674AF991B580DA28D1CBDE6BA30784FD26`
 
-**VirusTotal taraması** · 30 Aralık 2026’da bu dosya için sonuç **0/70** oldu, hiçbir motor tehdit bildirmedi. v1.0.3’ün DLL dosyasını yalnızca DeepInstinct’in yapay zekâ tabanlı taraması işaretlemişti.
+**VirusTotal taraması** · 1 Ocak 2027’de bu dosya için sonuç **1/69** oldu. Dosyayı yalnızca DeepInstinct’in yapay zekâ tabanlı taraması işaretledi. Microsoft dahil diğer 68 motor tehdit bildirmedi. Aynı motor v1.0.1 ve v1.0.3’ün DLL dosyalarını da işaretlemişti, v1.0.4’ün sonucu 0/70 idi.
 
-[![VirusTotal v1.0.4 · 0/70](https://img.shields.io/badge/VirusTotal%20v1.0.4-0%2F70-16a34a?style=flat-square&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/7cbf1057824994b6d2b115ef58e1fa45ca9c9aea7e1a923bef01a64dbe60f664)
+[![VirusTotal v1.0.5 · 1/69](https://img.shields.io/badge/VirusTotal%20v1.0.5-1%2F69-ca8a04?style=flat-square&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/2dab3f36a8a9dc46826a65d79deac7674af991b580da28d1cbde6ba30784fd26)
 
-[Güncel VirusTotal raporu](https://www.virustotal.com/gui/file/7cbf1057824994b6d2b115ef58e1fa45ca9c9aea7e1a923bef01a64dbe60f664) · [Kaynaktan derleme](#kaynaktan-derleme)
+[Güncel VirusTotal raporu](https://www.virustotal.com/gui/file/2dab3f36a8a9dc46826a65d79deac7674af991b580da28d1cbde6ba30784fd26) · [Kaynaktan derleme](#kaynaktan-derleme)
 
 </details>
 
