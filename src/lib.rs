@@ -4,6 +4,7 @@
 //! - Transparently forwards all 180 standard Windows `winmm.dll` exports to `%SystemRoot%\System32\winmm.dll`.
 //! - Uses `ntdll!LdrRegisterDllNotification` (zero polling, zero loader-lock deadlock) to catch
 //!   `game_scarlett_master.exe` the exact moment VIctory maps it, before title code starts.
+//! - A short-lived watcher thread covers runners that map the title themselves (cnf).
 
 mod hook;
 pub mod patch;
@@ -13,7 +14,7 @@ use std::ffi::c_void;
 use std::sync::Once;
 
 use win32::{
-    BOOL, DLL_PROCESS_ATTACH, DisableThreadLibraryCalls, GetCurrentProcess, GetModuleHandleW,
+    BOOL, CloseHandle, CreateThread, DLL_PROCESS_ATTACH, DisableThreadLibraryCalls, GetCurrentProcess, GetModuleHandleW,
     GetProcAddress, GetSystemDirectoryW, HMODULE, K32EnumProcessModules, K32GetModuleInformation,
     LDR_DLL_NOTIFICATION_DATA, LDR_DLL_NOTIFICATION_REASON_LOADED, LdrRegisterDllNotificationFn,
     LoadLibraryW, MODULEINFO, wide,
@@ -114,6 +115,18 @@ pub extern "system" fn DllMain(hinst: HMODULE, reason: u32, _reserved: *mut c_vo
                 }
             }
             install_on_loaded_modules();
+            // Runners with their own PE loader (cnf) never trigger either path above.
+            let thread = CreateThread(
+                std::ptr::null(),
+                0,
+                hook::watch_manual_mapping,
+                std::ptr::null_mut(),
+                0,
+                std::ptr::null_mut(),
+            );
+            if !thread.is_null() {
+                CloseHandle(thread);
+            }
         }
     }
     1

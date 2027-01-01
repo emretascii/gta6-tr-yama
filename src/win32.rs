@@ -17,6 +17,9 @@ pub const MEM_COMMIT: u32 = 0x0000_1000;
 pub const MEM_RESERVE: u32 = 0x0000_2000;
 pub const MEM_FREE: u32 = 0x0001_0000;
 pub const PAGE_EXECUTE_READWRITE: u32 = 0x40;
+pub const PAGE_EXECUTE_READ: u32 = 0x20;
+pub const PAGE_EXECUTE_WRITECOPY: u32 = 0x80;
+pub const MEM_IMAGE: u32 = 0x0100_0000;
 
 #[repr(C)]
 pub struct UNICODE_STRING {
@@ -93,6 +96,16 @@ unsafe extern "system" {
     pub fn GetModuleFileNameW(hModule: HMODULE, lpFilename: *mut u16, nSize: u32) -> u32;
     pub fn GetSystemDirectoryW(lpBuffer: *mut u16, uSize: u32) -> u32;
     pub fn GetCurrentProcess() -> HANDLE;
+    pub fn CloseHandle(hObject: HANDLE) -> BOOL;
+    pub fn Sleep(dwMilliseconds: u32);
+    pub fn CreateThread(
+        lpThreadAttributes: *const c_void,
+        dwStackSize: usize,
+        lpStartAddress: unsafe extern "system" fn(*mut c_void) -> u32,
+        lpParameter: *mut c_void,
+        dwCreationFlags: u32,
+        lpThreadId: *mut u32,
+    ) -> HANDLE;
     pub fn VirtualQuery(
         lpAddress: *const c_void,
         lpBuffer: *mut MEMORY_BASIC_INFORMATION,

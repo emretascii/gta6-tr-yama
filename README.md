@@ -93,6 +93,16 @@ Larp/
 
 </details>
 
+### cnf (`cnf.exe`)
+
+> `cnf-ee424ca0e9` sürümünde oyunda denendi: duraklatma menüsü Türkçe açıldı. Diğer cnf sürümleri denenmedi.
+
+1. `launch.cmd` dosyasının bulunduğu klasörde **`bin`** klasörünü açın.
+2. `winmm.dll` dosyasını ve `tr_yama` klasörünü **`cnf.exe` dosyasının yanına** kopyalayın.
+3. Oyunu `launch.cmd` ile başlatın.
+
+cnf oyunu Windows yükleyicisini kullanmadan belleğe yerleştirir. v1.0.4 ve önceki sürümler bu yüzden cnf'de çalışmaz.
+
 ### Larp More Better (LMB)
 
 Yamanın **v1.0.3 veya daha yeni** bir sürümünü kullanın.

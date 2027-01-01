@@ -16,8 +16,8 @@ use std::sync::{Mutex, OnceLock};
 use crate::patch::{self, Config};
 use crate::win32::{
     FlushInstructionCache, GetCurrentProcess, GetModuleFileNameW, HMODULE, MEM_COMMIT, MEM_FREE,
-    MEM_RESERVE, MEMORY_BASIC_INFORMATION, PAGE_EXECUTE_READWRITE, VirtualAlloc, VirtualProtect,
-    VirtualQuery,
+    MEM_IMAGE, MEM_RESERVE, MEMORY_BASIC_INFORMATION, PAGE_EXECUTE_READ, PAGE_EXECUTE_READWRITE,
+    PAGE_EXECUTE_WRITECOPY, Sleep, VirtualAlloc, VirtualProtect, VirtualQuery,
 };
 
 /// Verified RVAs in `game_scarlett_master.exe` v1.0.2.1 (ImageBase `0x140000000`).
@@ -377,7 +377,13 @@ pub unsafe fn try_install_on_module(base: usize, image_size: usize) -> bool {
         {
             return false;
         }
-        std::ptr::copy_nonoverlapping(patch_bytes.as_ptr(), call_addr as *mut u8, patch_bytes.len());
+        // `+0x3758453..+0x3758458` lies inside one aligned qword, so a single atomic store keeps the
+        // call intact even if another thread is executing it (possible on manually mapped titles).
+        const { assert!(CALL_SITE_RVA % 8 + EXPECTED_CALL.len() <= 8) };
+        let qword = &*((call_addr & !7) as *const AtomicU64);
+        let mut bytes = qword.load(Ordering::Acquire).to_le_bytes();
+        bytes[call_addr % 8..call_addr % 8 + patch_bytes.len()].copy_from_slice(&patch_bytes);
+        qword.store(u64::from_le_bytes(bytes), Ordering::Release);
         VirtualProtect(call_addr as *const c_void, patch_bytes.len(), old, &mut old);
         FlushInstructionCache(GetCurrentProcess(), call_addr as *const c_void, patch_bytes.len());
     }
@@ -391,6 +397,73 @@ pub unsafe fn try_install_on_module(base: usize, image_size: usize) -> bool {
         ),
     );
     true
+}
+
+/// Preferred ImageBase of the title; runners with their own PE loader (cnf) map it here.
+const PREFERRED_BASE: usize = 0x1_4000_0000;
+const POLL_MS: u32 = 1;
+/// Give up after about half an hour or more; cnf converts audio and may show dialogs before mapping.
+const MAX_POLLS: u32 = 1_800_000;
+/// Executable but unexpected bytes for this many polls means a different build or a rewritten lookup.
+const MISMATCH_POLLS: u32 = 5_000;
+
+/// True if `[addr, addr + len)` is committed, executable and not backed by a loader-mapped image.
+fn is_manual_code(addr: usize, len: usize) -> bool {
+    let mut mbi = MEMORY_BASIC_INFORMATION::default();
+    let size = std::mem::size_of::<MEMORY_BASIC_INFORMATION>();
+    // SAFETY: `VirtualQuery` accepts any address and only writes `mbi`.
+    if unsafe { VirtualQuery(addr as *const c_void, &mut mbi, size) } == 0 {
+        return false;
+    }
+    mbi.State == MEM_COMMIT
+        && mbi.Type != MEM_IMAGE
+        && matches!(
+            mbi.Protect,
+            PAGE_EXECUTE_READ | PAGE_EXECUTE_READWRITE | PAGE_EXECUTE_WRITECOPY
+        )
+        && addr + len <= mbi.BaseAddress as usize + mbi.RegionSize
+}
+
+/// Waits for a title mapped without the Windows loader. cnf copies `game_scarlett_master.exe` into
+/// private memory itself, so neither `LdrRegisterDllNotification` nor the module list shows it.
+pub unsafe extern "system" fn watch_manual_mapping(_: *mut c_void) -> u32 {
+    let call_addr = PREFERRED_BASE + CALL_SITE_RVA;
+    let find_addr = PREFERRED_BASE + FIND_IN_BANK_RVA;
+    let mut mismatches = 0u32;
+    for _ in 0..MAX_POLLS {
+        if HOOK_INSTALLED.load(Ordering::Acquire) {
+            return 0;
+        }
+        if is_manual_code(call_addr, EXPECTED_CALL.len())
+            && is_manual_code(find_addr, EXPECTED_FIND.len())
+        {
+            // SAFETY: both ranges were just checked to be committed and readable.
+            let (call, find) = unsafe {
+                (
+                    std::ptr::read_volatile(call_addr as *const [u8; 5]),
+                    std::ptr::read_volatile(find_addr as *const [u8; 16]),
+                )
+            };
+            if call == EXPECTED_CALL && find == EXPECTED_FIND {
+                let size = CALL_SITE_RVA + EXPECTED_CALL.len();
+                unsafe { try_install_on_module(PREFERRED_BASE, size) };
+                return 0;
+            }
+            mismatches += 1;
+            if mismatches == MISMATCH_POLLS {
+                patch::append_log(
+                    &tr_yama_dir(),
+                    true,
+                    &format!(
+                        "[gta6-tr-yama] manually mapped title differs | call={call:02x?} find={find:02x?}"
+                    ),
+                );
+                return 0;
+            }
+        }
+        unsafe { Sleep(POLL_MS) };
+    }
+    0
 }
 
 /// Allocates one RWX page within `±1.9 GiB` of `target` so a 5-byte `call rel32` reaches it.
