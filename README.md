@@ -50,12 +50,15 @@ Bu kurulumların oyunda çalıştığı kullanıcılar veya videolarla doğrulan
 | [**Larp More Better (LMB)**](#larp-more-better-lmb)<br>`bin` yanındaki `mods` | `tr_yama.asi` |
 | [**VODKA Launcher**](#vodka-launcher)<br>Modlar → Yerel modlar → Klasörü aç | `winmm.dll` |
 | [**Tequila**](#tequila)<br>`tequila.exe` yanı → `mods` | `tr_yama.dll` |
+| [**AURA**](#aura)<br>`Aura Launcher.exe` yanı → `mods` | `tr_yama.dll` |
+| [**Suspect (eski adı VIctory Suspect)**](#victory-suspect)<br>`%LOCALAPPDATA%\Suspect\mods` | `tr_yama.dll` |
+| [**WingVIn (Windows)**](#wingvin-windows)<br>[Ayrı paketi var](#wingvin-windows) | Değişmez |
 | [**LarpCity (Linux / Proton)**](#linux-ve-proton)<br>`Larp/mods` | `tr_yama.asi` |
 | [**PengVIn (Linux)**](#pengvin-linux)<br>[Ayrı paketi var](#pengvin-linux) | Değişmez |
 
 [**Americas Launcher**](#americas-launcher) kullanıyorsanız klasör ve dosya adı, içinde seçtiğiniz porta göre değişir.
 
-[Kelvaroq](#kelvaroq-ve-coroq), [Coroq](#kelvaroq-ve-coroq) ve [Suspect (eski adı VIctory Suspect)](#victory-suspect) için dosya adını **`tr_yama.dll`** yapın. [WingVIn](#wingvin-windows) için [ayrı paket var](#wingvin-windows). Bu dört kurulum **oyunda henüz denenmedi**.
+[Kelvaroq](#kelvaroq-ve-coroq), [Coroq](#kelvaroq-ve-coroq) ve [VIctory Bogdy](#victory-bogdy) için adımlar hazır ama **oyunda henüz denenmedi**.
 
 **Listede yok mu?** [Diğer portlara bakın (40+).](#diğer-portwatch-portları)
 
@@ -166,6 +169,16 @@ Görüntüleri [#6’da](https://github.com/emretascii/gta6-tr-yama/issues/6#iss
 
 `winmm.dll` dosyasının adını **`tr_yama.dll`** yapın. Dosyayı ve `tr_yama` klasörünü [Tequila](https://github.com/recompdev/tequila) kurulumunda `tequila.exe` yanındaki **`mods`** klasörüne kopyalayın. `native` klasörünü kullanmayın. [Tequila 0.7.1’de doğrulandı.](https://github.com/emretascii/gta6-tr-yama/issues/14#issuecomment-8107271755)
 
+### AURA
+
+[AURA](https://github.com/nogueiraaaabb/aura) 2.0 ve sonrasında modlar `engine` klasöründen değil, `Aura Launcher.exe` yanındaki `mods` klasöründen yüklenir.
+
+1. Oyunu kapatın. `engine` klasöründe yamanın eski dosyaları varsa silin.
+2. `winmm.dll` dosyasının adını **`tr_yama.dll`** yapın.
+3. Dosyayı ve `tr_yama` klasörünü `Aura Launcher.exe` yanındaki **`mods`** klasörüne kopyalayın. Klasör yoksa oluşturun.
+
+[@potrikkatt-ship-it bu kurulumun sorunsuz çalıştığını bildirdi (#20).](https://github.com/emretascii/gta6-tr-yama/issues/20#issuecomment-8294079294)
+
 ### Americas Launcher
 
 [Americas Launcher](https://github.com/isaac-btw/AmericasLauncher) içinde **Modlar → Klasörler** bölümünü açın. Oyunu başlattığınız portun satırında **Mod klasörünü aç** simgesine tıklayın. Dosya adını portunuza göre ayarlayıp iki öğeyi buraya kopyalayın. Port değiştirirseniz yeni portun klasörüne de kopyalayın.
@@ -184,19 +197,37 @@ Görüntüleri [#6’da](https://github.com/emretascii/gta6-tr-yama/issues/6#iss
 
 ### Suspect (eski adı VIctory Suspect)
 
-**Oyunda henüz denenmedi.** [Suspect](https://github.com/DKSus17/Suspect) için `winmm.dll` dosyasının adını **`tr_yama.dll`** yapın. Dosyayı ve `tr_yama` klasörünü sürümünüze uyan konuma kopyalayın. `mods` klasörü yoksa oluşturun.
+[Suspect](https://github.com/DKSus17/Suspect) için `winmm.dll` dosyasının adını **`tr_yama.dll`** yapın. Dosyayı ve `tr_yama` klasörünü sürümünüze uyan konuma kopyalayın. `mods` klasörü yoksa oluşturun.
 
 - **3.0.0 ve sonrası** · `%LOCALAPPDATA%\Suspect\mods`
 - **2.4.0 ve öncesi** · `%LOCALAPPDATA%\VIctorySuspect\mods`
 
 Suspect’te farklı bir veri klasörü seçtiyseniz onun içindeki `mods` klasörünü kullanın. Oyunu kapattıktan sonra **Mods** sayfası yamanın yüklenip yüklenmediğini gösterir.
 
+[@emlrhankaya yamanın Suspect’te çalıştığını bildirdi (#16).](https://github.com/emretascii/gta6-tr-yama/issues/16#issuecomment-8232838867)
+
+### VIctory Bogdy
+
+**Oyunda henüz denenmedi.** Adımlar [VIctory Bogdy](https://git.gtahub.st/gtahub/git.victorybogdy.com--victory-bogdy--victory-bogdy) Launcher 2.8.0’ın koduna dayanıyor. Başlatıcının üstünde hangi sürüm seçiliyse onun adımlarını izleyin. Önce oyunu kapatın.
+
+**AMD**
+
+1. `winmm.dll` dosyasının adını **`tr_yama.asi`** yapın. Başlatıcı `winmm.dll` adını kabul etmez.
+2. `tr_yama.asi` dosyasını ve `tr_yama` klasörünü boş bir klasöre koyun.
+3. Başlatıcıda **Mods → Import external mods → Add a folder** ile bu klasörü seçin. Modun açık olduğunu kontrol edin.
+
+**NVIDIA**
+
+1. `winmm.dll` dosyasının adını **`tr_yama.dll`** yapın.
+2. Başlatıcıda **Mods → Open mods folder** ile `%LOCALAPPDATA%\Bogdy\mods` klasörünü açın. Buraya yalnızca `tr_yama` klasörünü kopyalayın.
+3. **Mods → Add a mod (.dll, .asi)** ile `tr_yama.dll` dosyasını seçin. Listede **On** görünmeli.
+
 ### WingVIn (Windows)
 
 [**WingVIn paketini indirin**](https://github.com/emretascii/gta6-tr-yama/releases/latest/download/GTA6-TR-Yama-WingVIn-Windows.zip)<br>
 `GTA6-TR-Yama-WingVIn-Windows.zip`
 
-**Oyunda henüz denenmedi.** [WingVIn](https://radicle.network/nodes/iris.radicle.network/rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho), PengVIn’in Windows sürümüdür. Yalnızca PengVIn’in mod arayüzüyle hazırlanmış `.dll` dosyalarını yükler, burada `winmm.dll` çalışmaz. Çeviriler aynıdır.
+[WingVIn](https://radicle.network/nodes/iris.radicle.network/rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho), PengVIn’in Windows sürümüdür. Yalnızca PengVIn’in mod arayüzüyle hazırlanmış `.dll` dosyalarını yükler, burada `winmm.dll` çalışmaz. Çeviriler aynıdır.
 
 1. Oyunu ve WingVIn’i kapatın. `mods` klasöründe yamanın eski dosyaları varsa silin.
 2. ZIP’teki `tr_yama` klasörünü `WingVIn.exe` yanındaki `mods` klasörüne kopyalayın.
@@ -205,7 +236,9 @@ Suspect’te farklı bir veri klasörü seçtiyseniz onun içindeki `mods` klas�
 
 Yama yüklenmezse nedenini **Mods** sayfasında ve `mods\.pengvin\logs\tr_yama.log` dosyasında görebilirsiniz.
 
-Bu dört portun klasörlerini kendi belgelerinden veya kodlarından aldık. Denerseniz [sonucu bize yazın](https://github.com/emretascii/gta6-tr-yama/issues/new).
+[@Cheryses paketin WingVIn’de çalıştığını bildirdi (#17).](https://github.com/emretascii/gta6-tr-yama/issues/17#issuecomment-8226954818)
+
+Kelvaroq, Coroq ve VIctory Bogdy adımlarını portların kendi belgelerinden ve kodlarından aldık. Denerseniz [sonucu bize yazın](https://github.com/emretascii/gta6-tr-yama/issues/new).
 
 [Port listesi](#portunuzu-seçin) · [Videolar](#videolu-anlatımlar) · [Sorun giderme](#sorun-giderme)
 
@@ -327,6 +360,7 @@ Portlar alfabetik sırada. Aksi belirtilmedikçe `winmm.dll` dosyasını ve `tr_
 - [**VDL-FSR**](https://github.com/HJY-hajiyang/VDL-FSR) · Dosyanın adını **`tr_yama.dll`** yapın. `vdl-fsr.exe` yanındaki `mods` klasörünü açın.
 - **VI-AIO** · `Content\mods` klasörüne kopyalayın. Tek oyunculu modda **Settings → Mods** seçeneğini açın.
 - **VIctory** · `victory.exe` yanına kopyalayın.
+- [**VIctory Bogdy**](#victory-bogdy) · AMD ve NVIDIA sürümlerinin kurulumu farklı.
 - **VIctory-xmem** · `run.sh` ile başlatıyorsanız `local/mods/` klasörünü kullanın. `VICTORY_MODS_DIR` ayarlıysa orada belirtilen klasörü kullanın.
 - [**VictoryX / Project ReVIve**](https://github.com/VictoryX-dev/Revive) · **Mods → Open mods folder** yolunu izleyin. Kopyaladıktan sonra `winmm.dll` etkin olmalı.
 - [**vigilante**](https://github.com/vi-gilante/vigilante) · `bin` ile aynı düzeydeki `mods` klasörüne kopyalayın.
@@ -336,7 +370,7 @@ Portlar alfabetik sırada. Aksi belirtilmedikçe `winmm.dll` dosyasını ve `tr_
 - [**vodka-biscuit**](https://github.com/baddaybiscuit/vodka-biscuit), [**vodka-legacy**](https://github.com/cgz12345/vodka-legacy) (eski adı larp-nomesh-patch) · Dosyanın adını **`tr_yama.dll`** yapın. `vodka.exe` yanındaki `mods` klasörüne kopyalayın.
 - **vodka-rdna** · `vodka.exe` yanındaki `mods` klasörünü kullanın.
 
-**Klasörü doğrulanmadı** · victory-bogdy, victory-rx580, VIctory-SandBar, victory-sauque1, X2Win, yotikz.
+**Klasörü doğrulanmadı** · victory-rx580, VIctory-SandBar, victory-sauque1, X2Win, yotikz.
 
 </details>
 
